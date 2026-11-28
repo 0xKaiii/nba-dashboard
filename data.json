@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:41:44+08:00",
+ "generated_at": "2026-11-28T23:42:04+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-11-29",
  "latest_review_date": "2026-11-28",
@@ -25525,7 +25525,7 @@
       "Rockets ≤81¢",
       "and"
      ],
-     "form": "PHI 16-4 (my net +3.2), 7 of 8, won 111-87 at IND Fri. HOU 14-5 (net +8.1, best ORtg 118.2), beat PHX 116-104 Wed; 7-1 in its last eight per my log (lost to DEN). First meeting.",
+     "form": "PHI 16-4 (my net +3.2), 7 of 8, won 111-87 at IND Fri. HOU 14-5 (net +8.1, best ORtg 118.2), beat PHX 116-104 Wed; 6-2 in its last eight (losses at MIA and DEN). First meeting.",
      "sentiment": "ML 56% tickets / 58% money HOU; spread 70% tickets / 63% money on PHI +12.5, yet DK moved -11.5 → -13.5 (the news, not RLM). Total 74% Over tickets, down a point. Covers: Rockets (in a Bulls + Rockets ML combo); BPI HOU 77.6% (may not include all the outs).",
      "avoid": [
       "both PHI-HOU spreads (at my number)"
@@ -28164,7 +28164,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-11-28T23:41:44+08:00",
+  "fetched_at": "2026-11-28T23:42:04+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
