@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:38:26+08:00",
+ "generated_at": "2026-11-29T23:39:18+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-11-30",
  "latest_review_date": "2026-11-29",
@@ -26069,10 +26069,10 @@
       "Rest:"
      ],
      "view": "model DET by 6.7 (70%) with Cade; the no-Cade group has been as good or better. ORL B2B (−1, soft cap) and Black likely out. DET by ~6, ~67-68% if Banchero and Black sit; ~65.5% if only Black plays; ~61% if Banchero returns. The ORL-leaning money hints at a Banchero rumour, so gate the bet on ORL's report.",
-     "bet": "✅ best lean, conditional on ORL's report: \"Magic vs. Pistons\" Pistons, 10 shares, at the 06:45-06:50 MYT check: Banchero OUT and Black OUT → ≤66¢; Banchero OUT, Black plays → ≤63¢; Banchero active → skip. Total: pass.",
+     "bet": "✅ best lean, conditional on ORL's report: \"Magic vs. Pistons\" Pistons ML at 63.5¢ now only if Banchero is OUT; 10 shares, at the 06:45-06:50 MYT check: Banchero OUT and Black OUT → ≤66¢; Banchero OUT, Black plays → ≤63¢; Banchero active → skip. Total: pass.",
      "bet_bold": [
       "best lean, conditional on ORL's report:",
-      "Pistons",
+      "Pistons ML at 63.5¢ now",
       "≤66¢",
       "≤63¢"
      ],
@@ -26382,8 +26382,8 @@
      "Spurs over Celtics, 65% (conf 5). Wemby, Fox and Harper healthy together vs a BOS offense at 102 per 100 over six games."
     ],
     "underdogs": [
-     "Kings +7.5 (Polymarket \"Spread: Timberwolves (-7.5)\", Kings 44.5¢): ~59% only if Gobert is OUT (conditional).",
-     "Hawks +5.5 (\"Spread: Knicks (-5.5)\", Hawks 49.5¢): ~58% only if Hart is OUT (conditional); ATL on a five-game streak.",
+     "Kings +7.5 at 44.5¢ (Polymarket \"Spread: Timberwolves (-7.5)\") only if Gobert is OUT: ~59% then (conditional).",
+     "Hawks +5.5 at 49.5¢ (\"Spread: Knicks (-5.5)\") only if Hart is OUT: ~58% then (conditional); ATL on a five-game streak.",
      "Grizzlies +4.5 (\"Spread: Lakers (-4.5)\", Grizzlies 49.5¢): ~58% by my number, but it's the dog side of a stale gap → no stake.",
      "Jazz +4.5 (\"Spread: Suns (-4.5)\", Jazz 47.5¢): RLM-backed lean, ratings-only → no stake.",
      "Small dog MLs (Grizzlies 35.5¢, Hawks 33.5¢, Raptors 40.5¢, Clippers 42.5¢, Kings 24.5¢): no (L4)."
@@ -26405,7 +26405,7 @@
    },
    "summary_raw": {
     "top3": "1. **Trail Blazers** over Pelicans, 78% (conf 6). Already won by 22 without Lillard; NOP 2-6 on the road.\n2. **Pistons** over Magic, 67% (conf 6). DET 3-0 without Cade (and beat ORL by 18 on Tuesday); ORL on a B2B, probably without Black and Banchero.\n3. **Spurs** over Celtics, 65% (conf 5). Wemby, Fox and Harper healthy together vs a BOS offense at 102 per 100 over six games.",
-    "underdogs": "- **Kings +7.5** (Polymarket \"Spread: Timberwolves (-7.5)\", Kings 44.5¢): ~59% **only if Gobert is OUT** (conditional).\n- **Hawks +5.5** (\"Spread: Knicks (-5.5)\", Hawks 49.5¢): ~58% **only if Hart is OUT** (conditional); ATL on a five-game streak.\n- **Grizzlies +4.5** (\"Spread: Lakers (-4.5)\", Grizzlies 49.5¢): ~58% by my number, but it's the dog side of a stale gap → no stake.\n- **Jazz +4.5** (\"Spread: Suns (-4.5)\", Jazz 47.5¢): RLM-backed lean, ratings-only → no stake.\n- Small dog MLs (Grizzlies 35.5¢, Hawks 33.5¢, Raptors 40.5¢, Clippers 42.5¢, Kings 24.5¢): no (L4).",
+    "underdogs": "- **Kings +7.5 at 44.5¢** (Polymarket \"Spread: Timberwolves (-7.5)\") only if Gobert is OUT: ~59% then (conditional).\n- **Hawks +5.5 at 49.5¢** (\"Spread: Knicks (-5.5)\") only if Hart is OUT: ~58% then (conditional); ATL on a five-game streak.\n- **Grizzlies +4.5** (\"Spread: Lakers (-4.5)\", Grizzlies 49.5¢): ~58% by my number, but it's the dog side of a stale gap → no stake.\n- **Jazz +4.5** (\"Spread: Suns (-4.5)\", Jazz 47.5¢): RLM-backed lean, ratings-only → no stake.\n- Small dog MLs (Grizzlies 35.5¢, Hawks 33.5¢, Raptors 40.5¢, Clippers 42.5¢, Kings 24.5¢): no (L4).",
     "avoid": "Heat @ Cavaliers (coin flip), Nuggets @ Raptors (coin flip with an unexplained RLM), the Suns side and the Lakers side (stale gaps), Pelicans @ Trail Blazers spreads (at my number), **all totals** tonight.",
     "value": "",
     "graded": "",
@@ -26413,7 +26413,80 @@
     "unverified": "",
     "season_record": "SU 194-92 · ATS 8-16 · Totals 11-9 · Core value 3-3 · Small value 39-39 (≈ +1.06u) · Best-lean stakes 8-7 + 1 early exit · Pre-report entries 6-0 · Brier me 0.203 / DK 0.200 / PM 0.201 · Crisp real money 15-11 + 1 early exit, ≈ −$0.81 (est. cash ≈ $60.52, no open positions)."
    },
-   "buys": [],
+   "buys": [
+    {
+     "game_id": "2026-11-30-ORL-DET",
+     "team": "DET",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "DET ML",
+     "price": 63.5,
+     "units": null,
+     "tier": null,
+     "condition": "only if Banchero is OUT",
+     "context": "Pistons ML at 63.5¢ now only if Banchero is OUT; 10 shares, at the 06:45-06:50 MYT check: Banchero OUT and Bl",
+     "sources": [
+      "game bet (bold)"
+     ],
+     "matchup": "ORL @ DET",
+     "polymarket": {
+      "event": "Magic vs. Pistons",
+      "market": "Magic vs. Pistons",
+      "outcome": "Pistons",
+      "price_raw": 63.5
+     },
+     "my_pct": 67.0
+    },
+    {
+     "game_id": "2026-11-30-MIN-SAC",
+     "team": "SAC",
+     "kind": "spread",
+     "line": 7.5,
+     "side": null,
+     "selection": "SAC +7.5",
+     "price": 44.5,
+     "units": null,
+     "tier": null,
+     "condition": "only if Gobert is OUT: ~59% then (conditional",
+     "context": "Kings +7.5 at 44.5¢ (Polymarket \"Spread: Timberwolves (-7.5)\") only if Gobert is OUT: ~59% then (conditional)",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "MIN @ SAC",
+     "polymarket": {
+      "event": "Timberwolves vs. Kings",
+      "market": "Spread: Timberwolves (-7.5)",
+      "outcome": "Kings",
+      "price_raw": 44.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-11-30-ATL-NYK",
+     "team": "ATL",
+     "kind": "spread",
+     "line": 5.5,
+     "side": null,
+     "selection": "ATL +5.5",
+     "price": 49.5,
+     "units": null,
+     "tier": null,
+     "condition": "only if Hart is OUT: ~58% then (conditional",
+     "context": "Hawks +5.5 at 49.5¢ (\"Spread: Knicks (-5.5)\") only if Hart is OUT: ~58% then (conditional); ATL on a five-gam",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "ATL @ NYK",
+     "polymarket": {
+      "event": "Hawks vs. Knicks",
+      "market": "Spread: Knicks (-5.5)",
+      "outcome": "Hawks",
+      "price_raw": 49.5
+     },
+     "my_pct": null
+    }
+   ],
    "lessons_applied": [
     "APPROVED RULE (11-20): no ratings-only stake. The best lean (Pistons ML) rests on named facts (ORL on the second night of a B2B, Black likely out, Banchero still out; DET 3-0 without Cade). The two other bets are conditionals on named final-report facts (Hart OUT → Hawks +5.5, Gobert OUT → Kings). Ratings-only edges (Grizzlies +4.5, Jazz +4.5, Raptors +2.5, Warriors ML) stay unstaked leans.",
     "L8 report-gated (wait for the official filing, then pay up to 2¢): changes the timing of the best lean. ORL hasn't filed and one outlet says Banchero \"may finally return\"; the DET line drifted -5.5 → -4.5 with 43% of ML money on 21% of tickets for ORL. DET ML is ≥ fair only if Banchero sits, so it waits for ORL's report (06:45 check), not now.",
@@ -28969,7 +29042,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-11-29T23:38:26+08:00",
+  "fetched_at": "2026-11-29T23:39:18+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
