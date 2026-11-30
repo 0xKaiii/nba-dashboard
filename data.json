@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T14:32:32+08:00",
+ "generated_at": "2026-11-30T23:35:41+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-11-30",
+ "latest_preview_date": "2026-12-01",
  "latest_review_date": "2026-11-30",
  "days": [
   {
@@ -26669,6 +26669,564 @@
      "Every score and stat above comes from ESPN's box scores and AP recaps. Possession counts are my own estimates from the box (FGA − OREB + TO + 0.44 × FTA). DK closes come from ESPN's pickcenter; Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip. Injury timing comes from the NBA's official reports. Crisp price, cost and cash come from the 06:52-06:53 MYT screenshots. Not verified: Keyonte George's exact total (box 32, AP text 33; I use the box) and Nurkic's rebounds (box 13, AP 12); the POR-NOP score after three (line score 82-75, AP text 82-70); whether the 06:5x and 09:4x checks looked at the Hawks and Kings markets (no transcript access; neither trigger was met, and the browser shows no visit to those events); and settlement of the Pistons position (no post-game screenshot)."
     ]
    }
+  },
+  {
+   "date": "2026-12-01",
+   "file": "preview-2026-12-01.md",
+   "written": "~23:30-00:10 MYT Mon Nov 30",
+   "games": [
+    {
+     "id": "2026-12-01-WSH-CHA",
+     "n": 1,
+     "away": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "home": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-01T08:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "win_pct": 53.0,
+     "confidence": 2,
+     "dk_ml": "WSH +136 / CHA -161 (opened +111/-132) → de-vig CHA 59.3%",
+     "dk_devig": {
+      "abbr": "CHA",
+      "pct": 59.3
+     },
+     "pm_ml": "WSH 40.5¢ / CHA 59.5¢ ($45k) · gap +0.2",
+     "spread": {
+      "dk": "CHA -3.5 (opened -2.5)",
+      "pm": "Hornets -3.5: 51.5 / Wizards 48.5; -2.5: 55.5 / 44.5; -4.5: 47.5 / 52.5"
+     },
+     "total": {
+      "dk": "213.5 (opened 214.5)",
+      "pm": "O/U 214.5: Over 46.5; 212.5: Over 50.5; 215.5: Over 45.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 59.5,
+     "edge": -6.5,
+     "dk_pick_pct": 59.3,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "WSH: Davis not listed (illness; missed Sat; RotoWire/NBC: returns, Coulibaly to bench), Champagnie, Vukcevic, Watkins Out. CHA: Knueppel Out, Schröder Out (hamstrings; both absent for weeks, priced); Miller not listed (4 pts in 33 min Sat). Rest: both off Sun.",
+     "injury_flags": [
+      "Davis not listed",
+      "Knueppel Out, Schröder Out",
+      "Miller not listed",
+      "Rest:"
+     ],
+     "view": "model CHA by 0.5; Davis back (+2) → WSH by ~1.5 (54%). The market moved the other way after Davis was cleared, so halfway → CHA ~53%. Wizards +3.5 is ~57% by my number, but the move is against it and it's ratings-plus-priced-news.",
+     "bet": "no stake. No-stake lean Wizards +3.5 (48.5¢). Total: pass.",
+     "bet_bold": [],
+     "form": "WSH 7-13 (net -6.4; last six -4.7), 4-1 in its last five games with Davis, then lost 91-116 to ORL Sat without him. CHA 4-14 (net -9.5, worst TOV 18.1/g), lost five straight (all by ≤14, three by ≤6), 3-7 at home. H2H: split this season (CHA 110-103 at home, WSH 95-79 at home, both late Oct).",
+     "sentiment": "WSH 61% of spread tickets / 56% money, WSH ML 52% tickets / 71% money, yet the line moved toward CHA (-2.5 → -3.5, ML -132 → -161): steam on the favorite against the public. Total: 80% Over tickets, line down a point. SI (Dewey): Wizards +3.5; BPI CHA 53.1%.",
+     "avoid": [
+      "Wizards @ Hornets sides (steam against my lean)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-01-DEN-DET",
+     "n": 2,
+     "away": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-01T08:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 53.0,
+     "confidence": 2,
+     "dk_ml": "DEN +110 / DET -130 (opened +101/-119) → de-vig DET 54.3%",
+     "dk_devig": {
+      "abbr": "DET",
+      "pct": 54.3
+     },
+     "pm_ml": "DEN 47.5¢ / DET 52.5¢ ($191k) · gap -1.8",
+     "spread": {
+      "dk": "DET -2.5 (opened -1.5; Odds Board -1.5)",
+      "pm": "Pistons -1.5: 51.5 / Nuggets 48.5; -2.5: 47.5 / 52.5; Nuggets -1.5: 43.5 / 56.5"
+     },
+     "total": {
+      "dk": "218.5 (opened 216.5)",
+      "pm": "O/U 217.5: Over 54.5; 219.5: Over 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 52.5,
+     "edge": 0.5,
+     "dk_pick_pct": 54.3,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DET (not yet filed; per FLM/ESPN): Cunningham Out (knee, 4th game), Duren Out (hamstring), Robinson Out (quad), Okorie, Prince Out. DEN (not yet filed): S. Jones day-to-day (thumb). Rest risk: Adelman after Sunday's loss: resting regulars \"will definitely be a conversation tonight… if we make that decision, obviously tomorrow would make sense\" (SI). Jokic, Murray, Braun, Gordon have played every game. Unverified until DEN files.",
+     "injury_flags": [
+      "Cunningham Out",
+      "Duren Out",
+      "Robinson Out",
+      "Rest risk:",
+      "Unverified until DEN files."
+     ],
+     "view": "with Jokic and Murray both playing: DEN by ~1 (55%); Jokic vs a DET frontline of Collins/Reed is DEN's best edge (L2). If Jokic rests: DET by ~5 (~67%). Blend at ~35% rest risk → DET ~53%. A coin flip that hinges on a decision not yet made.",
+     "bet": "conditional: Jokic and Murray both active on DEN's report at the 07:45-07:50 MYT check → \"Nuggets vs. Pistons\" Nuggets ≤51¢, 10 shares (fair ~55%). Any of the two OUT → no bet (DET's price will already have moved). Total: pass.",
+     "bet_bold": [
+      "conditional:",
+      "and",
+      "Nuggets ≤51¢"
+     ],
+     "form": "DEN 11-7 (net +0.4; DRtg 113.6), lost 105-118 at TOR Sun (0-12 from three in the 4th). DET 12-7 (net +5.4, DRtg 106.5), lost 101-108 to B2B ORL Sun; no-Cade DET is 3-1 (ORL by 18, MIL by 15; lost to ORL, outrebounded 51-31). Both on the second night of a B2B.",
+     "sentiment": "DEN 59% of spread tickets / 53% money, DEN ML 56% tickets; the line moved toward DET (-1.5 → -2.5, ML -119 → -130) against the tickets, most likely pricing the rest risk. Odds Board and SportyTrader: Nuggets; BPI DET 57.7%.",
+     "avoid": [
+      "Nuggets @ Pistons unless the conditional fires (rest decision pending)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-01-OKC-BKN",
+     "n": 3,
+     "away": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "home": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-01T08:30:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "win_pct": 71.0,
+     "confidence": 4,
+     "dk_ml": "OKC -336 / BKN +270 (opened -261/+214) → de-vig OKC 74.0%",
+     "dk_devig": {
+      "abbr": "OKC",
+      "pct": 74.0
+     },
+     "pm_ml": "OKC 74.5¢ / BKN 25.5¢ ($22k) · gap +0.5",
+     "spread": {
+      "dk": "OKC -8.5 (opened -7.5)",
+      "pm": "Thunder -8.5: 51.5 / Nets 48.5; -7.5: 55.5 / 44.5; -9.5: 47.5 / 52.5"
+     },
+     "total": {
+      "dk": "225.5 (opened 226.5)",
+      "pm": "O/U 225.5: Over 48.5; 227.5: Over 45.5; 223.5: Over 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 74.5,
+     "edge": -3.5,
+     "dk_pick_pct": 74.0,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "OKC: Holmgren, Jalen Williams, Jaylin Williams, Wallace, Topic, Mara, Sorber Out; SGA not listed. BKN: Traore, Wagner Out. Rest: both off Sun; OKC travels MIL → BKN.",
+     "injury_flags": [
+      "Holmgren, Jalen Williams, Jaylin Williams, Wallace, Topic, Mara, Sorber Out",
+      "SGA not listed",
+      "Rest:"
+     ],
+     "view": "season model OKC by 3.3 (63%), but those ratings include healthier OKC games; current group trend says less. 6+ below the market with no fresh roster fact → halfway → OKC ~71% (margin ~7). Nets +8.5 ≈ 55% by my number; L6 says the thin-OKC fade is 4-0, but the money/move is on OKC.",
+     "bet": "no stake. No-stake lean Nets +8.5 (48.5¢). Total: pass.",
+     "bet_bold": [],
+     "form": "OKC 10-10 (season net +2.1, last six -4.8), lost four straight (MIA, at IND by 5, MIN by 7, at MIL by 8, the last vs a MIL without Herro, Kuzma, Jaquez). SGA 31-38 pts in each of his last three. BKN 5-14 (net -8.3, last six -12.3, 1-6 at home), split a Fri-Sat B2B (lost by 24 at TOR, won 118-116 at CHA).",
+     "sentiment": "OKC 82% of ML tickets / 70% money; spread 55% tickets / 57% money on BKN, yet the line moved toward OKC (-7.5 → -8.5, ML -261 → -336): sharp OKC against the public dog. BPI OKC 80.5%; previews mostly OKC bounce-back.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-01-LAL-HOU",
+     "n": 4,
+     "away": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "home": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-01T08:30:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "win_pct": 65.0,
+     "confidence": 4,
+     "dk_ml": "LAL +201 / HOU -244 (opened +241/-297) → de-vig HOU 68.1%",
+     "dk_devig": {
+      "abbr": "HOU",
+      "pct": 68.1
+     },
+     "pm_ml": "LAL 31.5¢ / HOU 68.5¢ ($70k) · gap +0.4",
+     "spread": {
+      "dk": "HOU -7.5 (opened -7.5)",
+      "pm": "Rockets -7.5: 50.5 / Lakers 49.5 ($14k); -6.5: 53.5 / 46.5; -8.5: 45.5 / 54.5"
+     },
+     "total": {
+      "dk": "222.5 (opened 223.5)",
+      "pm": "O/U 222.5: Over 50.5; 221.5: Over 52.5 ($27k); 223.5: Over 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 68.5,
+     "edge": -3.5,
+     "dk_pick_pct": 68.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "HOU (official): Adams Out (knee; DNP Sat, 4-6 pts/16 min role). LAL: not yet filed; ESPN lists nobody new. Rest: LAL second night of a B2B (Memphis → Houston), HOU off Sun.",
+     "injury_flags": [
+      "Adams Out",
+      "Rest:",
+      "LAL second night of a B2B"
+     ],
+     "view": "model HOU by 3.8; LAL B2B (-1, capped soft adjustment) → HOU by ~5, 65%. Lakers +7.5 ≈ 58% by my number, ratings-only. On 11-30 I sat under LAL and Luka beat it by 8.",
+     "bet": "no stake. No-stake lean Lakers +7.5 (49.5¢). Total: pass.",
+     "bet_bold": [],
+     "form": "LAL 16-4 (net +6.1; last six +2.3, mostly without Reaves), won 103-95 at MEM Sun (Luka 38, Reaves 27). Reaves back for two games. HOU 15-5 (net +9.6, best ORtg 119.1; last six +8.4), 10-1 at home (+12.8), won three straight incl. 131-93 over PHI Sat.",
+     "sentiment": "spread 68% tickets / 67% money on LAL +7.5 (line flat); ML 58% tickets / 67% money HOU, yet the ML drifted toward LAL (-297 → -244). Previews: Rockets 119-110 (USA Today); BPI HOU 63.3%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-01-BOS-DAL",
+     "n": 5,
+     "away": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "home": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-01T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "win_pct": 51.0,
+     "confidence": 4,
+     "dk_ml": "BOS -142 / DAL +120 (opened -160/+134) → de-vig BOS 56.3%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 56.3
+     },
+     "pm_ml": "BOS 57.5¢ / DAL 42.5¢ ($54k) · gap +1.2",
+     "spread": {
+      "dk": "BOS -2.5 (opened -4.5; FanDuel -3.5)",
+      "pm": "Celtics -2.5: 51.0 / Mavericks 49.0; -3.5: 46.5 / 53.5 ($6k); -1.5: 54.5 / 45.5"
+     },
+     "total": {
+      "dk": "217.5 (opened 212.5; FD 215.5)",
+      "pm": "O/U 215.5: Over 56.5 ($14k); 217.5: Over 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 42.5,
+     "edge": 8.5,
+     "dk_pick_pct": 43.7,
+     "pick_is_favorite": false,
+     "pick_is_home": true,
+     "injuries": "DAL (official): Kyrie not listed (knee; missed Fri; Dusty May expects him to play), Gafford Q (shoulder), C. Martin Doubtful, Lively Out, Lawal, Biberović, de Larrea Out. BOS: not yet filed; ESPN: M. Robinson Out (illness). Rest: BOS second night of a B2B (4 PM Sun game at SA, then travel), DAL two days off.",
+     "injury_flags": [
+      "Kyrie not listed",
+      "Gafford Q",
+      "C. Martin Doubtful",
+      "Lively Out",
+      "Rest:",
+      "BOS second night of a B2B"
+     ],
+     "view": "model BOS by 1.2 on season numbers that overrate the current BOS offense and underrate DAL-with-Kyrie. Kyrie back (+1.5), BOS B2B (-1) and slump trim (L6) → pick'em, DAL ~50%. Mavericks +2.5 ≈ 58%, +3.5 ≈ 61%. Risk: DAL's frontline (Lively out, Gafford Q) vs Queta; BOS's defense is still elite on season numbers.",
+     "bet": "best lean (conf 5), placed at the 08:45-08:50 MYT check: \"Spread: Celtics (-2.5)\" → Mavericks ≤51¢, 10 shares, if Kyrie is active and the RLM hasn't reversed (BOS not back to -4 or worse at DK). If the Crisp main line has moved to Celtics -1.5, use \"Spread: Celtics (-2.5)\" anyway if ≤53¢, else skip. If Tatum/White are ruled out, it's still a buy (better). Total: pass.",
+     "bet_bold": [
+      "best lean (conf 5), placed at the 08:45-08:50 MYT check:",
+      "Mavericks ≤51¢"
+     ],
+     "form": "BOS 12-8 (season net +7.5, DRtg 104.3; last six -2.2, ORtg 101.6), lost 6 of 7 (three by 1 pt), then 105-126 at SA Sun. DAL 12-7 (net +1.1; last six +7.8), won five straight at home, 7-2 at home; 11-4 with Kyrie, 1-3 without (SI). H2H: BOS won 131-94 at home Nov 15 (Kyrie, Christie inactive).",
+     "sentiment": "BOS 69% of ML tickets / 64% money, spread ~51/46 BOS; the line moved toward DAL (-4.5 → -2.5, ML -160 → -142): an RLM against the public favorite. Total up 5 (77% Over tickets / 89% money). SI (Dewey): Mavericks +2.5; numberFire BOS 62.3%; BPI BOS 62.3%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-01-SAS-MIL",
+     "n": 6,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-01T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 83.0,
+     "confidence": 6,
+     "dk_ml": "SA -700 / MIL +505 (opened -760/+535) → de-vig SA 84.1%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 84.1
+     },
+     "pm_ml": "SA 84.5¢ / MIL 15.5¢ ($68k) · gap +0.4",
+     "spread": {
+      "dk": "SA -13.5 (opened -14.5)",
+      "pm": "Spurs -13.5: 48.5 / Bucks 51.5; -12.5: 52.5 / 47.5"
+     },
+     "total": {
+      "dk": "227.5 (opened 225.5)",
+      "pm": "O/U 225.5: Over 56.0 ($28k); 226.5: Over 55.5; 227.5: Over 53.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 84.5,
+     "edge": -1.5,
+     "dk_pick_pct": 84.1,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "MIL (official): Turner Out (knee) only, so Herro, Kuzma, Jaquez are not listed (Sports Mole: day-to-day, projected to start). SA: not yet filed; ESPN: Harris, Quaintance Out. Wembanyama rest risk: he has played both ends of all three SA back-to-backs (SI); StatIQ projects him to start. Rest: SA second night of a B2B, MIL off Sun.",
+     "injury_flags": [
+      "Turner Out",
+      "Wembanyama rest risk:",
+      "Rest:",
+      "SA second night of a B2B"
+     ],
+     "view": "SA by ~12-13 with Wembanyama (86%); without him ~68%. Blend → SA ~83%. At the market. Bucks +13.5 ≈ 52% by my number.",
+     "bet": "no stake. [RLM-track] Bucks +13.5 (51.5¢), log at the T-15 price if the move still holds. Total: pass.",
+     "bet_bold": [
+      "[RLM-track]"
+     ],
+     "form": "SA 17-4 (net +11.2, DRtg 104.1; road 8-1, +12.1), won 5 of 6; Wembanyama 40/10/7 blk Sun in 31 min (44, 25, 40 in his last three). MIL 3-18 (net -10.2; 2-9 at home, -10.6), but beat thin OKC 119-111 Sat without Herro, Kuzma, Jaquez (Ware 30, Rollins 28).",
+     "sentiment": "SA 92% of ML tickets, 68% spread tickets / 61% money, yet the spread moved toward MIL (-14.5 → -13.5). Sports Mole: Spurs -13.5 and Over; USA Today: Spurs 121-111; BPI SA 89.8%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-01-NOP-SAC",
+     "n": 7,
+     "away": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "home": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-01T11:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "win_pct": 53.0,
+     "confidence": 2,
+     "dk_ml": "NOP -142 / SAC +120 (opened -120/+101) → de-vig NOP 56.3%",
+     "dk_devig": {
+      "abbr": "NOP",
+      "pct": 56.3
+     },
+     "pm_ml": "NOP 57.5¢ / SAC 42.5¢ ($9k, thin) · gap +1.2",
+     "spread": {
+      "dk": "NOP -2.5 (opened -1.5)",
+      "pm": "Pelicans -2.5: 50.5 / 49.5; -1.5: 53.5 / 46.5; -3.5: 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "227.5 (opened 226.5)",
+      "pm": "O/U 228.5: Over 48.5; 226.5: Over 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": -4.5,
+     "dk_pick_pct": 56.3,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "both not yet filed. NOP: Zion Q (thigh; missed Sun; \"Out\" per FanDuel/Squawka, unverified), Mathurin (foot, 8 straight missed), D. Murray Out (trade request). SAC: LaVine Q (knee; missed two; \"Out\" per FanDuel, unverified), Raynaud, Simmons Out. Rest: both on the second night of a B2B.",
+     "injury_flags": [
+      "Zion Q",
+      "LaVine Q",
+      "Rest:",
+      "both on the second night of a B2B."
+     ],
+     "view": "model NOP by 1.0; Zion out (-2) and LaVine out (+1.5 for NOP) roughly cancel → NOP ~53%. Two bad teams, both tired, two key players unconfirmed.",
+     "bet": "avoid. Total: pass.",
+     "bet_bold": [],
+     "form": "NOP 6-15 (net -7.0; road 2-7, -11.6), lost 109-112 at POR Sun after leading by 15 in the 4th. SAC 2-17 (net -12.9, worst DRtg 117.4), 1-11 at home (-12.4), lost 98-116 to MIN Sun. H2H: NOP won 132-120 at home (late Oct).",
+     "sentiment": "NOP 77% of ML tickets / 83% money, spread 73% / 68%; line moved with them (-1.5 → -2.5). SI: Acuff Jr. Over 24.5 pts; SportsFBI NOP 61%; BPI NOP 52.1%.",
+     "avoid": [
+      "Avoid (game note)",
+      "Pelicans @ Kings (two tired bad teams, Zion/LaVine unconfirmed, thin PM book)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "Spurs over Bucks, 83% (conf 6). Best team vs a 3-18 team without Turner; main risk is a Wembanyama rest night.",
+     "Rockets over Lakers, 65% (conf 4). HOU 10-1 at home, rested, vs LAL on a B2B.",
+     "Thunder over Nets, 71% (conf 4). SGA vs the league's 2nd-worst net team, but thin OKC has lost four straight, so it's a weaker #3 than the % suggests."
+    ],
+    "underdogs": [
+     "Mavericks +2.5 at 49¢ (\"Spread: Celtics (-2.5)\"): ~58% by my number; Kyrie back, BOS on a B2B in a 1-6 slump, RLM on DAL's side. Best lean (confirm at 08:45 MYT). (DAL ML 42.5¢ ≈ 50% fair, but L4 says take the points.)",
+     "Nuggets ML at 47.5¢ (\"Nuggets vs. Pistons\"): ~55% only if Jokic and Murray play (conditional).",
+     "Wizards +3.5 (48.5¢), Nets +8.5 (48.5¢), Lakers +7.5 (49.5¢): 55-58% by my number, ratings-only or against the move → no stake.",
+     "Bucks +13.5 (51.5¢): [RLM-track] tag only.",
+     "Small dog MLs (WSH 40.5¢, BKN 25.5¢, LAL 31.5¢, MIL 15.5¢, SAC 42.5¢): no (L4)."
+    ],
+    "avoid": [
+     "Pelicans @ Kings (two tired bad teams, Zion/LaVine unconfirmed, thin PM book)",
+     "Nuggets @ Pistons unless the conditional fires (rest decision pending)",
+     "Wizards @ Hornets sides (steam against my lean)",
+     "all totals tonight"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 200-96 · ATS 8-16 · Totals 11-9 · Core value 3-3 · Small value 39-40 (≈ +0.45u) · Best-lean stakes 8-8 + 1 early exit · Pre-report entries 6-0 · Brier me 0.204 / DK 0.201 / PM 0.202 · Crisp real money 15-12 + 1 early exit, ≈ −$6.87 (cash ≈ $54.39, no open positions)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1. **Spurs** over Bucks, 83% (conf 6). Best team vs a 3-18 team without Turner; main risk is a Wembanyama rest night.\n2. **Rockets** over Lakers, 65% (conf 4). HOU 10-1 at home, rested, vs LAL on a B2B.\n3. **Thunder** over Nets, 71% (conf 4). SGA vs the league's 2nd-worst net team, but thin OKC has lost four straight, so it's a weaker #3 than the % suggests.",
+    "underdogs": "- **Mavericks +2.5 at 49¢** (\"Spread: Celtics (-2.5)\"): ~58% by my number; Kyrie back, BOS on a B2B in a 1-6 slump, RLM on DAL's side. **Best lean** (confirm at 08:45 MYT). (DAL ML 42.5¢ ≈ 50% fair, but L4 says take the points.)\n- **Nuggets ML at 47.5¢** (\"Nuggets vs. Pistons\"): ~55% only if Jokic **and** Murray play (conditional).\n- **Wizards +3.5** (48.5¢), **Nets +8.5** (48.5¢), **Lakers +7.5** (49.5¢): 55-58% by my number, ratings-only or against the move → no stake.\n- **Bucks +13.5** (51.5¢): [RLM-track] tag only.\n- Small dog MLs (WSH 40.5¢, BKN 25.5¢, LAL 31.5¢, MIL 15.5¢, SAC 42.5¢): no (L4).",
+    "avoid": "Pelicans @ Kings (two tired bad teams, Zion/LaVine unconfirmed, thin PM book), Nuggets @ Pistons unless the conditional fires (rest decision pending), Wizards @ Hornets sides (steam against my lean), **all totals** tonight.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 200-96 · ATS 8-16 · Totals 11-9 · Core value 3-3 · Small value 39-40 (≈ +0.45u) · Best-lean stakes 8-8 + 1 early exit · Pre-report entries 6-0 · Brier me 0.204 / DK 0.201 / PM 0.202 · Crisp real money 15-12 + 1 early exit, ≈ −$6.87 (cash ≈ $54.39, no open positions)."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-01-BOS-DAL",
+     "team": "DAL",
+     "kind": "spread",
+     "line": 2.5,
+     "side": null,
+     "selection": "DAL +2.5",
+     "price": 49.0,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Mavericks +2.5 at 49¢ (\"Spread: Celtics (-2.5)\"): ~58% by my number; Kyrie back, BOS on a B2B in a 1-6 slump, R",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "BOS @ DAL",
+     "polymarket": {
+      "event": "Celtics vs. Mavericks",
+      "market": "Spread: Celtics (-2.5)",
+      "outcome": "Mavericks",
+      "price_raw": 49.0
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-01-BOS-DAL",
+     "team": "DAL",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "DAL ML",
+     "price": 42.5,
+     "units": null,
+     "tier": "lean",
+     "condition": null,
+     "context": "lean (confirm at 08:45 MYT). (DAL ML 42.5¢ ≈ 50% fair, but L4 says take the points.)",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "BOS @ DAL",
+     "polymarket": {
+      "event": "Celtics vs. Mavericks",
+      "market": "Celtics vs. Mavericks",
+      "outcome": "Mavericks",
+      "price_raw": 42.5
+     },
+     "my_pct": 51.0
+    },
+    {
+     "game_id": "2026-12-01-DEN-DET",
+     "team": "DEN",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "DEN ML",
+     "price": 47.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Nuggets ML at 47.5¢ (\"Nuggets vs. Pistons\"): ~55% only if Jokic and Murray play (conditional).",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "DEN @ DET",
+     "polymarket": {
+      "event": "Nuggets vs. Pistons",
+      "market": "Nuggets vs. Pistons",
+      "outcome": "Nuggets",
+      "price_raw": 47.5
+     },
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [
+    "APPROVED RULE (11-20): no ratings-only stake. The best lean (Mavericks +2.5) rests on named facts (Kyrie back, DAL 11-4 with him; BOS on the second night of a B2B after a 21-pt loss, 1-6 in its last seven) and a held RLM. The only other bet is a conditional on a named rest fact (Jokic + Murray both active → Nuggets ML). Ratings-only edges (Wizards +3.5, Nets +8.5, Lakers +7.5) stay unstaked leans.",
+    "11-30 lesson 1 / L2 (a held RLM against a public favorite is strong; 4-for-4 on 11-30; a bet that leans on an RLM must be confirmed at the pre-tip check, not banked at preview time): changes the timing of the best lean. BOS -4.5 → -2.5 against 69% of ML tickets. The DAL bet waits for the 08:45 MYT check and is placed only if the RLM hasn't reversed.",
+    "Pending proposal: held-RLM dogs tracked as an unstaked category (tag only). Strict criterion (≥75%-ticket favorite, line moved toward the dog, still there at T-15): Bucks +13.5 qualifies on ML tickets (SA 92% ML / 68% spread tickets, -14.5 → -13.5) → tagged [RLM-track], unstaked. BOS (69% ML tickets) falls just short of the bar and is staked for other reasons. Confirm both at T-15.",
+    "L4 (small dog MLs 1-6; back a dog I like with the points, not the ML): changes the DAL bet from ML (42.5¢) to +2.5 (49¢).",
+    "L4 (5+ below the market on a favorite with no named roster fact → halfway): OKC raw 66% vs 74% → 71%. WSH-CHA: raw WSH 54% vs CHA 59% (Davis's return was already in the line) → halfway CHA 53%.",
+    "L6 (thin OKC: lost four straight; fades 4-0, incl. Bucks outright 11-29): keeps Nets +8.5 as a lean, but the line moved toward OKC against BKN tickets/money, so it stays unstaked.",
+    "L2 (deep team without its star needs its bigs): DET without Cade, Duren and Robinson starts Collins at C; ORL beat it 51-31 on the glass Sunday. Jokic is the worst possible matchup for that — if he plays.",
+    "L2 (a secondary-source \"Out\" is still a Q): Zion and LaVine are \"Out\" per FanDuel/Squawka but their teams haven't filed; treated as Q. (FanDuel's automated feed also listed Davis \"Out\", and he was cleared.)",
+    "L3 (totals): WSH-CHA model 220.7 vs 213.5 (7-pt gap, market moved Under against 80% Over tickets), LAL-HOU 228.9 vs 222.5, DEN-DET (rest risk) → no totals tonight. BOS-DAL total moved 212.5 → 217.5 (flagged, L9).",
+    "L8 (pass on a favorite when PM is 2-3¢ richer than DK): none tonight; largest gap is DET 52.5¢ vs DK 54.3% (PM cheaper).",
+    "L9 (flag 2+ pt moves): BOS-DAL spread -4.5 → -2.5 and total +5; LAL-HOU ML -297 → -244 (spread flat at -7.5). Recheck at the check times.",
+    "11-19 timing / 11-24 fill-or-cancel / 11-29 \"a 5¢+ move my way means news on the other side\": checks 10-15 min before tip; up to 2¢ over the limit OK, more → skip/cancel and log \"skipped on price\"; re-read both reports if a price jumps my way.",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1201/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -29266,7 +29824,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-11-30T14:32:32+08:00",
+  "fetched_at": "2026-11-30T23:35:41+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
