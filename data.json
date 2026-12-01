@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:31:24+08:00",
+ "generated_at": "2026-12-01T14:31:39+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-01",
  "latest_review_date": "2026-12-01",
@@ -27188,9 +27188,9 @@
        "SAC": 105
       },
       "hit": true,
-      "reason": "Pelicans 53%, conf 2: HIT. The close was NOP -1.5 / 53.2%, my number. I had netted Zion-out against LaVine-out; Zion played and was the difference, while NOP lost two other starters I hadn't priced.",
+      "reason": "Pelicans 53%, conf 2: HIT. The close was NOP -1.5 / 53.2%, my number. I had netted Zion-out against LaVine-out; Zion played and was the difference, while NOP was also without Murphy III, Herb Jones, Missi and D.",
       "grades": [
-       "Pelicans 53%, conf 2: HIT. The close was NOP -1.5 / 53.2%, my number. I had netted Zion-out against LaVine-out; Zion played and was the difference, while NOP lost two other starters I hadn't priced."
+       "Pelicans 53%, conf 2: HIT. The close was NOP -1.5 / 53.2%, my number. I had netted Zion-out against LaVine-out; Zion played and was the difference, while NOP was also without Murphy III, Herb Jones, Missi and D. Murray, which I hadn't priced."
       ],
       "how": null,
       "notes": null
@@ -30006,7 +30006,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-01T14:31:24+08:00",
+  "fetched_at": "2026-12-01T14:31:39+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
