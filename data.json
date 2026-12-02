@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T14:39:05+08:00",
+ "generated_at": "2026-12-02T23:38:21+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-02",
+ "latest_preview_date": "2026-12-03",
  "latest_review_date": "2026-12-02",
  "days": [
   {
@@ -28099,6 +28099,840 @@
      "Every score and stat above comes from ESPN's box scores and AP recaps (MIN-POR from the ESPN box only; no AP recap yet). Possession counts are my own estimates from the box (FGA − OREB + TO + 0.44 × FTA). DK opens and closes come from ESPN's pickcenter; Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip. Injury timing comes from the NBA's official reports. The Crisp price, stake and cash figures come from the fill and pre-trade screenshots (09:14-09:17 MYT). Not verified: the Raptors settlement and post-settlement cash (no screenshot); what the 09:15 check read on HOU's report (no transcript); the reason for POR's late move to -4.5 / 220.5 (and that ESPN's figure is the true close)."
     ]
    }
+  },
+  {
+   "date": "2026-12-03",
+   "file": "preview-2026-12-03.md",
+   "written": "~23:30-00:15 MYT Wed Dec 2",
+   "games": [
+    {
+     "id": "2026-12-03-MEM-DET",
+     "n": 1,
+     "away": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-03T08:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 71.0,
+     "confidence": 5,
+     "dk_ml": "MEM +216 / DET -263 (opened +212/-258) → de-vig DET 69.6%",
+     "dk_devig": {
+      "abbr": "DET",
+      "pct": 69.6
+     },
+     "pm_ml": "MEM 30.5¢ / DET 69.5¢ ($54k) · gap −0.1",
+     "spread": {
+      "dk": "DET -7.5 (opened -7.5; open-market -8.5)",
+      "pm": "Pistons -7.5: 48.5 / Grizzlies 51.5; -8.5: 44.5 / 55.5; -6.5: 52.5 / 47.5"
+     },
+     "total": {
+      "dk": "216.5 (opened 217.5)",
+      "pm": "O/U 216.5: Over 51.5; 214.5: Over 55.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 69.5,
+     "edge": 1.5,
+     "dk_pick_pct": 69.6,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DET: Cade Q (knee tendinopathy; upgraded from Out, missed four straight; Bickerstaff wants to \"protect\" him), Duren Out (hamstring, out all of my recent log), Huerter Q, Reed Q, Prince and Okorie Out. MEM: not yet submitted; per ESPN feed Edey GTD (new ankle soreness), Boozer, Grant, Pippen Jr., GG Jackson Out; Morant absent from every MEM box in my log. Rest: MEM B2B (PHI → DET), DET one day.",
+     "injury_flags": [
+      "Cade Q",
+      "Duren Out",
+      "not yet submitted",
+      "Rest:"
+     ],
+     "view": "raw model DET by 1.0 (53%) is a stale-roster number: MEM's season ratings were built with Edey/Boozer/Grant; current-roster last six (MEM +1.0, DET +4.5) + HCA + MEM's B2B → DET by ~6.5 without Cade, ~8 with him → ~71%. Grizzlies +7.5 is ~52% if Cade plays, ~56% if he sits, but a Cade OUT will move the line ~2 pts, so neither branch beats the post-news price by 3¢.",
+     "bet": "no stake. Total: pass.",
+     "bet_bold": [],
+     "form": "MEM 15-7 (season net +7.6; last six +1.0), 10-2 on the road, lost 97-103 at PHI last night (Coward 24). DET 13-7 (net +5.8; last six +4.5), 4-1 without Cade (beat DEN by 13 Mon, Collins 33). H2H: first meeting.",
+     "sentiment": "DET 71% of ML tickets but only 51% of the money; MEM +7.5 has 69% of spread tickets / 63% money. Line flat at -7.5 (open-market -8.5). SI says the price \"signals Cade returns\". BPI DET 59.5%.",
+     "avoid": [
+      "Grizzlies @ Pistons (Cade Q, MEM not filed, no edge either branch)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-DEN-PHI",
+     "n": 2,
+     "away": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "home": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-03T08:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "win_pct": 68.0,
+     "confidence": 4,
+     "dk_ml": "DEN -237 / PHI +196 (opened -224/+186) → de-vig DEN 67.5%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 67.5
+     },
+     "pm_ml": "DEN 67.5¢ / PHI 32.5¢ ($142k) · gap 0.0",
+     "spread": {
+      "dk": "DEN -6.5 (opened -5.5; open-market -4.5)",
+      "pm": "Nuggets -6.5: 51.5 / 76ers 48.5; -5.5: 55.0 / 45.0; -7.5: 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "227.5 (opened 224.5)",
+      "pm": "O/U 226.5: Over 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 67.5,
+     "edge": 0.5,
+     "dk_pick_pct": 67.5,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "DEN: Murray, Gordon, DeRozan not listed (back after Monday's rest), Braun Q (illness), S. Jones Out. PHI: NOT YET SUBMITTED. Embiid and LeBron have not played both ends of a B2B this season (ESPN; Nurse \"not sure of the plan\"); Sixers Wire says PHI will \"likely be without\" both. Brown (hamstring) and Wade Out. Rest: PHI B2B, DEN one day.",
+     "injury_flags": [
+      "Murray, Gordon, DeRozan not listed",
+      "PHI: NOT YET SUBMITTED.",
+      "Rest:"
+     ],
+     "view": "if both PHI stars sit (~80%): DEN by ~8 (full DEN vs Maxey/Edgecombe/Oubre-type group) → ~74%. If both play: PHI by ~1.5 → DEN ~45%. Blend DEN by ~6, 68%, the market's number. No edge until PHI files.",
+     "bet": "avoid sides unless the conditional fires (Embiid AND LeBron both active → 76ers +6.5 ≤60¢, see order sheet; fair ~68% in that branch). Total: pass.",
+     "bet_bold": [
+      "Embiid AND LeBron both active → 76ers +6.5 ≤60¢"
+     ],
+     "form": "DEN 11-8 (ESPN; net −0.3; last six −2.7), lost 99-112 at DET Mon without Murray, Gordon, Braun and DeRozan. PHI 17-5 (net +1.4; last six −2.5), beat MEM 103-97 last night (Maxey 29, LeBron 20/38 min, Embiid 14/35 min); lost 93-131 at HOU on Nov 29 without Embiid, LeBron and Brown. H2H: first meeting; DEN has won the last five per Sports Mole (unverified).",
+     "sentiment": "DEN 62% of ML tickets / 59% money; 79% of spread tickets and 70% of money on PHI +6.5, yet the line went -5.5 → -6.5 toward DEN (open-market -4.5): that's rest pricing, not sharp money against PHI. Total +3.",
+     "avoid": [
+      "Avoid (game note)",
+      "Nuggets @ 76ers sides unless the conditional fires (PHI not filed; ~80% both stars rest)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-CHA-BOS",
+     "n": 3,
+     "away": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "home": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-03T08:30:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 80.0,
+     "confidence": 6,
+     "dk_ml": "CHA +448 / BOS -610 (opened +426/-569) → de-vig BOS 82.5%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 82.5
+     },
+     "pm_ml": "CHA 17.5¢ / BOS 82.5¢ ($57k) · gap 0.0",
+     "spread": {
+      "dk": "BOS -12.5 (opened -13.5; open-market -12.5)",
+      "pm": "Celtics -12.5: 48.5 / Hornets 51.5; -11.5: 53.5 / 46.5; -13.5: 45.5 / 54.5"
+     },
+     "total": {
+      "dk": "205.5 (opened 204.5)",
+      "pm": "O/U 205.5: Over 52.5; 206.5: Over 50.5; 207.5: Over 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 82.5,
+     "edge": -2.5,
+     "dk_pick_pct": 82.5,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "CHA: Knueppel, Schröder Out (both absent all of my recent log), Miller active. BOS: only two-way players listed; George (rested Mon) not listed.",
+     "injury_flags": [
+      "Knueppel, Schröder Out"
+     ],
+     "view": "model BOS by 10.3, 80%, ~2.5 below the market. Hornets +12.5 ~57% by my number at 51.5¢: ratings-only (and the spread money is on BOS). Total: model 216 vs 205.5 is a 10-pt stale gap (L3), pass.",
+     "bet": "no stake. [RLM-track] tag: Hornets +12.5 (51.5¢), unstaked. Total: pass.",
+     "bet_bold": [
+      "[RLM-track]",
+      "Hornets +12.5"
+     ],
+     "form": "CHA 5-14 (net −8.4; last six −2.8), beat WSH 115-103 Mon (Coby White 32). BOS 13-8 (net +8.3; last six +2.5), won 125-101 at DAL Mon without George; four one-point/one-possession losses in November. H2H: first meeting.",
+     "sentiment": "BOS 91% of ML tickets / 84% money; spread 58% tickets but 77% of money on BOS, yet the line went -13.5 → -12.5. Totals: 86% of tickets and 91% of money on the Over. BPI BOS 85.9%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-ORL-DAL",
+     "n": 4,
+     "away": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "home": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-03T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "win_pct": 56.0,
+     "confidence": 4,
+     "dk_ml": "ORL +102 / DAL -121 (opened -109/-109) → de-vig DAL 52.5%",
+     "dk_devig": {
+      "abbr": "DAL",
+      "pct": 52.5
+     },
+     "pm_ml": "ORL 47.5¢ / DAL 52.5¢ ($59k) · gap 0.0",
+     "spread": {
+      "dk": "DAL -1.5 (opened ORL -1.5 / DAL +1.5; FD -1.5)",
+      "pm": "Mavericks -1.5: 51.5 / 48.5; Magic -1.5: 44.5 / 55.5"
+     },
+     "total": {
+      "dk": "219.5 (opened 220.5)",
+      "pm": "O/U 219.5: Over 46.5; 218.5: Over 49.5; 220.5: Over 44.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 52.5,
+     "edge": 3.5,
+     "dk_pick_pct": 52.5,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ORL: Banchero Out (high ankle; absent in every ORL box in my log, so priced), Isaac, Nelson, Penda Out (all long absences). DAL: Lively, Sasser, Biberovic, de Larrea, Lawal Out; C. Martin Doubtful; Kyrie and Flagg not listed. Rest: ORL two days, DAL one.",
+     "injury_flags": [
+      "Banchero Out",
+      "C. Martin Doubtful",
+      "Rest:"
+     ],
+     "view": "model DAL by 3.4 (61%). Big-disagreement record says move halfway → DAL by ~1.8, 56%. DAL ML at 52.5¢ (ask 53¢) is ~3.5¢ under that. The spread (-1.5 at 51.5¢) is only ~51% by my number, so take the ML (L8: ML over a short spread). Risk: DAL's turnover game (24 vs BOS) and ORL's extra day of rest.",
+     "bet": "✅ best lean: Mavericks ML ≤54¢ (0.5u, 10 shares). Total: pass.",
+     "bet_bold": [
+      "best lean: Mavericks ML ≤54¢"
+     ],
+     "form": "ORL 9-10 (net −2.8; last six −1.6), 8-4 on the road, 1-6 at home; recent wins came vs WSH (twice), BKN and a DET without Cade/Duren. DAL 12-8 (net −0.1; last six +5.5), 7-3 at home, won five of six before losing 101-125 to BOS Mon (24 turnovers). H2H: first meeting.",
+     "sentiment": "DAL 67% of ML tickets / 64% money; spread 67% of tickets but 81% of money on DAL (vigged shows 91%). Line moved 3 pts toward DAL (DAL +1.5 → -1.5; ML -109 → -121), and no ORL news explains it. Covers' featured pick and Dimers (56.3%) like DAL; numberFire has ORL 52.5%; BPI DAL 52.4%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-NYK-MIL",
+     "n": 5,
+     "away": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "home": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-03T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "win_pct": 68.0,
+     "confidence": 4,
+     "dk_ml": "NYK -298 / MIL +242 (opened -278/+227) → de-vig NYK 71.9%",
+     "dk_devig": {
+      "abbr": "NYK",
+      "pct": 71.9
+     },
+     "pm_ml": "NYK 72.5¢ / MIL 27.5¢ ($23k) · gap +0.6",
+     "spread": {
+      "dk": "NYK -7.5 (opened -8.5; open-market -8.5)",
+      "pm": "Knicks -7.5: 49.5 / Bucks 50.5; -8.5: 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "220.5 (opened 219.5)",
+      "pm": "O/U 219.5: Over 52.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 72.5,
+     "edge": -4.5,
+     "dk_pick_pct": 71.9,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "MIL: Turner Out (MCL), Jaquez Q (ankle), Jakucionis Out. NYK: not yet submitted (B2B); Hart (calf) and Clarkson were Q last night, Drummond Out. Rest: NYK B2B (CHI → MIL, short trip), MIL one day.",
+     "injury_flags": [
+      "Turner Out",
+      "NYK: not yet submitted",
+      "Rest:"
+     ],
+     "view": "model NYK by 4.8 (65%) vs 71.9% → halfway (L1) → NYK ~68%. Bucks +7.5 ~55% on the raw number, ~50% on the halfway number: no edge worth staking.",
+     "bet": "no stake. Total: pass.",
+     "bet_bold": [],
+     "form": "NYK 12-9 (net +4.0; last six −1.0), lost three straight incl. 117-123 at CHI last night from 17 up. MIL 4-18 (net −9.4; last six −0.8), but won three of its last four (at TOR, vs OKC, vs SA without Wemby). H2H: first meeting.",
+     "sentiment": "NYK 82% of ML tickets / 83% money; spread 56% of tickets on MIL; spread moved -8.5 → -7.5 toward MIL while the ML moved toward NYK (-278 → -298). Mixed. BPI NYK 82.2%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-LAL-NOP",
+     "n": 6,
+     "away": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "home": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-03T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "win_pct": 69.0,
+     "confidence": 4,
+     "dk_ml": "LAL -378 / NOP +299 (opened -378/+300) → de-vig LAL 75.9%",
+     "dk_devig": {
+      "abbr": "LAL",
+      "pct": 75.9
+     },
+     "pm_ml": "LAL 77.5¢ / NOP 22.5¢ ($17k) · gap +1.6",
+     "spread": {
+      "dk": "LAL -8.5 (opened -9.5; open-market -8.5)",
+      "pm": "Lakers -8.5: 52.5 / Pelicans 47.5; -9.5: 50.5 / 49.5"
+     },
+     "total": {
+      "dk": "229.5 (opened 230.5)",
+      "pm": "O/U 229.5: Over 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -8.5,
+     "dk_pick_pct": 75.9,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "LAL: Thybulle Q (back), Grimes Available. NOP: Murray Out (absent all of my recent log), Murphy Probable, Jones, Mathurin, Missi Q (all three sat Mon). Rest: both one day.",
+     "injury_flags": [
+      "Murray Out",
+      "Murphy Probable",
+      "Rest:"
+     ],
+     "view": "model LAL by 4.1 (63%) vs 75.9% → 13 pts off → halfway → LAL ~69%. Pelicans +8.5 ~57% on that number, but L1 says don't stake the dog side of a 10+ raw gap, and NOP's returns are only Q.",
+     "bet": "no stake. No-stake lean Pelicans +8.5 (47.5¢). Total: pass.",
+     "bet_bold": [
+      "Pelicans +8.5"
+     ],
+     "form": "LAL 16-5 (net +5.6; last six +0.9), lost 105-110 at HOU Mon. NOP 7-15 (net −6.4; last six −4.4), won 113-105 at SAC Mon (Zion 34) without Murphy, Jones and Missi. H2H: first meeting.",
+     "sentiment": "LAL 91% of ML tickets / 92% money, 62% of spread tickets; line moved -9.5 → -8.5 (explained by NOP's probable returns). BPI LAL 78.0%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-BKN-OKC",
+     "n": 7,
+     "away": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "home": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-03T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "win_pct": 77.0,
+     "confidence": 5,
+     "dk_ml": "BKN +455 / OKC -620 (opened +373/-486) → de-vig OKC 82.7%",
+     "dk_devig": {
+      "abbr": "OKC",
+      "pct": 82.7
+     },
+     "pm_ml": "BKN 17.5¢ / OKC 82.5¢ ($23k) · gap −0.2",
+     "spread": {
+      "dk": "OKC -11.5 (opened -11.5; open-market -12.5)",
+      "pm": "Thunder -11.5: 52.5 / Nets 47.5; -10.5: 55.5 / 44.5"
+     },
+     "total": {
+      "dk": "222.5 (opened 222.5)",
+      "pm": "O/U 222.5: Over 49.5; 221.5: Over 52.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 82.5,
+     "edge": -5.5,
+     "dk_pick_pct": 82.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "OKC: Holmgren, Jalen Williams, Wallace, Jaylin Williams, Sorber Out (all in recent form). BKN: Traore, Wagner Out. Rest: both one day (BKN → OKC travel).",
+     "injury_flags": [
+      "Holmgren, Jalen Williams, Wallace, Jaylin Williams, Sorber Out",
+      "Rest:"
+     ],
+     "view": "model OKC by 7.4 (72%) vs 82.7% → halfway → OKC ~77%. Thin-OKC fades are 4-0 ATS (L6), and Nets +11.5 is ~57% by my halfway number at 47.5¢, but this is a 10+ raw gap (L1: no stake on the dog side). The same matchup two nights ago was an 8-pt OKC win.",
+     "bet": "no stake. No-stake lean Nets +11.5 (47.5¢). Total: pass.",
+     "bet_bold": [
+      "Nets +11.5"
+     ],
+     "form": "BKN 5-15 (net −8.3; last six −8.7). OKC 11-10 (net +2.4; last six −2.7), won 109-101 at BKN on Mon (from 20 down; SGA 31) after losing four straight. H2H: OKC 109-101 two days ago (did not cover -8.5).",
+     "sentiment": "OKC 88% of ML tickets but only 70% of the money; spread 57% of tickets / 55% money on BKN; ML moved +373 → +455 toward OKC while the spread held. BPI OKC 86.3%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-IND-ATL",
+     "n": 8,
+     "away": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-03T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "win_pct": 67.0,
+     "confidence": 4,
+     "dk_ml": "IND +180 / ATL -217 (opened +191/-230) → de-vig ATL 65.7%",
+     "dk_devig": {
+      "abbr": "ATL",
+      "pct": 65.7
+     },
+     "pm_ml": "IND 34.5¢ / ATL 65.5¢ ($31k) · gap −0.2",
+     "spread": {
+      "dk": "ATL -5.5 (opened -6.5; open-market -6.5)",
+      "pm": "Hawks -5.5: 51.5 / 48.5; -6.5: 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "227.5 (opened 230.5)",
+      "pm": "O/U 227.5: Over 46.5; 226.5: Over 48.5; 225.5: Over 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 65.5,
+     "edge": 1.5,
+     "dk_pick_pct": 65.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "both teams not yet submitted (both B2B). Haliburton expected to sit (said so post-game; ESPN feed \"Out, rest\"; secondary until filed), McConnell played 18 min Tue; Furphy, Sheppard Out. ATL: McCollum, Landale, Gueye, Newell, Veesaar Out (all in recent form).",
+     "injury_flags": [
+      "both teams not yet submitted",
+      "Haliburton expected to sit"
+     ],
+     "view": "model ATL by 5.4, 67%, right on the market. Haliburton's rest is nearly free in my numbers (IND played 16 of 21 without him). Coin flip at -5.5. Total: model 224.5 vs 227.5 with the sharp move my way → no-stake Under lean.",
+     "bet": "avoid sides. No-stake lean: Under 227.5 (53.5¢).",
+     "bet_bold": [],
+     "form": "IND 7-14 (net −3.2; last six −3.1), won 124-107 at CLE last night (Siakam 38, 69 second-half points). ATL 13-7 (net +3.5; last six +8.1), lost 100-105 at MIA last night after six straight wins. H2H: first meeting.",
+     "sentiment": "ATL 67% of ML tickets and money; IND +5.5 has 64% of tickets / 73% of money, line -6.5 → -5.5. Total: 85% of the money on the Under on 61% of tickets, line 230.5 → 227.5. BPI ATL 60.8%.",
+     "avoid": [
+      "Avoid (game note)",
+      "Pacers @ Hawks sides (both B2B, coin flip at -5.5)",
+      "all totals staked (IND-ATL Under is a no-stake lean)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-TOR-SAS",
+     "n": 9,
+     "away": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "home": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-03T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 77.0,
+     "confidence": 5,
+     "dk_ml": "TOR +484 / SA -670 (opened +426/-569) → de-vig SA 83.6%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 83.6
+     },
+     "pm_ml": "TOR 15.5¢ / SA 84.5¢ ($13k, thin) · gap +0.9",
+     "spread": {
+      "dk": "SA -13.5 (opened -12.5; open-market -12.5)",
+      "pm": "Spurs -13.5: 50.5 / Raptors 49.5; -12.5: 53.5 / 46.5"
+     },
+     "total": {
+      "dk": "214.5 (opened 217.5)",
+      "pm": "O/U 215.5: Over 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 84.5,
+     "edge": -7.5,
+     "dk_pick_pct": 83.6,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "SA: Castle Out (hip management; 27/11/8 Mon), Harris Out, Champagnie Q (hamstring); Wembanyama and Harper not listed (back). TOR: not yet submitted; Kawhi and Barrett were Out Tue (Kawhi absent from every TOR box in my log), Graves Q. Rest: TOR B2B (HOU → SA), SA one day.",
+     "injury_flags": [
+      "Castle Out",
+      "Wembanyama and Harper not listed",
+      "TOR: not yet submitted",
+      "Rest:"
+     ],
+     "view": "model SA by 6.5 (70%) vs 83.6% → 13.6 off → halfway → SA ~77%, margin ~10. Raptors +13.5 is ~61% on that number at 49.5¢, but it's a 10+ raw gap (L1), TOR is on a B2B with Barnes carrying a knee scare, and TOR hasn't filed. Unstaked.",
+     "bet": "no stake. No-stake lean Raptors +13.5 (49.5¢). Total: pass (10-pt model gap, L3).",
+     "bet_bold": [
+      "Raptors +13.5"
+     ],
+     "form": "TOR 8-12 (net +1.5; last six +4.5), lost 114-119 at HOU last night (Barnes 39, incl. 12 in the fourth after a knee scare). SA 17-5 (net +10.4; last six +8.4), lost 125-132 at MIL Mon without Wembanyama and Harper. H2H: first meeting.",
+     "sentiment": "SA 88% of ML tickets / 86% money, but 66% of spread tickets / 62% money on TOR +13.5; line still moved -12.5 → -13.5 toward SA (Wemby's return). Total down 3; 92% of total money on the Over. Dimers likes Raptors +12.5 (56.2%); Sports Mole SA -13.5; Predictem won't lay 13.5. BPI SA 84.1%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-SAC-PHX",
+     "n": 10,
+     "away": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "home": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-03T10:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "win_pct": 73.0,
+     "confidence": 5,
+     "dk_ml": "SAC +320 / PHX -408 (opened +315/-400) → de-vig PHX 77.1%",
+     "dk_devig": {
+      "abbr": "PHX",
+      "pct": 77.1
+     },
+     "pm_ml": "SAC 22.5¢ / PHX 77.5¢ ($14k, thin) · gap +0.4",
+     "spread": {
+      "dk": "PHX -9.5 (opened -10.5; open-market -10.5)",
+      "pm": "Suns -9.5: 50.5 / Kings 49.5; -10.5: 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "223.5 (opened 225.5)",
+      "pm": "O/U 223.5: Over 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -4.5,
+     "dk_pick_pct": 77.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "SAC: LaVine Out (absent all of my recent log), Simmons Out; Monk DNP Mon (not listed). PHX: not yet submitted (B2B); M. Williams Out (shoulder surgery). Rest: PHX B2B, SAC one day.",
+     "injury_flags": [
+      "LaVine Out",
+      "PHX: not yet submitted",
+      "Rest:"
+     ],
+     "view": "model PHX by 7.4; B2B (−1) → PHX by ~6.4, 70% raw vs 77.1% → just over the halfway trigger → PHX ~73%, margin ~8. Kings +9.5 ~55% at 49.5¢: ratings-only, thin book.",
+     "bet": "no stake. No-stake lean Kings +9.5 (49.5¢). Total: pass.",
+     "bet_bold": [],
+     "form": "SAC 2-18 (net −12.7; last six −10.4), lost 105-113 to NOP Mon. PHX 9-11 (net −2.1; last six −3.2), lost four straight incl. 94-104 to LAC last night (Booker 13 on 0-8 first half). H2H: PHX 128-107 at SAC, Nov 19.",
+     "sentiment": "PHX 87% of ML tickets / 81% money; spread 53% tickets / 58% money on SAC; line -10.5 → -9.5. BPI PHX 80.6%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-03-MIN-LAC",
+     "n": 11,
+     "away": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "home": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-03T11:30:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "win_pct": 68.0,
+     "confidence": 5,
+     "dk_ml": "MIN -216 / LAC +179 (opened -200/+167) → de-vig MIN 65.6%",
+     "dk_devig": {
+      "abbr": "MIN",
+      "pct": 65.6
+     },
+     "pm_ml": "MIN 66.5¢ / LAC 33.5¢ ($24k) · gap +0.9",
+     "spread": {
+      "dk": "MIN -5.5 (opened -4.5; open-market -4.5)",
+      "pm": "Timberwolves -5.5: 50.5 / 49.5; -4.5: 54.5 / 45.5"
+     },
+     "total": {
+      "dk": "214.5 (opened 216.5)",
+      "pm": "O/U 216.5: Over 46.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 66.5,
+     "edge": 1.5,
+     "dk_pick_pct": 65.6,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "both not yet submitted (both B2B). Tue's status: MIN Edwards (knee surgery), Ball (ankle, now \"doubtful\" per RotoGrinders), DiVincenzo, J. Clark Out; LAC Beal Out (ESPN return date Dec 6), J. Miller Out, Niederhauser DTD.",
+     "injury_flags": [
+      "both not yet submitted",
+      "Beal Out"
+     ],
+     "view": "model MIN by 6.0, 68% (MIN has played most of the season without Edwards, so no extra trim; both on a B2B, no rest edge). MIN ML 66.5¢ is ~1.5¢ under; -5.5 at 50.5¢ is ~51.5%. No edge worth a stake.",
+     "bet": "avoid. Total: pass.",
+     "bet_bold": [],
+     "form": "MIN 16-6 (net +9.7, best DRtg 102.6; last six +10.6), won 113-104 at POR last night without Edwards and Ball. LAC 5-15 (net −5.9; last six −5.7), won 104-94 at PHX last night (first road win; Garland 28). H2H: first meeting in my log.",
+     "sentiment": "MIN 80% of ML tickets / 92% of money; spread 65% tickets / 72% money on MIN, line -4.5 → -5.5. Total: 81% of tickets on the Over but money split 53/47, line 216.5 → 214.5. BPI MIN 72.9%.",
+     "avoid": [
+      "Avoid (game note)",
+      "Timberwolves @ Clippers (fair price, both B2B, neither filed)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "Celtics over Hornets, 80% (conf 6). Healthier, far better defense (DRtg 104.0 vs 113.0); CHA without Knueppel and Schröder. Risk: BOS's run of one-possession losses; -12.5 is a lot.",
+     "Spurs over Raptors, 77% (conf 5). Wembanyama and Harper back; TOR on a B2B without Kawhi and Barrett, Barnes carrying a knee scare. Castle's absence is why I take no side on -13.5.",
+     "Thunder over Nets, 77% (conf 5). SGA vs a 5-15 BKN (net −8.3) at home; thin OKC still beat BKN by 8 on Monday."
+    ],
+    "underdogs": [
+     "Raptors +13.5 at 49.5¢ (\"Spread: Spurs (-13.5)\"): ~61% by my halfway number; Dimers agrees. Unstaked (10+ raw gap rule, TOR not filed).",
+     "Hornets +12.5 at 51.5¢ (\"Spread: Celtics (-12.5)\"): ~57%; [RLM-track] tag, unstaked.",
+     "Nets +11.5 at 47.5¢ (\"Spread: Thunder (-11.5)\"): ~57%; thin-OKC fades 4-0 ATS, but 10+ raw gap → unstaked.",
+     "Pelicans +8.5 at 47.5¢ (\"Spread: Lakers (-8.5)\"): ~57%; NOP's three Q returners decide it. Unstaked.",
+     "76ers +6.5 at 48.5¢ (\"Spread: Nuggets (-6.5)\"): ~68% only if Embiid AND LeBron both play (conditional ≤60¢).",
+     "Kings +9.5 (49.5¢): ~55%, thin book, no stake."
+    ],
+    "avoid": [
+     "Nuggets @ 76ers sides unless the conditional fires (PHI not filed; ~80% both stars rest)",
+     "Grizzlies @ Pistons (Cade Q, MEM not filed, no edge either branch)",
+     "Pacers @ Hawks sides (both B2B, coin flip at -5.5)",
+     "Timberwolves @ Clippers (fair price, both B2B, neither filed)",
+     "all totals staked (IND-ATL Under is a no-stake lean)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 208-103 · ATS 9-17 · Totals 11-9 · Core value 3-3 · Small value 40-41 (≈ +0.43u) · Best-lean stakes 9-9 + 1 early exit · Pre-report entries 6-0 · Brier me 0.208 / DK 0.204 / PM 0.206 · Crisp real money 16-13 + 1 early exit, ≈ −$7.07 (est. cash ≈ $54.02, not screenshot-verified; no open positions)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1. **Celtics** over Hornets, 80% (conf 6). Healthier, far better defense (DRtg 104.0 vs 113.0); CHA without Knueppel and Schröder. Risk: BOS's run of one-possession losses; -12.5 is a lot.\n2. **Spurs** over Raptors, 77% (conf 5). Wembanyama and Harper back; TOR on a B2B without Kawhi and Barrett, Barnes carrying a knee scare. Castle's absence is why I take no side on -13.5.\n3. **Thunder** over Nets, 77% (conf 5). SGA vs a 5-15 BKN (net −8.3) at home; thin OKC still beat BKN by 8 on Monday.",
+    "underdogs": "- **Raptors +13.5 at 49.5¢** (\"Spread: Spurs (-13.5)\"): ~61% by my halfway number; Dimers agrees. Unstaked (10+ raw gap rule, TOR not filed).\n- **Hornets +12.5 at 51.5¢** (\"Spread: Celtics (-12.5)\"): ~57%; [RLM-track] tag, unstaked.\n- **Nets +11.5 at 47.5¢** (\"Spread: Thunder (-11.5)\"): ~57%; thin-OKC fades 4-0 ATS, but 10+ raw gap → unstaked.\n- **Pelicans +8.5 at 47.5¢** (\"Spread: Lakers (-8.5)\"): ~57%; NOP's three Q returners decide it. Unstaked.\n- **76ers +6.5 at 48.5¢** (\"Spread: Nuggets (-6.5)\"): ~68% **only if Embiid AND LeBron both play** (conditional ≤60¢).\n- Kings +9.5 (49.5¢): ~55%, thin book, no stake.",
+    "avoid": "Nuggets @ 76ers sides unless the conditional fires (PHI not filed; ~80% both stars rest), Grizzlies @ Pistons (Cade Q, MEM not filed, no edge either branch), Pacers @ Hawks sides (both B2B, coin flip at -5.5), Timberwolves @ Clippers (fair price, both B2B, neither filed), **all totals** staked (IND-ATL Under is a no-stake lean).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 208-103 · ATS 9-17 · Totals 11-9 · Core value 3-3 · Small value 40-41 (≈ +0.43u) · Best-lean stakes 9-9 + 1 early exit · Pre-report entries 6-0 · Brier me 0.208 / DK 0.204 / PM 0.206 · Crisp real money 16-13 + 1 early exit, ≈ −$7.07 (est. cash ≈ $54.02, not screenshot-verified; no open positions)."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-03-TOR-SAS",
+     "team": "TOR",
+     "kind": "spread",
+     "line": 13.5,
+     "side": null,
+     "selection": "TOR +13.5",
+     "price": 49.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Raptors +13.5 at 49.5¢ (\"Spread: Spurs (-13.5)\"): ~61% by my halfway number; Dimers agrees. Unstaked (10+ raw ga",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "TOR @ SAS",
+     "polymarket": {
+      "event": "Raptors vs. Spurs",
+      "market": "Spread: Spurs (-13.5)",
+      "outcome": "Raptors",
+      "price_raw": 49.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-03-CHA-BOS",
+     "team": "CHA",
+     "kind": "spread",
+     "line": 12.5,
+     "side": null,
+     "selection": "CHA +12.5",
+     "price": 51.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Hornets +12.5 at 51.5¢ (\"Spread: Celtics (-12.5)\"): ~57%; [RLM-track] tag, unstaked.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "CHA @ BOS",
+     "polymarket": {
+      "event": "Hornets vs. Celtics",
+      "market": "Spread: Celtics (-12.5)",
+      "outcome": "Hornets",
+      "price_raw": 51.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-03-BKN-OKC",
+     "team": "BKN",
+     "kind": "spread",
+     "line": 11.5,
+     "side": null,
+     "selection": "BKN +11.5",
+     "price": 47.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Nets +11.5 at 47.5¢ (\"Spread: Thunder (-11.5)\"): ~57%; thin-OKC fades 4-0 ATS, but 10+ raw gap → unstaked.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "BKN @ OKC",
+     "polymarket": {
+      "event": "Nets vs. Thunder",
+      "market": "Spread: Thunder (-11.5)",
+      "outcome": "Nets",
+      "price_raw": 47.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-03-LAL-NOP",
+     "team": "NOP",
+     "kind": "spread",
+     "line": 8.5,
+     "side": null,
+     "selection": "NOP +8.5",
+     "price": 47.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Pelicans +8.5 at 47.5¢ (\"Spread: Lakers (-8.5)\"): ~57%; NOP's three Q returners decide it. Unstaked.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "LAL @ NOP",
+     "polymarket": {
+      "event": "Lakers vs. Pelicans",
+      "market": "Spread: Lakers (-8.5)",
+      "outcome": "Pelicans",
+      "price_raw": 47.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-03-DEN-PHI",
+     "team": "PHI",
+     "kind": "spread",
+     "line": 6.5,
+     "side": null,
+     "selection": "PHI +6.5",
+     "price": 48.5,
+     "units": null,
+     "tier": null,
+     "condition": "only if Embiid AND LeBron both play (conditional ≤60¢",
+     "context": "76ers +6.5 at 48.5¢ (\"Spread: Nuggets (-6.5)\"): ~68% only if Embiid AND LeBron both play (conditional ≤60¢).",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "DEN @ PHI",
+     "polymarket": {
+      "event": "Nuggets vs. 76ers",
+      "market": "Spread: Nuggets (-6.5)",
+      "outcome": "76ers",
+      "price_raw": 48.5
+     },
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [
+    "APPROVED RULE (11-20): one stake for the best lean (Mavericks ML). The only other bet is a conditional on a named fact (Embiid AND LeBron both active → 76ers +6.5). Ratings-only edges (Hornets +12.5, Nets +11.5, Pelicans +8.5, Raptors +13.5, Kings +9.5, Bucks +7.5) stay unstaked leans.",
+    "L1 (5+ below the market on a favorite with no named roster fact → halfway; a 10+ raw gap means don't stake the dog side): changes four calls. LAL raw 63% vs DK 75.9% → 69%; OKC raw 72% vs 82.7% → 77%; SA raw 70% vs 83.6% → 77%; NYK raw 65% vs 71.9% → 68%. TOR, BKN and NOP dog spreads are ~57-61% on those numbers but stay unstaked. MEM-DET (raw DET 53% vs 69.6%) gets the stale-roster check instead: re-weighted to the current, much thinner MEM roster → DET 71%.",
+    "Big disagreements are 32-63: DAL raw 61% vs 52.5% → I move halfway to 56% before calling it the best lean. The market has also moved my way (DAL +1.5 → -1.5) with 91% of spread money on DAL, so I'm not fighting the money.",
+    "L2 (grade who's left; a team that has played through an absence isn't trimmed again; a secondary \"Out\" is still Q): Banchero, Isaac, Nelson, Penda (ORL), Knueppel/Schröder (CHA), LaVine (SAC), Murray (NOP), Holmgren/J. Williams/Wallace (OKC), Edwards (MIN), Kawhi/Barrett (TOR) were all absent for most or all of my recent logs, so they're priced and get no extra trim. Haliburton \"Out (rest)\" is a secondary-source status (ESPN feed + his own quote), but my IND ratings are 16 of 21 games without him, so it barely matters.",
+    "L2 (B2B second night: price a star's rest risk near 50% when floated, confidence ≤4 until the team files): DEN-PHI conf 4, priced as ~80% that Embiid and LeBron both sit (Sixers Wire, ESPN, neither has played both ends this season).",
+    "L4 (soft-adjustment cap ~2 pts; B2B ≤1 pt): PHX's B2B vs rested SAC = −1 pt only; TOR's B2B = −1 pt.",
+    "L6 (extreme home/road splits are small samples): ORL 0-7 ATS at home / 8-4 ATS on the road and MEM 10-2 on the road get no margin.",
+    "L3 (totals): CHA-BOS (model 216 vs 205.5) and TOR-SA (224.5 vs 214.5) are 10-pt gaps = stale-model, no stake. IND-ATL Under 227.5 has the move my way (230.5 → 227.5, 85% of money on the Under) with my 224.5: no-stake lean only. No totals staked.",
+    "L8 (pass on a favorite when PM is 2-3¢ richer than DK): none tonight; the largest gap is LAL +1.6.",
+    "L9 (news sweep, flag 2+ pt moves, coaching changes): no coaching change surfaced in the sources I read (not exhaustive). Flagged moves: ORL-DAL 3 pts toward DAL; IND-ATL total −3; DEN-PHI total +3 and DEN -5.5 → -6.5; TOR-SA total −3; BKN-OKC ML +373 → +455. Recheck at the check times.",
+    "Pending proposal: held-RLM dogs (tag only, excluding moves explained by either side's filing): Hornets +12.5 qualifies (BOS 58% of spread tickets, -13.5 → -12.5, BOS's report shows no new Out) → [RLM-track], unstaked. LAL -9.5 → -8.5 is explained by NOP's returns (Murphy Probable; Jones, Missi, Mathurin Q after all three sat Mon) → excluded.",
+    "11-19 timing / 11-24 fill-or-cancel / 11-29 \"a 5¢+ move my way means news on the other side\": checks 10-15 min before tip; up to 2¢ over the limit is OK, more → skip/cancel and log \"skipped on price\"; re-read both reports if a price jumps my way.",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1203/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -30812,7 +31646,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-02T14:39:05+08:00",
+  "fetched_at": "2026-12-02T23:38:21+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
