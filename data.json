@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T14:29:14+08:00",
+ "generated_at": "2026-12-03T23:33:03+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-03",
+ "latest_preview_date": "2026-12-04",
  "latest_review_date": "2026-12-03",
  "days": [
   {
@@ -29113,6 +29113,332 @@
      "Every score and stat above comes from ESPN's box scores and AP recaps (MIN-LAC from the ESPN box and play-by-play only; no AP recap yet). Possession counts are my own estimates from the box (FGA − OREB + TO + 0.44 × FTA). DK opens and closes come from ESPN's pickcenter; Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip. Injury timing comes from the NBA's official reports. The Crisp price, stake and cash figures come from the fill, order and portfolio screenshots (23:41-23:42 MYT Dec 2). Not verified: the Mavericks settlement and post-settlement cash (no screenshot, but a lost position pays $0); whether any routine ran at the 07:45 check (no transcript or screenshot; the trigger was not met either way); the reason for Gobert's DNP beyond \"coach's decision\"."
     ]
    }
+  },
+  {
+   "date": "2026-12-04",
+   "file": "preview-2026-12-04.md",
+   "written": "~23:30-00:15 MYT Thu Dec 3",
+   "games": [
+    {
+     "id": "2026-12-04-WSH-MIA",
+     "n": 1,
+     "away": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "home": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-04T08:30:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "win_pct": 76.0,
+     "confidence": 6,
+     "dk_ml": "WSH +360 / MIA -467 (opened +368/-478) → de-vig MIA 79.1%",
+     "dk_devig": {
+      "abbr": "MIA",
+      "pct": 79.1
+     },
+     "pm_ml": "WSH 20.5¢ / MIA 79.5¢ ($65k) · gap +0.4",
+     "spread": {
+      "dk": "MIA -10.5 (opened -10.5; FD -10.5)",
+      "pm": "Heat -10.5: 49.5 / Wizards 50.5; -9.5: 54.5 / 45.5; -11.5: 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "232.5 (opened 232.5; consensus 231.5, FD 230.5)",
+      "pm": "O/U 231.5: Over 48.5; 232.5: Over 47.5; 230.5: Over 52.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 79.5,
+     "edge": -3.5,
+     "dk_pick_pct": 79.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "WSH: Champagnie, Vukcevic, Watkins Out (all absent from my recent log); Davis, Young, George, Dybantsa not listed. MIA: Giannis Available (posterior tibialis tightness), Larsson Available; Herro absent from all of my log. Rest: WSH two days, MIA one.",
+     "injury_flags": [
+      "Giannis Available",
+      "Rest:"
+     ],
+     "view": "raw model MIA by 6.1 (69%) is stale vs the current WSH slide; re-weighted → MIA by ~9, 76%. Wizards +10.5 is ~55% on that number, but it's the dog side of a 10-pt raw gap (L1) and ratings-only, so no stake. MIA ML at 79.5¢ is ~3.5¢ rich vs my 76%.",
+     "bet": "no stake (no-stake lean: Wizards +10.5). Total: pass.",
+     "bet_bold": [],
+     "form": "WSH 7-14 (net −6.7; last six −4.2, last three −18.0), lost three straight incl. 103-115 at CHA Mon; Keefe fired 11-28. MIA 13-7 (net +1.2; last six +3.7), won 10 of 11 (per Sportsbook Wire), 105-100 over ATL Tue (Giannis 27, K. Thompson 27); 3-1 since Giannis entered my log (11-25). H2H: MIA swept 2025-26 4-0 by 16-31 (Bettors Insider; different rosters).",
+     "sentiment": "MIA 89% of ML tickets / 79% money; spread 57% tickets / 63% money on MIA; line flat at -10.5; total 56% tickets / 60% money on the Over, but the total dipped to 230.5-231.5 at several books. Bettors Insider and numberFire (83.4%) back MIA; BPI 76.0%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-04-CLE-CHI",
+     "n": 2,
+     "away": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "home": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-04T09:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "win_pct": 52.0,
+     "confidence": 3,
+     "dk_ml": "CLE -162 / CHI +136 (opened -163/+137) → de-vig CLE 59.3%",
+     "dk_devig": {
+      "abbr": "CLE",
+      "pct": 59.3
+     },
+     "pm_ml": "CLE 59.5¢ / CHI 40.5¢ ($38k) · gap +0.2",
+     "spread": {
+      "dk": "CLE -3.5 (opened -4.5; open-market -4.5; FD had -4.5 earlier)",
+      "pm": "Cavaliers -3.5: 51.5 / Bulls 48.5; -4.5: 46.5 / 53.5; -2.5: 54.5 / 45.5"
+     },
+     "total": {
+      "dk": "236.5 (opened 240.5)",
+      "pm": "O/U 237.5: Over 48.5; 235.5: Over 53.5; 238.5: Over 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 59.5,
+     "edge": -7.5,
+     "dk_pick_pct": 59.3,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "CLE: Harden Questionable (illness; missed Tue), Mobley Out (toe; ESPN return Dec 10), Tomlin Out. CHI: Powell Out (hamstring, 5th straight), C. Wilson Out (hand, absent all log), L. Miller Probable. Rest: both one day; CLE travels.",
+     "injury_flags": [
+      "Harden Questionable (illness; missed Tue)",
+      "Rest:"
+     ],
+     "view": "raw model CLE by 0.2 (51%); halfway to the market → CLE ~55%; trim for the four-game skid (L6). Harden plays (~55%): CLE by ~1.9 → Bulls +3.5 ≈ 55%. Harden out (~45%): CHI by ~0.7 → Bulls +3.5 ≈ 63%. Blend CLE by ~0.6, CLE 52%; Bulls +3.5 ≈ 59% vs 48.5¢ mid / 49¢ ask. Bulls ML (40.5¢) is ~7¢ under my 48%, but small-dog MLs are 1-6 since 11-05 (L4), so take the points. Risk: Mitchell (27+ in five straight) vs a CHI defense that's only 10th over its last 10 games.",
+     "bet": "✅ Best lean, PRE-REPORT ENTRY: Bulls +3.5 ≤50¢, 10 shares (both branches ≥ fair+3¢). Add-on conditional: Harden OUT → add Bulls (see order sheet). Total: pass.",
+     "bet_bold": [
+      "Best lean, PRE-REPORT ENTRY: Bulls +3.5 ≤50¢, 10 shares",
+      "Harden OUT → add Bulls"
+     ],
+     "form": "CLE 9-12 (net −0.7 season; last six −8.1, last three −13.5), four straight losses, 2-7 on the road; without Mobley 3-6 and allowing 122.1 ppg (FanDuel Research). CHI 8-12 (net −4.9 season; last six +2.1), four straight wins incl. 123-117 over NYK Tue from 17 down (Buzelis 26, J. Smith 26), 4-1 since Powell went out. H2H: split: CLE 126-115 (11-17, at CLE), CHI 122-108 (11-24, at CHI).",
+     "sentiment": "ML: 55% of tickets on CLE but 63% of the money on CHI; spread 60% tickets / 62% money on CHI +3.5; line -4.5 → -3.5 toward CHI (matches Harden's Q, so I treat it as priced news). Total down 4 with tickets split. SI and FanDuel Research both take the Bulls with the points; BPI CLE 61.2%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-04-UTA-POR",
+     "n": 3,
+     "away": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "home": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-04T11:00:00+08:00",
+     "status_note": null,
+     "pick": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "win_pct": 75.0,
+     "confidence": 6,
+     "dk_ml": "UTA +320 / POR -408 (open-market +368/-478) → de-vig POR 77.1%",
+     "dk_devig": {
+      "abbr": "POR",
+      "pct": 77.1
+     },
+     "pm_ml": "UTA 22.5¢ / POR 77.5¢ ($26k) · gap +0.4",
+     "spread": {
+      "dk": "POR -10.5 (opened -11.5; open-market -11.5)",
+      "pm": "Trail Blazers -10.5: 49.5 / Jazz 50.5"
+     },
+     "total": {
+      "dk": "224.5 (opened 224.5)",
+      "pm": "O/U 224.5: Over 51.5; 222.5: Over 56.5; 226.5: Over 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -2.5,
+     "dk_pick_pct": 77.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "UTA: Markkanen, Jaren Jackson Jr. Out (absent all of my log), Mykhailiuk Out (3rd straight), J. Green Out. POR: Lillard Out (calf management, 4th straight; POR 2-1 in the first three), Sharpe, Yang, Krejci Out; R. Williams III Q (illness), Youngblood Q; Avdija off the report; Morant starting. Rest: both one day.",
+     "injury_flags": [
+      "Lillard Out",
+      "Rest:"
+     ],
+     "view": "model POR by 8.4, 75% (no trim for Lillard: priced and POR has played through it; no credit for UTA's two-game run, L6). Jazz +10.5 ~57% on my number, ratings-only → unstaked lean. POR ML at 77.5¢ ≈ fair.",
+     "bet": "no stake (no-stake lean: Jazz +10.5). Total: pass.",
+     "bet_bold": [],
+     "form": "UTA 5-17 (net −6.4; last six −4.8), won two straight (112-105 vs PHX, 114-110 at GS Tue; Bailey 26). POR 14-7 (net +6.1, DRtg 107.2; last six +6.1), lost 104-113 to MIN Tue; 7-0 vs sub-.500 teams (SI). H2H: POR won 112-90 at UTA on 10-31 (my log).",
+     "sentiment": "POR 84% of ML tickets / 72% money; but spread 61% tickets / 70% money on UTA +10.5, line -11.5 → -10.5. Total 57% Over. SI backs POR -10.5; BPI POR 81.0%.",
+     "avoid": [],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "Heat over Wizards, 76% (conf 6). Giannis-led MIA has won 10 of 11; WSH lost three straight by 12-25 after the coaching change. Risk: WSH has Davis/Young talent; -10.5 is a lot.",
+     "Trail Blazers over Jazz, 75% (conf 6). Far better defense (DRtg 107.2 vs 112.4); UTA still without Markkanen and Jackson Jr. Risk: Lillard out, money on UTA +10.5.",
+     "Bulls +3.5 cover vs Cavaliers, ~59% (conf 4). CLE's Mobley-less defense and four-game skid vs a CHI team on a four-game run; Harden Q."
+    ],
+    "underdogs": [
+     "Bulls +3.5 at 48.5¢ (\"Spread: Cavaliers (-3.5)\"): ~59% blended (55% if Harden plays, 63% if he sits). Staked (best lean, pre-report entry). Bulls ML 40.5¢ (~48% fair) is an upset shot, but I take the points.",
+     "Jazz +10.5 at 50.5¢ (\"Spread: Trail Blazers (-10.5)\"): ~57%, money agrees; ratings-only, unstaked.",
+     "Wizards +10.5 at 50.5¢ (\"Spread: Heat (-10.5)\"): ~55%; dog side of a 10-pt stale gap, unstaked."
+    ],
+    "avoid": [
+     "Heat and Trail Blazers MLs (fair to rich at 79.5¢/77.5¢)",
+     "laying -10.5 with either favorite",
+     "all totals (no model edge)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 214-108 · ATS 9-17 · Totals 11-9 · Core value 3-3 · Small value 40-42 (≈ −0.11u) · Best-lean stakes 9-10 + 1 early exit · Pre-report entries 6-0 · Brier me 0.209 / DK 0.206 / PM 0.207 · Crisp real money 16-14 + 1 early exit, ≈ −$12.49 (cash ≈ $48.60; no open positions)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1. **Heat** over Wizards, 76% (conf 6). Giannis-led MIA has won 10 of 11; WSH lost three straight by 12-25 after the coaching change. Risk: WSH has Davis/Young talent; -10.5 is a lot.\n2. **Trail Blazers** over Jazz, 75% (conf 6). Far better defense (DRtg 107.2 vs 112.4); UTA still without Markkanen and Jackson Jr. Risk: Lillard out, money on UTA +10.5.\n3. **Bulls +3.5** cover vs Cavaliers, ~59% (conf 4). CLE's Mobley-less defense and four-game skid vs a CHI team on a four-game run; Harden Q.",
+    "underdogs": "- **Bulls +3.5 at 48.5¢** (\"Spread: Cavaliers (-3.5)\"): ~59% blended (55% if Harden plays, 63% if he sits). **Staked (best lean, pre-report entry).** Bulls ML 40.5¢ (~48% fair) is an upset shot, but I take the points.\n- **Jazz +10.5 at 50.5¢** (\"Spread: Trail Blazers (-10.5)\"): ~57%, money agrees; ratings-only, unstaked.\n- **Wizards +10.5 at 50.5¢** (\"Spread: Heat (-10.5)\"): ~55%; dog side of a 10-pt stale gap, unstaked.",
+    "avoid": "Heat and Trail Blazers MLs (fair to rich at 79.5¢/77.5¢), laying -10.5 with either favorite, **all totals** (no model edge).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 214-108 · ATS 9-17 · Totals 11-9 · Core value 3-3 · Small value 40-42 (≈ −0.11u) · Best-lean stakes 9-10 + 1 early exit · Pre-report entries 6-0 · Brier me 0.209 / DK 0.206 / PM 0.207 · Crisp real money 16-14 + 1 early exit, ≈ −$12.49 (cash ≈ $48.60; no open positions)."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-04-CLE-CHI",
+     "team": "CHI",
+     "kind": "spread",
+     "line": 3.5,
+     "side": null,
+     "selection": "CHI +3.5",
+     "price": 48.5,
+     "units": null,
+     "tier": null,
+     "condition": "if Harden plays, 63% if he sits",
+     "context": "Bulls +3.5 at 48.5¢ (\"Spread: Cavaliers (-3.5)\"): ~59% blended (55% if Harden plays, 63% if he sits). Staked",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "CLE @ CHI",
+     "polymarket": {
+      "event": "Cavaliers vs. Bulls",
+      "market": "Spread: Cavaliers (-3.5)",
+      "outcome": "Bulls",
+      "price_raw": 48.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-04-CLE-CHI",
+     "team": "CHI",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "CHI ML",
+     "price": 40.5,
+     "units": null,
+     "tier": "lean",
+     "condition": null,
+     "context": "best lean, pre-report entry). Bulls ML 40.5¢ (~48% fair) is an upset shot, but I take the points.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "CLE @ CHI",
+     "polymarket": {
+      "event": "Cavaliers vs. Bulls",
+      "market": "Cavaliers vs. Bulls",
+      "outcome": "Bulls",
+      "price_raw": 40.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-04-UTA-POR",
+     "team": "UTA",
+     "kind": "spread",
+     "line": 10.5,
+     "side": null,
+     "selection": "UTA +10.5",
+     "price": 50.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Jazz +10.5 at 50.5¢ (\"Spread: Trail Blazers (-10.5)\"): ~57%, money agrees; ratings-only, unstaked.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "UTA @ POR",
+     "polymarket": {
+      "event": "Jazz vs. Trail Blazers",
+      "market": "Spread: Trail Blazers (-10.5)",
+      "outcome": "Jazz",
+      "price_raw": 50.5
+     },
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-04-WSH-MIA",
+     "team": "WSH",
+     "kind": "spread",
+     "line": 10.5,
+     "side": null,
+     "selection": "WSH +10.5",
+     "price": 50.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Wizards +10.5 at 50.5¢ (\"Spread: Heat (-10.5)\"): ~55%; dog side of a 10-pt stale gap, unstaked.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "WSH @ MIA",
+     "polymarket": {
+      "event": "Wizards vs. Heat",
+      "market": "Spread: Heat (-10.5)",
+      "outcome": "Wizards",
+      "price_raw": 50.5
+     },
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [
+    "APPROVED RULE (11-20): one stake for the best lean (Bulls +3.5). The only other bet is a conditional add-on on a named fact (Harden OUT → add Bulls). Ratings-only edges (Wizards +10.5, Jazz +10.5) stay unstaked leans.",
+    "L1 (5+ below the market on a favorite with no named fact → halfway; 10+ raw gap → stale check, don't stake the dog side): changes two calls. MIA raw 69% vs DK 79.1%: stale check re-weighted to the current rosters (MIA with Giannis 3-1, won 10 of 11; WSH lost three straight by 12-25, net −18 over the last three) → MIA 76%; Wizards +10.5 stays unstaked. CLE raw 51% vs 59.3% → halfway 55% before the Harden branch (below).",
+    "L2 (grade who's left; a secondary-source status is still Q; long absences are priced): Mobley (9 straight missed), Markkanen and Jaren Jackson Jr. (absent all of my log), Sharpe, Yang, Powell (5 straight) and C. Wilson are priced and get no extra trim. Harden is Questionable (illness; missed Tue's 107-124 loss to IND), so CLE-CHI is priced in two branches.",
+    "L6 (game three = trend, same roster; two good games by a bad team aren't): CLE's four-game skid (L by 14, 19, 5, 17) is the same Mobley-less roster, so I trim it. UTA's two straight wins (PHX, @GS) get no credit.",
+    "L8 timing (12-03: place a ratings-only best lean at the T-10-15 check unless the preview names a reason the price will move against me): the reason here is named: if Harden is ruled OUT, Bulls +3.5 will reprice up. Both branches clear fair by ≥3¢ (55% / 63% vs 49¢ ask), so it's a PRE-REPORT ENTRY (6-0 so far) placed now at 10 shares.",
+    "L4 (dogs-with-points 9-14 staked; don't stake a dog spread on a model gap alone): the Bulls stake rests on named facts (CLE without Mobley 3-6 and allowing 122 ppg per FanDuel; Harden Q), not ratings alone. The two +10.5 dogs stay unstaked.",
+    "L1 money split (hard pass only when money runs ~30+ pts ahead of tickets against me): none against my sides. CLE-CHI: 63% of ML money on CHI on 45% of tickets (soft gap my way, input only). The CLE -4.5 → -3.5 move matches Harden's Q (priced news, no RLM bump).",
+    "L3 (totals): all three model totals are within ~3 pts of the market (WSH-MIA 229.6 vs 231.5-232.5; CLE-CHI 233.9 vs 236.5, already down from 240.5; UTA-POR 223.6 vs 224.5). No totals.",
+    "L8 (pass on a favorite when PM is 2-3¢ richer than DK): none; the largest gap is +0.4¢ (MIA, POR).",
+    "L9 (news sweep, coaching changes): WSH fired Keefe on 11-28 ET and has lost both games since (ORL by 25, CHA by 12); interim coach name not verified. No other coaching change surfaced in my sources (not exhaustive). Flagged moves: CLE-CHI total −4 (240.5 → 236.5), CLE -4.5 → -3.5; UTA-POR POR -11.5 → -10.5. Recheck at the check time.",
+    "11-19 timing / 11-24 fill-or-cancel / 11-29 \"a 5¢+ move my way means news on the other side\": check 10-15 min before tip; up to 2¢ over the limit is OK, more → skip/cancel and log \"skipped on price\"; re-read both reports if the price jumps.",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1204/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -31884,7 +32210,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-03T14:29:14+08:00",
+  "fetched_at": "2026-12-03T23:33:03+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
