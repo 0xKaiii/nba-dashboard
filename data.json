@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T14:23:39+08:00",
+ "generated_at": "2026-12-04T23:32:04+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-04",
+ "latest_preview_date": "2026-12-05",
  "latest_review_date": "2026-12-04",
  "days": [
   {
@@ -29507,6 +29507,50 @@
      "Every score and stat above comes from ESPN's box scores and AP recaps. Possession counts are my own estimates from the box (FGA − OREB + TO + 0.44 × FTA). DK closes come from ESPN's pickcenter (preview values from my 23:28 MYT pull); Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip. Injury timing comes from the NBA's official reports. Not verified: whether the Bulls +3.5 order filled (no confirmation, no transcript access); Conwell's fourth-quarter points (AP 12 vs ESPN box 13 for the game); the \"6th straight POR win over UTA\" and \"14 of 17\" figures (AP only)."
     ]
    }
+  },
+  {
+   "date": "2026-12-05",
+   "file": "preview-2026-12-05.md",
+   "written": "~23:30–00:00 MYT Fri Dec 4",
+   "games": [],
+   "summary": {
+    "top3": [],
+    "underdogs": [
+     "Mavericks +8.5 at ~50¢ (Polymarket \"Spread: Spurs (-8.5)\" → Mavericks). Fair ~56% by my number. This is a no-stake lean under L1/L4.",
+     "Hawks ML at ~48¢ (Polymarket \"76ers vs. Hawks\" → Hawks). Fair ~51%. No stake (stale-model dog side)."
+    ],
+    "avoid": [
+     "76ers–Hawks (all markets). Both totals (model within 2 pts)."
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 217-108 · staked ATS 9-17 · totals 11-9 · Crisp 16-14 + 1 early exit, ≈ −$12.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "- Mavericks +8.5 at **~50¢** (Polymarket \"Spread: Spurs (-8.5)\" → Mavericks). Fair ~56% by my number. This is a **no-stake lean** under L1/L4.\n- Hawks ML at **~48¢** (Polymarket \"76ers vs. Hawks\" → Hawks). Fair ~51%. **No stake** (stale-model dog side).",
+    "avoid": "76ers–Hawks (all markets). Both totals (model within 2 pts).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 217-108 · staked ATS 9-17 · totals 11-9 · Crisp 16-14 + 1 early exit, ≈ −$12.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+   },
+   "buys": [],
+   "lessons_applied": [
+    "L1 (10+ raw gap → stale check, don't stake the dog side): this changes both calls. In PHI-ATL my raw model has ATL 57.6% against DK's 47.6%. PHI's season numbers include many games without Embiid or LeBron. With both playing they're 4-1 (L BOS 11-11; W ORL, MIL, @IND +24, MEM). Re-weighted, I get ATL ~51%. In SA-DAL my raw model has SA 61% against DK's 74.1%. SA's numbers include Wemby DNPs (11-24, 12-01) and a mostly-absent Fox. Re-weighted, I get SA 71%. In both games the dog side (ATL ML, DAL +8.5) stays unstaked.",
+    "L2 (grade who's left; long absences are priced): Jaylen Brown (PHI) has missed 5 of the last 6, McCollum (ATL) has been out since 11-19 with ATL 6-2 in that span, and Lively (DAL) has been absent all season in my log. None of them gets an extra trim. The PHI −3.5 → −1.5 move against 77% of spread tickets looks like Brown's Out tag being priced (Covers calls it \"a significant factor\"). It isn't a free RLM signal (12-01 lesson: check whether the report explains the move).",
+    "L3 (totals): both model totals are within ~2 pts of the market (PHI-ATL 225.3 vs 227.5; SA-DAL 223.8 vs 224.5), so I pass both.",
+    "L4 / APPROVED RULE (11-20): the edges tonight come from ratings only and rest on stale numbers, so neither is a stakeable best lean. The best-lean directive itself says to skip stale-model games. No unconditional stake tonight. Only named-fact conditionals are listed.",
+    "Crisp ops (12-04): last night's Bulls order failed twice (\"Event unavailable\"). Any order tonight must end with a \"Trade filled\" panel or a portfolio screenshot (L7 fill logging).",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1205/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -32330,7 +32374,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-04T14:23:39+08:00",
+  "fetched_at": "2026-12-04T23:32:04+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
