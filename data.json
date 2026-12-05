@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:18:05+08:00",
+ "generated_at": "2026-12-05T14:18:39+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-05",
  "latest_review_date": "2026-12-05",
@@ -29512,7 +29512,152 @@
    "date": "2026-12-05",
    "file": "preview-2026-12-05.md",
    "written": "~23:30–00:00 MYT Fri Dec 4",
-   "games": [],
+   "games": [
+    {
+     "id": "2026-12-05-PHI-ATL",
+     "n": 1,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-05T08:00:00+08:00",
+     "status_note": "NBA Cup QF; PHI 18-5, ATL 13-8",
+     "pick": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "win_pct": 51.0,
+     "confidence": 2,
+     "dk_ml": null,
+     "dk_devig": null,
+     "pm_ml": "PHI −120 / ATL +102 (open −158/+133) → de-vig ATL 47.6%",
+     "spread": {
+      "dk": "PHI −1.5 (open −3.5)",
+      "pm": "Spread 76ers (−1.5): 76ers 50.5 / Hawks 49.5. (−2.5): 46.5 / 53.5"
+     },
+     "total": {
+      "dk": "227.5 (open 227.5); open-market book 230.5",
+      "pm": "O/U 227.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": true,
+     "injuries": "PHI is without Jaylen Brown (hamstring management), Wade and Hukporti. Embiid, LeBron and Maxey are not listed. ATL is without McCollum (calf), Gueye, Newell and Veesaar; two-way players Castro and J. Wilson are Q. Projected ATL starters: Flemings, Alexander-Walker, Daniels, J. Johnson, Okongwu (Statiq/BALLDONTLIE).",
+     "injury_flags": [
+      "Jaylen Brown",
+      "Embiid, LeBron and Maxey are not listed.",
+      "McCollum"
+     ],
+     "view": null,
+     "bet": "Avoid (coin flip, and the stale-model dog side under L1). Conditional only: see the order sheet (Embiid or LeBron late scratch).",
+     "bet_bold": [
+      "Avoid"
+     ],
+     "form": "PHI ORtg 112.7 / DRtg 110.6 (Net +2.1), with the league's lowest turnover rate (12.0 TOV). Over the last 6 their Net is −0.3. They're 8-2 on the road. They beat MEM and DEN on Dec 1–2, the DEN game without Embiid or LeBron. ATL: ORtg 110.3 / DRtg 107.4 (Net +3.0), last-6 Net +6.0, but they lost the last two (@MIA by 5, vs IND by 8). They're only 5-4 at home and 8-4 on the road. Jalen Johnson has scored 26–29 in four straight. No meeting this season.",
+     "sentiment": "ML: PHI 79% of tickets / 73% of money. Spread: PHI 77% / 75%. Total: Over 56% of tickets / 50% of money. Despite that, the line came down 2 pts toward ATL, which is Brown news (above). The experts split: Dimers says PHI (58%), Covers says ATL (52%), BPI says 50/50.",
+     "avoid": [
+      "Avoid (game note)",
+      "76ers–Hawks (all markets). Both totals (model within 2 pts)."
+     ],
+     "result": {
+      "winner": "ATL",
+      "final_text": "ATL 107, PHI 98",
+      "scores": {
+       "ATL": 107,
+       "PHI": 98
+      },
+      "hit": true,
+      "reason": "Hawks 51%, conf 2: HIT, but it was a coin flip and I'm not claiming much. Close: DK 48.7% ATL / PM 48.5¢. The parts that held up: home court, Brown's absence and ATL's perimeter defense on Maxey (5-21).",
+      "grades": [
+       "Hawks 51%, conf 2: HIT, but it was a coin flip and I'm not claiming much. Close: DK 48.7% ATL / PM 48.5¢. The parts that held up: home court, Brown's absence and ATL's perimeter defense on Maxey (5-21). The part I missed: ATL's size and depth won the glass by 17, and I didn't price that. My speculation that the PHI stars would play full minutes came true (LeBron 36, Embiid 35, Maxey 40), and they still lost, because PHI's bench went 1-12."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-05-SAS-DAL",
+     "n": 2,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "tip_myt": "10:30",
+     "tip_iso": "2026-12-05T10:30:00+08:00",
+     "status_note": "NBA Cup QF; SA 18-5, DAL 12-9",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 71.0,
+     "confidence": 6,
+     "dk_ml": null,
+     "dk_devig": null,
+     "pm_ml": "SA −337 / DAL +271 (open −361/+288) → de-vig SA 74.1%",
+     "spread": {
+      "dk": "SA −8.5 (open −9.5); FanDuel −8.5, ML −355/+285",
+      "pm": "Spread Spurs (−8.5): Spurs 50.5 / Mavs 49.5"
+     },
+     "total": {
+      "dk": "224.5 (open 221.5); open-market book 223.5",
+      "pm": "O/U 224.5: 49.5/50.5 · 223.5: Over 51.5 · 225.5: Over 46.5 · 222.5: Over 54.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": false,
+     "injuries": "SA is without Tobias Harris (calf) and Quaintance. Wembanyama and Fox are not listed. DAL is without Lively (foot surgery), Biberovic and de Larrea; Caleb Martin and Sasser are Doubtful and Lawal is Q (all bench).",
+     "injury_flags": [
+      "Tobias Harris",
+      "Wembanyama and Fox are not listed.",
+      "Lively",
+      "Caleb Martin and Sasser are Doubtful"
+     ],
+     "view": null,
+     "bet": "Lean Mavericks +8.5 (unstaked, ratings-only and stale). I pass on the total (the Over steam is already priced). Spurs ML at 76¢ isn't value against my 71%. Conditional only: Wembanyama late scratch.",
+     "bet_bold": [
+      "Mavericks +8.5 (unstaked, ratings-only and stale)"
+     ],
+     "form": "SA ORtg 115.7 / DRtg 105.3 (Net +10.4, best in my log), last-6 Net +6.5. They're 10-3 at home and 8-2 on the road. Wembanyama has scored 25–50 in every game he's played since 11-15 (34 vs TOR Wed). Without him they went 1-1 (W @SAC 11-24, L @MIL 12-01), and they lost @POR with him (11-26). DAL: ORtg 109.8 / DRtg 110.3 (Net −0.5), last-6 +0.5, 7-4 at home. They've lost two straight (BOS by 24, ORL by 8) after five straight wins. Flagg is averaging 24.6/6.5/6.9, and Kyrie is back (15 in each of the last two). Head-to-head this season: SA 2-0 (won @DAL 122-106 on 10-25; won 112-111 at home on 11-05).",
+     "sentiment": "ML: SA 90% of tickets / 76% of money. Spread: SA 52% of tickets but only 43% of money (DAL gets 57% of the money). Line: SA −9.5 → −8.5. Total: Over 69% of tickets / 76% of money, up 3 from 221.5 to 224.5. Experts all lean SA (numberFire 79%, Covers 77%, BPI 76%).",
+     "avoid": [],
+     "result": {
+      "winner": "SAS",
+      "final_text": "SAS 129, DAL 122",
+      "scores": {
+       "SAS": 129,
+       "DAL": 122
+      },
+      "hit": true,
+      "reason": "Spurs 71%, conf 6: HIT (close DK 73.5% / PM 74.5¢). The core read was right: Wemby was the matchup edge, with 40 points and +17 in 36 minutes. What I didn't expect was Gafford going for 32 as the Lively-less center.",
+      "grades": [
+       "Spurs 71%, conf 6: HIT (close DK 73.5% / PM 74.5¢). The core read was right: Wemby was the matchup edge, with 40 points and +17 in 36 minutes. What I didn't expect was Gafford going for 32 as the Lively-less center. My \"DAL frontcourt is thin\" argument was about defending Wemby, not about DAL's offense."
+      ],
+      "how": null,
+      "notes": null
+     }
+    }
+   ],
    "summary": {
     "top3": [],
     "underdogs": [
@@ -31987,7 +32132,7 @@
    },
    {
     "date": "2026-12-05",
-    "su_w": 0,
+    "su_w": 2,
     "su_l": 0,
     "units": -0.11,
     "brier": {
@@ -32018,10 +32163,10 @@
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 116,
-    "hits": 66,
-    "avg_pred": 54.6,
-    "actual": 56.9
+    "n": 117,
+    "hits": 67,
+    "avg_pred": 54.5,
+    "actual": 57.3
    },
    {
     "bucket": "60–69%",
@@ -32032,10 +32177,10 @@
    },
    {
     "bucket": "70–79%",
-    "n": 78,
-    "hits": 60,
-    "avg_pred": 73.8,
-    "actual": 76.9
+    "n": 79,
+    "hits": 61,
+    "avg_pred": 73.7,
+    "actual": 77.2
    },
    {
     "bucket": "80%+",
@@ -32066,12 +32211,12 @@
     "groups": [
      {
       "label": "Home pick",
-      "w": 127,
+      "w": 128,
       "l": 67
      },
      {
       "label": "Road pick",
-      "w": 90,
+      "w": 91,
       "l": 41
      }
     ]
@@ -32096,28 +32241,28 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 143,
+      "w": 144,
       "l": 90
      },
      {
       "label": "Conf 6-10",
-      "w": 74,
+      "w": 75,
       "l": 18
      }
     ]
    }
   ],
-  "graded_games": 325,
+  "graded_games": 327,
   "glance": {
    "record": {
-    "w": 217,
+    "w": 219,
     "l": 108,
-    "n": 325,
+    "n": 327,
     "pct": 67
    },
    "streak": {
     "type": "W",
-    "len": 6
+    "len": 8
    },
    "units_total": 2.3,
    "units_days_stated": 43,
@@ -32345,29 +32490,29 @@
     }
    ],
    "last7": {
-    "w": 26,
+    "w": 28,
     "l": 18,
-    "n": 44,
-    "pct": 59,
+    "n": 46,
+    "pct": 61,
     "units": -2.13,
     "start": "2026-11-29",
     "end": "2026-12-05",
-    "days": 6,
+    "days": 7,
     "units_days": 7
    },
    "insights": [
     {
-     "w": 96,
+     "w": 97,
      "l": 22,
-     "n": 118,
-     "pct": 81,
+     "n": 119,
+     "pct": 82,
      "key": "big_fav",
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 66,
+     "w": 67,
      "l": 50,
-     "n": 116,
+     "n": 117,
      "pct": 57,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
@@ -32397,10 +32542,10 @@
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 74,
+     "w": 75,
      "l": 18,
-     "n": 92,
-     "pct": 80,
+     "n": 93,
+     "pct": 81,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
     },
@@ -32413,9 +32558,9 @@
      "text": "Picking the underdog"
     },
     {
-     "w": 90,
+     "w": 91,
      "l": 41,
-     "n": 131,
+     "n": 132,
      "pct": 69,
      "key": "road",
      "text": "Picking the road team"
@@ -32451,7 +32596,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-05T14:18:05+08:00",
+  "fetched_at": "2026-12-05T14:18:39+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -34823,6 +34968,7 @@
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
  "parse_warnings": [
-  "2026-12-05: learnings.md daily log says SU 2-0 but graded games (review marks/scores vs preview picks) give 0-0"
+  "preview-2026-12-05.md game 1: Polymarket winner price not parsed",
+  "preview-2026-12-05.md game 2: Polymarket winner price not parsed"
  ]
 }
