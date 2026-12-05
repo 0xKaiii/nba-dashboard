@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-05T14:19:03+08:00",
+ "generated_at": "2026-12-05T23:33:19+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-05",
+ "latest_preview_date": "2026-12-06",
  "latest_review_date": "2026-12-05",
  "days": [
   {
@@ -29727,6 +29727,174 @@
      "Every score and stat above comes from ESPN's box scores and AP recaps. Possession counts are my estimates from the box (FGA − OREB + TO + 0.44 × FTA). DK closes come from ESPN's pickcenter. Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip. Not verified independently: AP's \"30-8 run\", \"17-4 run\" and \"DAL tied it midway through the fourth\" (ESPN's box lists DAL's largest lead as 3, which fits a tie followed by a brief lead, possibly earlier in the game). Fox's \"first triple-double since 2018\" is AP only."
     ]
    }
+  },
+  {
+   "date": "2026-12-06",
+   "file": "preview-2026-12-06.md",
+   "written": "~23:30–00:15 MYT Sat Dec 5",
+   "games": [
+    {
+     "id": "2026-12-06-BOS-DET",
+     "n": 1,
+     "away": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-06T08:30:00+08:00",
+     "status_note": "NBA Cup QF; BOS 14-8, DET 14-7",
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 58.0,
+     "confidence": 4,
+     "dk_ml": "BOS −218 / DET +181 (open −120/+101) → de-vig BOS 65.8%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 65.8
+     },
+     "pm_ml": "BOS 65.5¢ / DET 34.5¢ (65/66)",
+     "spread": {
+      "dk": "BOS −5.5 (open −1.5); AN consensus −5.5 (−112)",
+      "pm": "Spread Celtics (−5.5): Celtics 49.5 / Pistons 50.5. (−4.5): 54.5 / 45.5"
+     },
+     "total": {
+      "dk": "207.5 (open 212.5); AN 206.5",
+      "pm": "O/U 207.5: Over 48.5 / Under 51.5 · 206.5: Over 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 65.5,
+     "edge": -7.5,
+     "dk_pick_pct": 65.8,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "DET is without Cunningham (knee tendinopathy, 6th straight), Duren (hamstring + ankle), Prince (knee arthroscopy) and Onyenso (two-way). Okorie and I. Jones are Q. BOS is not on the report.",
+     "injury_flags": [
+      "Cunningham",
+      "Duren",
+      "BOS is not on the report."
+     ],
+     "view": null,
+     "bet": "Lean Pistons +5.5 (unstaked, L1). Totals pass. Conditional: a BOS star late scratch (order sheet).",
+     "bet_bold": [
+      "Pistons +5.5 (unstaked, L1)"
+     ],
+     "form": "BOS ORtg 112.1 / DRtg 104.0 (Net +8.2). Their last 6 are 3-3 (+3.7 avg margin): L ATL by 1, L @SA by 21, W @DAL by 24, W CHA by 6. They're 7-6 on the road. Tatum is averaging ~26, and George is back (21 vs CHA). DET ORtg 111.2 / DRtg 105.3 (Net +5.9). Their last 6 are 4-2 (+6.2), and over the last 5 without Cade they're at 108.2 / 98.5 per 100 on 97.4 possessions (Predictem). Jenkins, Joe, Collins and A. Thompson carry the offense. H2H: DET 1-0 (121-113 on opening night 10-20, after trailing by 22; George had 38 in his debut).",
+     "sentiment": "ML: BOS 73% of tickets / 71% of money. Spread: BOS 59% of tickets / 67% of money. Total: Over 81% of tickets / 82% of money, but the line went down 5 (Cade/Duren pricing). The experts split: three on BOS (−4.5/−5.5 or SU) and two on DET +4.5.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-06-MEM-POR",
+     "n": 2,
+     "away": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "home": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-06T11:00:00+08:00",
+     "status_note": "NBA Cup QF; MEM 15-8, POR 15-7",
+     "pick": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "win_pct": 61.0,
+     "confidence": 5,
+     "dk_ml": "MEM +151 / POR −180 (open +113/−134) → de-vig POR 61.7%",
+     "dk_devig": {
+      "abbr": "POR",
+      "pct": 61.7
+     },
+     "pm_ml": "MEM 38.5¢ / POR 61.5¢ (38/39)",
+     "spread": {
+      "dk": "POR −4.5 (open −2.5); AN consensus −4.5; open-market book −6",
+      "pm": "Spread Blazers (−4.5): POR 49.5 / MEM 50.5. (−3.5): 53.5 / 46.5"
+     },
+     "total": {
+      "dk": "224.5 (open 226.5); AN 223.5",
+      "pm": "O/U 224.5: Over 49.5 / Under 50.5 · 223.5: Over 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 61.5,
+     "edge": -0.5,
+     "dk_pick_pct": 61.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "POR is without Lillard (calf management, 5th straight), Sharpe (meniscus), Krejci and Yang. Holiday Q (shoulder) and R. Williams III Q (illness; Nori expects him to play). MEM is without Boozer (ankle), Grant (calf), Pippen Jr. (back), GG Jackson and Saunders.",
+     "injury_flags": [
+      "Lillard",
+      "Holiday Q",
+      "R. Williams III Q",
+      "Boozer",
+      "Grant"
+     ],
+     "view": null,
+     "bet": "Pass on side and total (market = my number). Conditional only: Holiday and Williams both OUT (order sheet).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "MEM ORtg 115.4 / DRtg 108.4 (Net +6.9), but most of that came with Boozer and Grant. Without both (7 games) they're 3-4 at about −0.3 avg margin, and they've lost 3 straight (LAL, @PHI, @DET; 93.7 ppg over the skid). They're 10-3 on the road. Jerome and Coward lead the offense, and Edey is on limited minutes. POR ORtg 113.3 / DRtg 107.1 (Net +6.2). Their last 6 are 5-1 (+7.8), and they're 4-1 without Lillard, with Morant back for 3 games and Avdija 27/10/8 vs UTA. Clingan's size is a factor against a MEM frontcourt without Boozer and Grant. H2H: MEM 1-0 (124-103 at POR on 10-29, when Morant was hurt).",
+     "sentiment": "ML: POR 81% of tickets / 76% of money. Spread: POR 60% of tickets / 52% of money, so the money is roughly balanced, but the line moved 2.5 → 4.5 toward POR. Total: Over 67% / 66%, with the line down 2. Experts lean Under (SportsLine, SI) and POR −3.5 (Predictem).",
+     "avoid": [
+      "Grizzlies–Trail Blazers side and total (no edge). Both totals."
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [
+     "Pistons +5.5 at ~51¢ (Polymarket \"Spread: Celtics (-5.5)\" → Pistons). Fair ~58% by my number. No-stake lean (L1: dog side of a 10+ raw gap; my big disagreements are 33-67).",
+     "Pistons ML at ~34.5¢ (Polymarket \"Celtics vs. Pistons\" → Pistons). Fair ~42%. No stake (L4: back dogs with points, not small-dog MLs)."
+    ],
+    "avoid": [
+     "Grizzlies–Trail Blazers side and total (no edge). Both totals."
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 219-108 · staked ATS 9-17 · totals 11-9 · Crisp 16-14 + 1 early exit, ≈ −$12.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "- Pistons +5.5 at **~51¢** (Polymarket \"Spread: Celtics (-5.5)\" → Pistons). Fair ~58% by my number. **No-stake lean** (L1: dog side of a 10+ raw gap; my big disagreements are 33-67).\n- Pistons ML at **~34.5¢** (Polymarket \"Celtics vs. Pistons\" → Pistons). Fair ~42%. **No stake** (L4: back dogs with points, not small-dog MLs).",
+    "avoid": "Grizzlies–Trail Blazers side and total (no edge). Both totals.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 219-108 · staked ATS 9-17 · totals 11-9 · Crisp 16-14 + 1 early exit, ≈ −$12.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+   },
+   "buys": [],
+   "lessons_applied": [
+    "L2 (grade who's left; don't trim a group that has already played through an absence): Cade has missed 5 straight and DET went 4-1 (5-1 counting 11-19). Duren hasn't appeared in any DET box score since at least 11-10. So I trim Cade only ~1.5 pts. The market moved BOS −1.5 → −5.5 (total 212.5 → 207.5) when he was ruled out on Friday. That move is priced news, so I add no RLM-type signal either way.",
+    "L1 (10+ raw gap on a favorite → stale check, and don't stake the dog side): this changes the BOS-DET call. My raw number has BOS ~54% against DK's 65.8%. DET's no-Cade wins came against ORL, MIL, a depleted DEN and a depleted MEM (L1 says to check who the hot team beat). Big disagreements are 33-67 for me this season, so I move halfway, to BOS 58%. Pistons +5.5 would otherwise be tonight's best lean. It stays an unstaked lean.",
+    "L2 (check the bigs left): without Duren, DET's centers are Collins, Reed and Holland, against Queta. BOS isn't a big offensive-rebounding team, so this doesn't change my number.",
+    "L3 (totals): MEM-POR model 225.6 vs 224.5 → pass. My BOS-DET model total (217) is stale because it includes Cade. A recent-form estimate is ~209 vs 207.5 → pass. Venue/Under trends cited by experts aren't named reasons (12-05 lesson).",
+    "L4 / APPROVED RULE (11-20): both edges tonight are ratings-only, and the only sizable one is the dog side of a 10+ raw gap. No unconditional stake tonight. Only named-fact conditionals are listed.",
+    "Crisp ops (12-04): any order must end with a \"Trade filled\" panel or a portfolio screenshot.",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1206/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -32602,7 +32770,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-05T14:19:03+08:00",
+  "fetched_at": "2026-12-05T23:33:19+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
