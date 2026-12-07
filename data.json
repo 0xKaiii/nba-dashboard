@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T14:21:55+08:00",
+ "generated_at": "2026-12-07T23:35:39+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-07",
+ "latest_preview_date": "2026-12-08",
  "latest_review_date": "2026-12-07",
  "days": [
   {
@@ -30549,6 +30549,286 @@
      "Every score and stat above comes from ESPN's box scores and AP recap summaries. DK closes come from ESPN's post-game pickcenter. Not verified independently: the MIN-LAC close total. ESPN shows 219.5, but my preview recorded DK 215.5 (open 221.5) at 23:30, so it either moved back up or ESPN lists a different snapshot. I graded the Under vs 219.5, and it's an Under vs either number. McDaniels' OUT comes from ESPN's box (\"ILLNESS\") and not from the official PDF. Quarter-level runs beyond the line scores weren't verified."
     ]
    }
+  },
+  {
+   "date": "2026-12-08",
+   "file": "preview-2026-12-08.md",
+   "written": "~23:30–00:15 MYT Mon Dec 7",
+   "games": [
+    {
+     "id": "2026-12-08-MIA-IND",
+     "n": 1,
+     "away": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "home": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-08T08:00:00+08:00",
+     "status_note": "MIA 14-7, IND 8-14",
+     "pick": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "win_pct": 54.0,
+     "confidence": 3,
+     "dk_ml": "MIA +100 / IND −119 (open −104/−114) → de-vig IND 52.1%",
+     "dk_devig": {
+      "abbr": "IND",
+      "pct": 52.1
+     },
+     "pm_ml": "MIA 46.5¢ / IND 53.5¢ (46/47)",
+     "spread": {
+      "dk": "IND −1.5 (open −1.5)",
+      "pm": "Spread Pacers (−1.5): Pacers 51.5 / Heat 48.5"
+     },
+     "total": {
+      "dk": "235.5 (open 237.5)",
+      "pm": "O/U 236.5: Over 48.5 · 234.5: Over 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 53.5,
+     "edge": 0.5,
+     "dk_pick_pct": 52.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "MIA: Giannis Q (left toe), Larsson Q (ankle; Conwell would start). Giannis has missed only one game despite several Q tags; he played 34 min on 12-04. IND: Haliburton available (off the report; 16 min on 12-01 in his only game since October), Furphy, Q. Jackson, Sheppard Out.",
+     "injury_flags": [
+      "Giannis Q (left toe)",
+      "Haliburton available"
+     ],
+     "view": null,
+     "bet": "Avoid unconditionally. Conditional only: Giannis OUT → Pacers ML ≤65¢ (order sheet).",
+     "bet_bold": [],
+     "form": "MIA ORtg 113.9 / DRtg 112.5, Net +1.4, pace 104.4 (3rd); won 9 of 10 after an 0-4 start, 4 straight. IND ORtg 109.4 / DRtg 112.0, Net −2.7; two straight wins (124-107 at CLE, 127-119 at ATL, 40 assists). H2H: MIA won 145-125 on 10-31 (Giannis triple-double).",
+     "sentiment": "MIA 70% of ML tickets / 68% money; spread money 54% IND on 44% tickets (mild). Dimers: IND 58%, value on IND ML. SI leans on Giannis props.",
+     "avoid": [
+      "Avoid (game note)",
+      "Heat–Pacers (coin flip unless Giannis sits)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-08-CHA-TOR",
+     "n": 2,
+     "away": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "home": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-08T08:30:00+08:00",
+     "status_note": "CHA 5-15, TOR 8-13",
+     "pick": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "win_pct": 72.0,
+     "confidence": 6,
+     "dk_ml": "CHA +196 / TOR −237 (open +176/−212) → de-vig TOR 67.5%",
+     "dk_devig": {
+      "abbr": "TOR",
+      "pct": 67.5
+     },
+     "pm_ml": "CHA 31.5¢ / TOR 68.5¢ (31/32)",
+     "spread": {
+      "dk": "TOR −6.5 (open −5.5)",
+      "pm": "Spread Raptors (−6.5): Raptors 48.5 / Hornets 51.5 · (−5.5): 53 / 47 · (−7.5): 45.5 / 54.5"
+     },
+     "total": {
+      "dk": "208.5 (open 210.5)",
+      "pm": "O/U 210.5: Over 45.5 · 209.5: Over 47.5 · 208.5: Over 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 68.5,
+     "edge": 3.5,
+     "dk_pick_pct": 67.5,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "TOR: Kawhi Out (knee management, 19 straight missed), Jackson-Davis Out, Barrett Q (reconditioning, missed 7). Barnes, Quickley, Murray-Boyles expected back (not on the report). CHA: Knueppel Out (hamstring), Coby White Q (back; 25–37 pts in his last four), plus five G League assignments.",
+     "injury_flags": [
+      "Barnes, Quickley, Murray-Boyles expected back",
+      "Coby White Q (back; 25–37 pts in his last four)"
+     ],
+     "view": null,
+     "bet": "Best lean: Raptors −6.5 (≤50¢, 10 sh), pre-report entry now. Add-on if White is ruled OUT (order sheet). Total: no-stake Over lean only (model 220 and both teams' last four totals ≥204, but the RLM is unexplained).",
+     "bet_bold": [
+      "Best lean: Raptors −6.5 (≤50¢, 10 sh), pre-report entry now."
+     ],
+     "form": "TOR ORtg 112.4 / DRtg 111.5, Net +0.9; 109+ points in five straight. Barnes scored 34, 41, 39 before sitting 12-03 (elbow). CHA ORtg 104.5 (29th) / DRtg 112.8, Net −8.3, slowest pace (97.8), 1-8 on the road (eight straight road losses). No H2H yet this season.",
+     "sentiment": "TOR 86% of ML tickets / 83% money; spread 66/60 TOR; line moved −5.5 → −6.5 with the tickets. Total: Over 89% of tickets / 81% money but line down 2 (RLM to Under). SI and USA Today both bet TOR −6.5.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-08-BKN-CHI",
+     "n": 3,
+     "away": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "home": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-08T09:00:00+08:00",
+     "status_note": "BKN 6-15, CHI 8-13",
+     "pick": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "win_pct": 60.0,
+     "confidence": 4,
+     "dk_ml": "BKN +136 / CHI −161 (open +116/−138) → de-vig CHI 59.3%",
+     "dk_devig": {
+      "abbr": "CHI",
+      "pct": 59.3
+     },
+     "pm_ml": "BKN 41.5¢ / CHI 58.5¢ (41/42)",
+     "spread": {
+      "dk": "CHI −3.5 (open −2.5)",
+      "pm": "Spread Bulls (−3.5): Bulls 49.5 / Nets 50.5 · (−2.5): 53.5 / 46.5"
+     },
+     "total": {
+      "dk": "228.5 (open 233.5)",
+      "pm": "O/U 229.5: Over 47.5 · 230.5: Over 45.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 58.5,
+     "edge": 1.5,
+     "dk_pick_pct": 59.3,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "CHI: Powell Doubtful (hamstring; hasn't played in this window), Caleb Wilson Out (hand). BKN: Traore, Wagner Out (both long-term), Demin Probable (back).",
+     "injury_flags": [],
+     "view": null,
+     "bet": "Pass (side within 1¢; total is a hard pass per L1).",
+     "bet_bold": [],
+     "form": "CHI ORtg 109.9 / DRtg 115.2, Net −5.2, fastest pace (105.3); 6-4 last 10, beat NYK 123-117, lost 104-116 to CLE. BKN ORtg 109.3 / DRtg 116.9, Net −7.5, but 9-4 ATS on the road; won 119-111 at OKC (MPJ 35). H2H: CHI won 137-107 at BKN on 11-19.",
+     "sentiment": "CHI 81% of ML tickets / 82% money; spread 77/76 CHI. Total: Under 58% of money on 27% of tickets, line −5. Dimers CHI 63.6% (value CHI ML at 59¢); numberFire 62.3%; SI takes BKN +3.5; USA Today leans Under.",
+     "avoid": [
+      "Nets–Bulls side and total (fair side; sharp Under move against my model)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-08-GSW-NOP",
+     "n": 4,
+     "away": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "home": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-08T09:00:00+08:00",
+     "status_note": "GSW 11-10, NOP 7-16",
+     "pick": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "win_pct": 59.0,
+     "confidence": 4,
+     "dk_ml": "GSW −155 / NOP +130 (open −143/+121) → de-vig GSW 58.3%",
+     "dk_devig": {
+      "abbr": "GSW",
+      "pct": 58.3
+     },
+     "pm_ml": "GSW 57.5¢ / NOP 42.5¢ (57/58)",
+     "spread": {
+      "dk": "GSW −3.5 (open −3.5)",
+      "pm": "Spread Warriors (−3.5): Warriors 46.5 / Pelicans 53.5 · (−2.5): 52.5 / 47.5"
+     },
+     "total": {
+      "dk": "232.5 (open 228.5)",
+      "pm": "O/U 231.5: Over 53.5 · 233.5: Over 48.5 · 230.5: Over 55.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": 1.5,
+     "dk_pick_pct": 58.3,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "GSW: Curry Q (oblique), expected to play with a ~30-min cap (ESPN/Shams, Kerr \"game-time decision\"). Butler, Moody, Payton II Out; Porzingis Out (not with team). NOP: Mathurin Q (plantar fasciitis), Matkovic Probable. Zion played 35 min on 12-03.",
+     "injury_flags": [
+      "Curry Q (oblique), expected to play with a ~30-min cap",
+      "Porzingis Out (not with team)"
+     ],
+     "view": null,
+     "bet": "Pass. Conditional only: Curry OUT → Pelicans ML ≤50¢ (order sheet).",
+     "bet_bold": [],
+     "form": "GSW ORtg 109.7 / DRtg 110.6, Net −0.9; 8-3 with Curry, 3-6 since his oblique tear. NOP ORtg 109.2 / DRtg 115.5, Net −6.3, pace 104.5; lost 123-129 to LAL. H2H split: GSW 138-87 (Curry 25 in 21 min), NOP 115-94 (no Curry).",
+     "sentiment": "GSW 74% of ML tickets / 69% money; spread 59/56 GSW; total Over 66% tickets / 70% money, line up 4. Dimers GSW 61.6%, slight Under lean.",
+     "avoid": [],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "Raptors over Hornets, 72% (conf 6)",
+     "Bulls over Nets, 60% (conf 4)",
+     "Warriors over Pelicans, 59% (conf 4)"
+    ],
+    "underdogs": [
+     "No dog I'd stake. Closest: Pacers ML only if Giannis is ruled out (PM \"Heat vs. Pacers\" → Pacers, now 53.5¢; fair ~68% without Giannis), and Pelicans ML if Curry is scratched (PM \"Warriors vs. Pelicans\" → Pelicans, now 42.5¢; fair ~55% without Curry)."
+    ],
+    "avoid": [
+     "Heat–Pacers (coin flip unless Giannis sits)",
+     "Nets–Bulls side and total (fair side; sharp Under move against my model)",
+     "all four totals"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 225-111 · staked ATS 9-17 · totals 11-9 · Crisp 16-14 + 1 early exit, ≈ −$12.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1. **Raptors over Hornets, 72%** (conf 6)\n2. **Bulls over Nets, 60%** (conf 4)\n3. **Warriors over Pelicans, 59%** (conf 4)",
+    "underdogs": "- No dog I'd stake. Closest: **Pacers ML only if Giannis is ruled out** (PM \"Heat vs. Pacers\" → Pacers, now 53.5¢; fair ~68% without Giannis), and **Pelicans ML if Curry is scratched** (PM \"Warriors vs. Pelicans\" → Pelicans, now 42.5¢; fair ~55% without Curry).",
+    "avoid": "Heat–Pacers (coin flip unless Giannis sits), Nets–Bulls side and total (fair side; sharp Under move against my model), all four totals.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 225-111 · staked ATS 9-17 · totals 11-9 · Crisp 16-14 + 1 early exit, ≈ −$12.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+   },
+   "buys": [],
+   "lessons_applied": [
+    "L2 (grade who's left): TOR's season numbers include six games without Barnes (TOR 1-5 without him, 7-8 with him per finnahit), and he, Quickley and Murray-Boyles all return tonight, so TOR's raw number understates tonight's group a bit (+1). GSW's numbers are a blend of 11 Curry games (8-3) and 10 without (3-7), so Curry back on a 30-min cap = about +3 on the blend. Haliburton back on a likely limited workload = about +1 for IND. Knueppel (CHA), Butler/Porzingis/Moody/Payton (GSW), Kawhi (TOR) are old absences: no trim.",
+    "L5 (returnees): no night-one penalty for Curry or Haliburton beyond the minutes cap.",
+    "L4 (margins / laying points): my margins run compressed for the clearly better, healthier roster, which is why I'm OK laying 6.5 with TOR; but laying points is 0-3 staked, so it's sized at the 10-share minimum.",
+    "L8 (best lean timing): the TOR lean is mostly ratings, but Coby White (Q) being ruled out would move the price against me, so it goes in as a pre-report entry now rather than at T-15 (it's ≥ fair in both branches).",
+    "L1 / L3 (money vs tickets, totals): BKN-CHI total fell 233.5 → 228.5 with Under money 58% on 27% of tickets (31-pt gap) against my model's 231 → hard pass. CHA-TOR total fell 210.5 → 208.5 against 89% Over tickets with my model at 220 → unexplained RLM, no stake.",
+    "APPROVED RULE (11-20): second stakes only on named unpriced facts → only the White-out, Curry-out and Giannis-out conditionals qualify.",
+    "L9 (national/coaching news): none found affecting these eight teams.",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1208/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -33528,7 +33808,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-07T14:21:55+08:00",
+  "fetched_at": "2026-12-07T23:35:39+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
