@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T14:28:10+08:00",
+ "generated_at": "2026-12-08T23:38:53+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-08",
+ "latest_preview_date": "2026-12-09",
  "latest_review_date": "2026-12-08",
  "days": [
   {
@@ -30911,6 +30911,170 @@
      "Every score and stat above comes from ESPN's box scores and AP recap summaries. DK closes come from ESPN's post-game pickcenter. Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip. Not verified independently: why the TOR line moved −6.5 → −5.5 (Barrett OUT is my inference; I didn't pull the official PDF or timestamps in this run). Giddey's status comes from AP and ESPN's injury list, not the official PDF. How TOR's lead went from 3 to 6 after Barnes' 19-second basket isn't fully clear from the recap (it mentions only his 1-of-2 at the line). The Crisp cash after the Raptors buy ($43.52 in the chat report vs $43.60 in the screenshot) is unreconciled. Post-resolution cash wasn't checked on Crisp. Klay's minutes: 18 per AP, 19 per ESPN's box."
     ]
    }
+  },
+  {
+   "date": "2026-12-09",
+   "file": "preview-2026-12-09.md",
+   "written": "~23:35–23:55 MYT Tue Dec 8",
+   "games": [
+    {
+     "id": "2026-12-09-BOS-ATL",
+     "n": 1,
+     "away": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-09T08:00:00+08:00",
+     "status_note": "BOS 15-8, ATL 14-8",
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 60.0,
+     "confidence": 4,
+     "dk_ml": "BOS −197 / ATL +165 (DK open −180/+151; AN open −155/+130) → de-vig BOS 63.7%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 63.7
+     },
+     "pm_ml": "Celtics 63.5¢ / Hawks 36.5¢ (63/64)",
+     "spread": {
+      "dk": "BOS −5.5 (−103/−118) (DK open −4.5; AN open −3.5)",
+      "pm": "Spread Celtics (−5.5): Celtics 48.5 / Hawks 51.5 · (−4.5): 52.5 / 47.5 · (−6.5): 44.5 / 55.5"
+     },
+     "total": {
+      "dk": "217.5 (DK open 207.5; AN open 213.5)",
+      "pm": "O/U 216.5: Over 53.5 · 215.5: Over 54.5 · 218.5: Over 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": 63.7,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "BOS none. ATL: Dort OUT (left shoulder, added Monday; played 4 min on 12-05), McCollum OUT (calf; no game since 11-16), Gueye OUT (foot), Newell OUT (toe surgery), Veesaar OUT (ACL, season). SI projects Flemings starting in place of Dort.",
+     "injury_flags": [
+      "none",
+      "Dort OUT",
+      "McCollum OUT"
+     ],
+     "view": null,
+     "bet": "No-stake lean: Hawks +5.5 (PM \"Spread: Celtics (-5.5)\" → Hawks 51.5¢; my fair ~55–57%). Ratings-only, so not staked. Totals: my model ~213 is an Under lean, but it's a 4–5 pt gap and the market ran the total up 10 pts (public 74% Over tickets) → pass.",
+     "bet_bold": [
+      "No-stake lean: Hawks +5.5"
+     ],
+     "form": "BOS ORtg 112.5 / DRtg 104.1 (2nd), Net +8.4, slowest-ish pace 98.9; won 3 straight (DAL by 24, CHA by 6, DET by 14 in the Cup QF) but 4-6 in its last 10 (last-10 net +2.1). ATL ORtg 110.4 / DRtg 107.1, Net +3.2, pace 104.2; 7-3 in its last 10 (last-10 net +4.8), came back from 13 down to beat PHI 107-98 in the Cup QF (paint 58-40, boards 49-32). H2H: ATL won 87-86 in Boston on Nov 27 ET (BOS 41% FG, 26 TO, BOS 35 pts after halftime) as a 9.5-pt dog.",
+     "sentiment": "ML tickets BOS 76% / ATL 24%, money BOS 65% / ATL 35% (money 11 pts more on ATL than tickets: soft, not the 30-pt hard-pass gap). Spread 50/50 tickets, money 58% BOS. Line moved toward BOS (−3.5/−4.5 → −5.5) with the tickets, so no reverse line move. Experts lean ATL: Predictem and VSiN take Hawks +5.5 (VSiN's Makinen: BOS −1.7), FanDuel Research likes Hawks ML, SI (Hawks site) Hawks 118-112; USA Today has Celtics 108-105; BetMGM's model Celtics 51%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-09-SAS-MEM",
+     "n": 2,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "tip_myt": "10:30",
+     "tip_iso": "2026-12-09T10:30:00+08:00",
+     "status_note": "SA 19-5, MEM 16-8",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 68.0,
+     "confidence": 5,
+     "dk_ml": "SA −354 / MEM +283 (DK open −287/+234; AN open −300/+240) → de-vig SA 74.9%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 74.9
+     },
+     "pm_ml": "Spurs 75.5¢ / Grizzlies 24.5¢ (75/76)",
+     "spread": {
+      "dk": "SA −8.5 (DK open −7.5)",
+      "pm": "Spread Spurs (−8.5): Spurs 50.5 / Grizzlies 49.5 · (−7.5): 55.5 / 44.5 · (−9.5): 47.5 / 52.5"
+     },
+     "total": {
+      "dk": "219.5 (DK open 215.5)",
+      "pm": "O/U 219.5: Over 49.5 · 218.5: Over 51.5 · 220.5: Over 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": 74.9,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "SA: Tobias Harris OUT (calf), Quaintance OUT (knee). MEM: Boozer OUT (ankle), GG Jackson OUT (foot), Saunders OUT (knee), Lopez (G League); Q: Ty Jerome (hamstring), Cedric Coward (calf), Jerami Grant (calf), Scotty Pippen Jr. (back). ClutchPoints: Jerome (27 min) and Coward (28 min) both played Saturday and are \"expected to suit up\" after two days off; Grant has missed 8 straight, Pippen Jr. since late October.",
+     "injury_flags": [
+      "Boozer OUT"
+     ],
+     "view": null,
+     "bet": "Pass on the side at 75¢ (my fair 68%). No-stake lean: Grizzlies +8.5 only if Jerome and Coward both play (PM \"Spread: Spurs (-8.5)\" → Grizzlies 49.5¢; fair ~54% in that branch). MEM-out conditional below. Totals: pass (model ≈ market).",
+     "bet_bold": [
+      "No-stake lean: Grizzlies +8.5"
+     ],
+     "form": "SA ORtg 116.2 / DRtg 106.0, Net +10.2 (1st); 7-3 last 10; Wembanyama 40 and Harper 31 in the 129-122 QF win at DAL; Wemby 31.4 ppg / 12.2 rpg, not on the report. MEM ORtg 115.0 / DRtg 107.7, Net +7.2 (season), but last four totals 198, 200, 186, 190; last-10 net +4.4; won 102-88 at POR in the QF (POR 36.2% FG, boards 59-44 MEM). MEM is 11-3 on the road but 5-5 at home. No H2H this season.",
+     "sentiment": "ML tickets SA 90% / MEM 10%, money SA 88% / MEM 12%. Spread 54/54 SA. Total: Over 83% tickets / 68% money, line 215.5 → 219.5 (with the public). Line moved toward SA with the public, no RLM. Experts split: SI takes Spurs −8.5; Predictem takes Grizzlies +8.5 (says +9 would be a gift; hinges on Jerome/Coward); SportsLine's model projects 230 (Over).",
+     "avoid": [],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [
+     "Hawks +5.5: PM \"Spread: Celtics (-5.5)\" → Hawks 51.5¢; my fair ~55–57%. Ratings-only (halfway-trimmed big disagreement, experts/VSiN analytics agree on ATL) → no-stake lean.",
+     "Grizzlies +8.5 if Jerome and Coward both play: PM \"Spread: Spurs (-8.5)\" → Grizzlies 49.5¢; fair ~54% in that branch. No-stake lean."
+    ],
+    "avoid": [
+     "both moneylines at market price (Celtics 63.5¢ vs my 60%; Spurs 75.5¢ vs my 68%)",
+     "both totals",
+     "and any pre-report entry (L8: the Qs in SA-MEM are on the dog's side and a 75¢ favorite has little room)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 228-112 · staked ATS 9-18 · totals 11-9 · Crisp 17-15 + 1 early exit, ≈ −$13.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "- **Hawks +5.5**: PM \"Spread: Celtics (-5.5)\" → **Hawks 51.5¢**; my fair ~55–57%. Ratings-only (halfway-trimmed big disagreement, experts/VSiN analytics agree on ATL) → no-stake lean.\n- **Grizzlies +8.5** if Jerome and Coward both play: PM \"Spread: Spurs (-8.5)\" → **Grizzlies 49.5¢**; fair ~54% in that branch. No-stake lean.",
+    "avoid": "both moneylines at market price (Celtics 63.5¢ vs my 60%; Spurs 75.5¢ vs my 68%), both totals, and any pre-report entry (L8: the Qs in SA-MEM are on the dog's side and a 75¢ favorite has little room).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 228-112 · staked ATS 9-18 · totals 11-9 · Crisp 17-15 + 1 early exit, ≈ −$13.49 · Brier me 0.208 / DK 0.205 / PM 0.206."
+   },
+   "buys": [],
+   "lessons_applied": [
+    "L1 (big disagreements → halfway; stale-model): my season ratings have BOS by ~0.6 (52%) and SA by ~−0.5 (48–52%) after home court, vs DK 63.7% / 74.9%. Both are 10+ pts off, so I treat the ratings as stale on the favorites (both favorites are healthy and the markets moved toward them) and move halfway to the market: BOS ≈ 58%, SA ≈ 63%. Then I adjust for named facts (below).",
+    "L2 (grade who's left; priced news = zero extra): ATL's Dort was added Monday and BOS went −3.5 → −5.5; McCollum hasn't played since 11-16, so he's already in ATL's numbers. MEM's Boozer has been out since 11-22 (MEM 4-4 in those eight games), so the season net overstates tonight's MEM only a little. Grant (8 missed) and Pippen Jr. (out since late Oct) Q tags are long-term absences. Jerome and Coward Q is the swing.",
+    "L4 (laying points 0-4 staked; prefer a favorite's ML): no favorite spread tonight; if I like a favorite, it's the ML.",
+    "L8 (pre-report entries must price every Q on my own side; ratings-only best lean placed at the T-15 check): my side in SA-MEM would be the Spurs, and SA has no Qs; the Qs are on MEM's side, and they move the line my way if they sit. Still, a 75¢ price leaves little room, so no pre-report entry.",
+    "APPROVED RULE (11-20): second stakes only on named unpriced facts → the only candidates are MEM-Q-driven conditionals.",
+    "L9 (national/coaching news): none found affecting these four teams.",
+    "--"
+   ],
+   "pm_raw_file": "raw/d1209/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -33942,7 +34106,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-08T14:28:10+08:00",
+  "fetched_at": "2026-12-08T23:38:53+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -36313,5 +36477,8 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": []
+ "parse_warnings": [
+  "preview-2026-12-09.md game 1: Polymarket winner price not parsed",
+  "preview-2026-12-09.md game 2: Polymarket winner price not parsed"
+ ]
 }
