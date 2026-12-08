@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:38:53+08:00",
+ "generated_at": "2026-12-08T23:39:12+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-09",
  "latest_review_date": "2026-12-08",
@@ -30945,7 +30945,7 @@
       "abbr": "BOS",
       "pct": 63.7
      },
-     "pm_ml": "Celtics 63.5¢ / Hawks 36.5¢ (63/64)",
+     "pm_ml": "BOS 63.5¢ / ATL 36.5¢ (63/64)",
      "spread": {
       "dk": "BOS −5.5 (−103/−118) (DK open −4.5; AN open −3.5)",
       "pm": "Spread Celtics (−5.5): Celtics 48.5 / Hawks 51.5 · (−4.5): 52.5 / 47.5 · (−6.5): 44.5 / 55.5"
@@ -30955,8 +30955,8 @@
       "pm": "O/U 216.5: Over 53.5 · 215.5: Over 54.5 · 218.5: Over 46.5"
      },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
+     "pm_pick_price": 63.5,
+     "edge": -3.5,
      "dk_pick_pct": 63.7,
      "pick_is_favorite": true,
      "pick_is_home": false,
@@ -31004,7 +31004,7 @@
       "abbr": "SAS",
       "pct": 74.9
      },
-     "pm_ml": "Spurs 75.5¢ / Grizzlies 24.5¢ (75/76)",
+     "pm_ml": "SA 75.5¢ / MEM 24.5¢ (75/76)",
      "spread": {
       "dk": "SA −8.5 (DK open −7.5)",
       "pm": "Spread Spurs (−8.5): Spurs 50.5 / Grizzlies 49.5 · (−7.5): 55.5 / 44.5 · (−9.5): 47.5 / 52.5"
@@ -31014,8 +31014,8 @@
       "pm": "O/U 219.5: Over 49.5 · 218.5: Over 51.5 · 220.5: Over 46.5"
      },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
+     "pm_pick_price": 75.5,
+     "edge": -7.5,
      "dk_pick_pct": 74.9,
      "pick_is_favorite": true,
      "pick_is_home": false,
@@ -34106,7 +34106,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-08T23:38:53+08:00",
+  "fetched_at": "2026-12-08T23:39:12+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -36477,8 +36477,5 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": [
-  "preview-2026-12-09.md game 1: Polymarket winner price not parsed",
-  "preview-2026-12-09.md game 2: Polymarket winner price not parsed"
- ]
+ "parse_warnings": []
 }
