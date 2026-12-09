@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T14:30:30+08:00",
+ "generated_at": "2026-12-09T23:29:48+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-09",
+ "latest_preview_date": "2026-12-10",
  "latest_review_date": "2026-12-09",
  "days": [
   {
@@ -31129,6 +31129,38 @@
      "Every score and stat above comes from ESPN's box scores and play-by-play, the AP recap (SA-MEM), and ESPN/AP/Celtics.com/NBA.com recaps (BOS-ATL). DK closes come from ESPN's post-game pickcenter. Polymarket \"last pre-tip\" is the last price-history point before the scheduled tip (23:59Z and 02:29Z, i.e. 07:59 and 10:29 MYT). Injury statuses come from the official NBA PDFs (1:00 PM–9:30 PM ET Dec 8). Not verified: BOS turnovers (ESPN 12 vs Celtics.com 14); Tatum's minutes (37 ESPN vs 36 Celtics.com); possessions are my box-score estimate, not an official pace figure; Harper's ankle severity for the final; Crisp cash after the 12-08 resolutions ($47.25 expected) not checked; the hypothetical +$2.35 uses the PM last pre-tip price, not a Crisp quote."
     ]
    }
+  },
+  {
+   "date": "2026-12-10",
+   "file": "preview-2026-12-10.md",
+   "written": "~23:30 MYT Wed Dec 9",
+   "games": [],
+   "summary": {
+    "top3": [],
+    "underdogs": [],
+    "avoid": [],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 230-112, ATS 9-18, totals 11-9, core value 3-3 (~+0.2u), small/secondary value 41-43 (≈ −0.21u). Crisp real money is 17-15 + 1 early exit (≈ −$13.49)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "",
+    "avoid": "",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 230-112, ATS 9-18, totals 11-9, core value 3-3 (~+0.2u), small/secondary value 41-43 (≈ −0.21u). Crisp real money is 17-15 + 1 early exit (≈ −$13.49)."
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": null,
+   "review": null
   }
  ],
  "season": {
@@ -34212,7 +34244,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-09T14:30:30+08:00",
+  "fetched_at": "2026-12-09T23:29:48+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
