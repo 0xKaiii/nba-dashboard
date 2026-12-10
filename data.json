@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T23:29:48+08:00",
+ "generated_at": "2026-12-10T23:31:30+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-10",
+ "latest_preview_date": "2026-12-11",
  "latest_review_date": "2026-12-09",
  "days": [
   {
@@ -31161,6 +31161,69 @@
    "lessons_applied": [],
    "pm_raw_file": null,
    "review": null
+  },
+  {
+   "date": "2026-12-11",
+   "file": "preview-2026-12-11.md",
+   "written": "~23:30–23:55 MYT Thu Dec 10",
+   "games": [],
+   "summary": {
+    "top3": [
+     "1) Timberwolves over Kings (76%, conf 6) · 2) Rockets over Clippers (72%, conf 6) · 3) Magic over Bulls (68%, conf 5)."
+    ],
+    "underdogs": [
+     "Suns +3.5 vs Thunder: Polymarket \"Spread: Thunder (-3.5)\", buy Suns at ~50¢ (fair ~57%+). Suns ML at ~42¢ is the riskier version.",
+     "Warriors ML (~50¢, fair ~57%): no-stake lean.",
+     "Hornets +4.5 (~49¢, fair ~56%): no-stake lean."
+    ],
+    "avoid": [
+     "Cavaliers-Heat (Giannis/Klay Q)",
+     "Blazers-Mavericks (coin flip, DAL Qs)",
+     "Pacers-Wizards (stale model)",
+     "Raptors-Bucks spread (Barrett Q)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 230-112, ATS 9-18, totals 11-9, core value 3-3 (~+0.2u), small/secondary 41-43 (≈ −0.21u); Crisp real money 17-15 + 1 early exit (≈ −$13.49)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) Timberwolves over Kings (76%, conf 6) · 2) Rockets over Clippers (72%, conf 6) · 3) Magic over Bulls (68%, conf 5).",
+    "underdogs": "- **Suns +3.5 vs Thunder:** Polymarket \"Spread: Thunder (-3.5)\", buy **Suns** at ~50¢ (fair ~57%+). Suns ML at ~42¢ is the riskier version.\n- Warriors ML (~50¢, fair ~57%): no-stake lean.\n- Hornets +4.5 (~49¢, fair ~56%): no-stake lean.",
+    "avoid": "Cavaliers-Heat (Giannis/Klay Q), Blazers-Mavericks (coin flip, DAL Qs), Pacers-Wizards (stale model), Raptors-Bucks spread (Barrett Q).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 230-112, ATS 9-18, totals 11-9, core value 3-3 (~+0.2u), small/secondary 41-43 (≈ −0.21u); Crisp real money 17-15 + 1 early exit (≈ −$13.49)."
+   },
+   "buys": [
+    {
+     "game_id": null,
+     "team": "PHX",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "PHX ML",
+     "price": 42.0,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "uy Suns at ~50¢ (fair ~57%+). Suns ML at ~42¢ is the riskier version.",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": null,
+     "polymarket": null,
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1211/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -34244,7 +34307,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-09T23:29:48+08:00",
+  "fetched_at": "2026-12-10T23:31:30+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -36615,5 +36678,7 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": []
+ "parse_warnings": [
+  "preview-2026-12-11.md: bet 'PHX ML' could not be matched to a game"
+ ]
 }
