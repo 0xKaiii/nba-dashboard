@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:32:09+08:00",
+ "generated_at": "2026-12-10T23:32:45+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-11",
  "latest_review_date": "2026-12-09",
@@ -31190,16 +31190,25 @@
      },
      "win_pct": 59.0,
      "confidence": 4,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "NYK −197 / CHA +165 (open −224/+186) → de-vig NYK 63.7%",
+     "dk_devig": {
+      "abbr": "NYK",
+      "pct": 63.7
+     },
+     "pm_ml": "NYK 63.5¢ / CHA 36.5¢ (63/64)",
+     "spread": {
+      "dk": "NYK −4.5 (open −5.5)",
+      "pm": "Spread Knicks (−4.5): 51.5 / 48.5"
+     },
+     "total": {
+      "dk": "208.5 (open 206.5)",
+      "pm": "O/U 207.5: Over 53 · 208.5: Over 50.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 63.5,
+     "edge": -4.5,
+     "dk_pick_pct": 63.7,
+     "pick_is_favorite": true,
      "pick_is_home": false,
      "injuries": "NYK Anunoby Doubtful (hamstring), Clarkson OUT. CHA Knueppel OUT.",
      "injury_flags": [
@@ -31236,16 +31245,25 @@
      },
      "win_pct": 68.0,
      "confidence": 5,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "CHI +261 / ORL −324 (open +281/−351) → de-vig ORL 73.4%",
+     "dk_devig": {
+      "abbr": "ORL",
+      "pct": 73.4
+     },
+     "pm_ml": "CHI 25.5¢ / ORL 74.5¢ (25/26)",
+     "spread": {
+      "dk": "ORL −8.5 (open −8.5)",
+      "pm": "Spread Magic (−8.5): 48.5 / 51.5"
+     },
+     "total": {
+      "dk": "221.5 (open 221.5)",
+      "pm": "O/U 220.5: Over 50.5 · 221.5: Over 46.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 74.5,
+     "edge": -6.5,
+     "dk_pick_pct": 73.4,
+     "pick_is_favorite": true,
      "pick_is_home": true,
      "injuries": "ORL Banchero OUT, Isaac OUT. CHI Wilson OUT, Giddey Probable (back after missing the 27-point loss at BKN).",
      "injury_flags": [
@@ -31282,16 +31300,25 @@
      },
      "win_pct": 60.0,
      "confidence": 4,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "IND −197 / WSH +164 (open −180/+151) → de-vig IND 63.7%",
+     "dk_devig": {
+      "abbr": "IND",
+      "pct": 63.7
+     },
+     "pm_ml": "IND 64.5¢ / WSH 35.5¢ (64/65)",
+     "spread": {
+      "dk": "IND −4.5 (open −4.5)",
+      "pm": "Spread Pacers (−4.5): 52.5 / 47.5"
+     },
+     "total": {
+      "dk": "233.5 (open 231.5)",
+      "pm": "O/U 233.5: Over 48.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 64.5,
+     "edge": -4.5,
+     "dk_pick_pct": 63.7,
+     "pick_is_favorite": true,
      "pick_is_home": false,
      "injuries": "IND Furphy, Q. Jackson, Sheppard OUT. WSH Champagnie, Vukcevic, Watkins OUT.",
      "injury_flags": [],
@@ -31328,16 +31355,25 @@
      },
      "win_pct": 60.0,
      "confidence": 5,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "DET +164 / PHI −197 (open +151/−180) → de-vig PHI 63.7%",
+     "dk_devig": {
+      "abbr": "PHI",
+      "pct": 63.7
+     },
+     "pm_ml": "DET 36.5¢ / PHI 63.5¢ (36/37)",
+     "spread": {
+      "dk": "PHI −4.5 (open −5.5)",
+      "pm": "Spread 76ers (−4.5): 50.5 / 49.5"
+     },
+     "total": {
+      "dk": "213.5 (open 214.5)",
+      "pm": "O/U 214.5: Over 47.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 63.5,
+     "edge": -3.5,
+     "dk_pick_pct": 63.7,
+     "pick_is_favorite": true,
      "pick_is_home": true,
      "injuries": "DET Cunningham OUT, Duren OUT, plus Reed, J. Green, Prince OUT. PHI J. Brown OUT, Bona Probable; Embiid, LeBron and Maxey are not listed.",
      "injury_flags": [
@@ -31374,16 +31410,25 @@
      },
      "win_pct": 55.0,
      "confidence": 3,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "NOP −107 / BKN −111 (open −104/−114) → de-vig BKN 50.4%",
+     "dk_devig": {
+      "abbr": "BKN",
+      "pct": 50.4
+     },
+     "pm_ml": "NOP 49.5¢ / BKN 50.5¢ (49/50)",
+     "spread": {
+      "dk": "BKN −1.5 (open −1.5)",
+      "pm": "Spread Nets (−1.5): 47.5 / 52.5"
+     },
+     "total": {
+      "dk": "231.5 (open 231.5)",
+      "pm": "O/U 230.5: Over 50.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 50.5,
+     "edge": 4.5,
+     "dk_pick_pct": 50.4,
+     "pick_is_favorite": true,
      "pick_is_home": true,
      "injuries": "NOP Mathurin Q. BKN Traore, M. Wagner OUT.",
      "injury_flags": [
@@ -31420,16 +31465,25 @@
      },
      "win_pct": 54.0,
      "confidence": 2,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "CLE +106 / MIA −125 (open −105/−113) → de-vig MIA 53.4%",
+     "dk_devig": {
+      "abbr": "MIA",
+      "pct": 53.4
+     },
+     "pm_ml": "CLE 47.5¢ / MIA 52.5¢ (47/48)",
+     "spread": {
+      "dk": "MIA −1.5 (open −1.5)",
+      "pm": "Spread Heat (−1.5): 50.5 / 49.5"
+     },
+     "total": {
+      "dk": "235.5 (open 237.5)",
+      "pm": "O/U 235.5: Over 47.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 52.5,
+     "edge": 1.5,
+     "dk_pick_pct": 53.4,
+     "pick_is_favorite": true,
      "pick_is_home": true,
      "injuries": "MIA Giannis Q (toe; missed the 110-138 loss at IND), Klay Q. CLE Mobley Probable, M. Thomas Q, C. Porter Jr. OUT.",
      "injury_flags": [
@@ -31470,16 +31524,25 @@
      },
      "win_pct": 66.0,
      "confidence": 5,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "TOR −267 / MIL +219 (open −264/+217) → de-vig TOR 69.9%",
+     "dk_devig": {
+      "abbr": "TOR",
+      "pct": 69.9
+     },
+     "pm_ml": "TOR 70.5¢ / MIL 29.5¢ (70/71)",
+     "spread": {
+      "dk": "TOR −6.5 (open −6.5)",
+      "pm": "Spread Raptors (−6.5): 50.5 / 49.5"
+     },
+     "total": {
+      "dk": "227.5 (open 224.5)",
+      "pm": "O/U 226.5: Over 51.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 70.5,
+     "edge": -4.5,
+     "dk_pick_pct": 69.9,
+     "pick_is_favorite": true,
      "pick_is_home": false,
      "injuries": "TOR Barrett Q, Jackson-Davis OUT. MIL Turner OUT.",
      "injury_flags": [
@@ -31518,16 +31581,25 @@
      },
      "win_pct": 51.0,
      "confidence": 2,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "POR +101 / DAL −119 (open +106/−126) → de-vig DAL 52.2%",
+     "dk_devig": {
+      "abbr": "DAL",
+      "pct": 52.2
+     },
+     "pm_ml": "POR 47.5¢ / DAL 52.5¢ (47/48)",
+     "spread": {
+      "dk": "DAL −1.5 (open −1.5)",
+      "pm": "Spread Mavericks (−1.5): 49.5 / 50.5"
+     },
+     "total": {
+      "dk": "226.5 (open 226.5)",
+      "pm": "O/U 226.5: Over 49.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 52.5,
+     "edge": -1.5,
+     "dk_pick_pct": 52.2,
+     "pick_is_favorite": true,
      "pick_is_home": true,
      "injuries": "POR Holiday, Lillard, Sharpe OUT. DAL Lively OUT, Clayton Jr. Q, P.J. Washington Q (illness).",
      "injury_flags": [
@@ -31557,20 +31629,33 @@
      "tip_myt": "10:00",
      "tip_iso": "2026-12-11T10:00:00+08:00",
      "status_note": "Thunder 11-12, Suns 10-12) ⭐ best lean",
-     "pick": null,
-     "win_pct": null,
-     "confidence": null,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "pick": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "win_pct": 51.0,
+     "confidence": 4,
+     "dk_ml": "OKC −161 / PHX +136 (open −158/+133) → de-vig OKC 59.3%",
+     "dk_devig": {
+      "abbr": "OKC",
+      "pct": 59.3
+     },
+     "pm_ml": "OKC 58.5¢ / PHX 41.5¢ (58/59)",
+     "spread": {
+      "dk": "OKC −3.5 (open −2.5)",
+      "pm": "Spread Thunder (−3.5): 50.5 / 49.5"
+     },
+     "total": {
+      "dk": "220.5 (open 222.5)",
+      "pm": "O/U 220.5: Over 50.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
-     "pick_is_home": null,
+     "pm_pick_price": 41.5,
+     "edge": 9.5,
+     "dk_pick_pct": 40.7,
+     "pick_is_favorite": false,
+     "pick_is_home": true,
      "injuries": "OKC Holmgren, Jalen Williams, Wallace, Jaylin Williams OUT, Sorber OUT; SGA not listed. PHX Mark Williams OUT; Booker and Brooks not listed.",
      "injury_flags": [
       "Holmgren, Jalen Williams, Wallace, Jaylin Williams OUT"
@@ -31606,16 +31691,25 @@
      },
      "win_pct": 57.0,
      "confidence": 4,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "DEN −111 / GSW −107 (open −114/−104) → de-vig DEN 50.4%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 50.4
+     },
+     "pm_ml": "DEN 50.5¢ / GSW 49.5¢ (50/51)",
+     "spread": {
+      "dk": "GSW −1.5 (open GSW +1.5)",
+      "pm": "Spread Nuggets (−1.5): 47.5 / 52.5"
+     },
+     "total": {
+      "dk": "231.5 (open 231.5)",
+      "pm": "O/U 231.5: Over 52.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 49.5,
+     "edge": 7.5,
+     "dk_pick_pct": 49.6,
+     "pick_is_favorite": false,
      "pick_is_home": true,
      "injuries": "GSW Butler, Moody, Porzingis OUT, Payton Q; Curry plays (47 in 31 min on 12-08). DEN: only S. Jones OUT; Jokic and Murray available.",
      "injury_flags": [
@@ -31652,16 +31746,25 @@
      },
      "win_pct": 63.0,
      "confidence": 4,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "UTA +205 / LAL −248 (open +194/−235) → de-vig LAL 68.5%",
+     "dk_devig": {
+      "abbr": "LAL",
+      "pct": 68.5
+     },
+     "pm_ml": "UTA 31.5¢ / LAL 68.5¢ (31/32)",
+     "spread": {
+      "dk": "LAL −6.5 (open −6.5)",
+      "pm": "Spread Lakers (−6.5): 49.5 / 50.5"
+     },
+     "total": {
+      "dk": "222.5 (open 223.5)",
+      "pm": "O/U 221.5: Over 52.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 68.5,
+     "edge": -5.5,
+     "dk_pick_pct": 68.5,
+     "pick_is_favorite": true,
      "pick_is_home": true,
      "injuries": "LAL Dončić OUT (calf contusion; known since Wed, so priced at the open); Reaves available; Thiero Q. UTA Jackson Jr. and J. Green OUT, Markkanen Q.",
      "injury_flags": [
@@ -31699,16 +31802,25 @@
      },
      "win_pct": 76.0,
      "confidence": 6,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "MIN −408 / SAC +320 (open −368/+293) → de-vig MIN 77.1%",
+     "dk_devig": {
+      "abbr": "MIN",
+      "pct": 77.1
+     },
+     "pm_ml": "MIN 77.5¢ / SAC 22.5¢ (77/78)",
+     "spread": {
+      "dk": "MIN −9.5 (open −9.5)",
+      "pm": "Spread Timberwolves (−9.5): 50.5 / 49.5"
+     },
+     "total": {
+      "dk": "215.5 (open 218.5)",
+      "pm": "O/U 217.5: Over 44.5 · 215.5: Over 49.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 77.5,
+     "edge": -1.5,
+     "dk_pick_pct": 77.1,
+     "pick_is_favorite": true,
      "pick_is_home": false,
      "injuries": "MIN Edwards, LaMelo Ball, DiVincenzo OUT; Beringer and Shannon Jr. Q. SAC LaVine, Simmons OUT.",
      "injury_flags": [
@@ -31745,16 +31857,25 @@
      },
      "win_pct": 72.0,
      "confidence": 6,
-     "dk_ml": null,
-     "dk_devig": null,
-     "pm_ml": null,
-     "spread": null,
-     "total": null,
+     "dk_ml": "HOU −405 / LAC +319 (open −405/+319) → de-vig HOU 77.1%",
+     "dk_devig": {
+      "abbr": "HOU",
+      "pct": 77.1
+     },
+     "pm_ml": "HOU 78.5¢ / LAC 21.5¢ (78/79)",
+     "spread": {
+      "dk": "HOU −9.5 (open −9.5)",
+      "pm": "Spread Rockets (−9.5): 49.5 / 50.5"
+     },
+     "total": {
+      "dk": "220.5 (open 220.5)",
+      "pm": "O/U 220.5: Over 50.5"
+     },
      "sb_raw": null,
-     "pm_pick_price": null,
-     "edge": null,
-     "dk_pick_pct": null,
-     "pick_is_favorite": null,
+     "pm_pick_price": 78.5,
+     "edge": -6.5,
+     "dk_pick_pct": 77.1,
+     "pick_is_favorite": true,
      "pick_is_home": false,
      "injuries": "LAC Beal, J. Miller OUT, Niederhauser Q. HOU: none listed.",
      "injury_flags": [],
@@ -34912,7 +35033,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-10T23:32:09+08:00",
+  "fetched_at": "2026-12-10T23:32:45+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -37283,20 +37404,5 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": [
-  "preview-2026-12-11.md game 1: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 2: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 3: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 4: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 5: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 6: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 7: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 8: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 9: pick line not parsed",
-  "preview-2026-12-11.md game 9: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 10: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 11: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 12: Polymarket winner price not parsed",
-  "preview-2026-12-11.md game 13: Polymarket winner price not parsed"
- ]
+ "parse_warnings": []
 }
