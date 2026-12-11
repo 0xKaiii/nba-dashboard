@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:41:18+08:00",
+ "generated_at": "2026-12-11T23:41:56+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-12",
  "latest_review_date": "2026-12-11",
@@ -32151,7 +32151,70 @@
    "date": "2026-12-12",
    "file": "preview-2026-12-12.md",
    "written": "~23:35–23:55 MYT Fri Dec 11",
-   "games": [],
+   "games": [
+    {
+     "id": "2026-12-12-SAS-BOS",
+     "n": 1,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-12T09:00:00+08:00",
+     "status_note": "Spurs 20-5, Celtics 16-8), NBA Cup final",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 51.0,
+     "confidence": 2,
+     "dk_ml": "SA −130 / BOS +110 (open −148/+124) → de-vig SA 54.3%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 54.3
+     },
+     "pm_ml": "SA 53.5¢ / BOS 46.5¢ (53/54)",
+     "spread": {
+      "dk": "SA −2.5 (open −2.5; juice −114 → −110)",
+      "pm": "Spread Spurs (−2.5): 48.5 / 51.5 · (−3.5): 44.5 / 55.5"
+     },
+     "total": {
+      "dk": "213.5 (open 210.5)",
+      "pm": "O/U 213.5: Over 51.5 · 211.5: Over 56.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 53.5,
+     "edge": -2.5,
+     "dk_pick_pct": 54.3,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "SA Wembanyama Questionable (left knee contusion, from the semi), Harper Questionable (right ankle sprain, left the semi in the 1st quarter), K. Johnson OUT (hamstring, extended, announced Thursday), Kornet OUT (personal), Harris OUT (calf), Quaintance OUT. BOS: nothing on the report. Both Wemby and Harper said they intend to play, but coach Mitch Johnson said the team \"will not risk or sacrifice their greater good… for one night.\"",
+     "injury_flags": [
+      "Wembanyama Questionable",
+      "Harper Questionable",
+      "K. Johnson OUT"
+     ],
+     "view": null,
+     "bet": "in the \"Wemby plays\" branch the market should move to ~SA −3.5, and Celtics +2.5 is a fair buy only at ≤49¢ (fair ~52%). In the \"Wemby out\" branch, Celtics ML fair is ~64-66%, but the news will probably push it past that (L7: assume the trigger news moves the price). No-stake lean: Over 213.5 (model 220, but the total moved with the public, so per L3 it stays no-stake; a limited Wemby could also slow SA down).",
+     "bet_bold": [
+      "Celtics +2.5 is a fair buy only at ≤49¢",
+      "No-stake lean: Over 213.5"
+     ],
+     "form": "SA has won 3 straight: TOR by 11, DAL by 7 (Wemby 40, Harper 31), MEM by 18 (Wemby 35/14). Wemby has scored 34, 40 and 35 in his last three games. BOS has won 4 straight (DAL, CHA, DET, ATL) behind Tatum (33/10 with 7 threes vs ATL) and Pritchard (20+ in each of the last two). H2H: SA 126-105 BOS on Nov 29 in San Antonio.",
+     "sentiment": "66% of ML tickets and 57% of the ML money are on SA. On the spread, 61% of tickets are on SA, but 51% of the money is on BOS +2.5. The ML moved −148 → −130 toward BOS after both questionable tags, which are the named reason, so per L2 that RLM signal is mostly spent. Total: 73% of tickets and 79% of the money on the Over, and the line went up 3 with them. CBS experts picked SA 4-1, conditional on Wemby and Harper playing.",
+     "avoid": [
+      "the Celtics ML/Spurs ML before the Wemby decision. The total is a no-stake lean only."
+     ],
+     "result": null
+    }
+   ],
    "summary": {
     "top3": [
      "only one game tonight: 1) Spurs over Celtics (51%, conf 2). It's a coin flip and not a strong prediction."
@@ -35320,7 +35383,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-11T23:41:18+08:00",
+  "fetched_at": "2026-12-11T23:41:56+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
