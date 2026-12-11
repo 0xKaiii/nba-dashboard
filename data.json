@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T14:22:00+08:00",
+ "generated_at": "2026-12-11T23:41:18+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-11",
+ "latest_preview_date": "2026-12-12",
  "latest_review_date": "2026-12-11",
  "days": [
   {
@@ -32146,6 +32146,45 @@
      "Every score, quarter line and stat above comes from ESPN's box scores, linescores, play-by-play and AP recap blurbs via ESPN's API. DK closes come from ESPN's post-game pickcenter. Not verified: Polymarket last pre-tip prices (not pulled); Mathurin's status (not in the box, probably OUT); possessions/pace (not computed this run); final Crisp cash after the Suns loss (no browser check, but a losing position pays $0, so cash stays $42.14)."
     ]
    }
+  },
+  {
+   "date": "2026-12-12",
+   "file": "preview-2026-12-12.md",
+   "written": "~23:35–23:55 MYT Fri Dec 11",
+   "games": [],
+   "summary": {
+    "top3": [
+     "only one game tonight: 1) Spurs over Celtics (51%, conf 2). It's a coin flip and not a strong prediction."
+    ],
+    "underdogs": [
+     "Celtics +2.5, check-gated (0.5u): Polymarket \"Spread: Spurs (-2.5)\". Buy Celtics at ≤49¢ at the 08:45 MYT check once Wemby's status is known (now 51.5¢ mid, 52¢ ask).",
+     "Celtics ML (46.5¢ now): fair ~49% blended, so no bet before the news."
+    ],
+    "avoid": [
+     "the Celtics ML/Spurs ML before the Wemby decision. The total is a no-stake lean only."
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 237-118, ATS 9-19, totals 11-9, core value 3-3 (~+0.2u), small/secondary 41-44 (≈ −0.71u); Crisp real money 17-16 + 1 early exit (≈ −$18.54)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "only one game tonight: 1) Spurs over Celtics (51%, conf 2). It's a coin flip and not a strong prediction.",
+    "underdogs": "- **Celtics +2.5, check-gated** (0.5u): Polymarket \"Spread: Spurs (-2.5)\". Buy **Celtics at ≤49¢** at the 08:45 MYT check once Wemby's status is known (now 51.5¢ mid, 52¢ ask).\n- Celtics ML (46.5¢ now): fair ~49% blended, so no bet before the news.",
+    "avoid": "the Celtics ML/Spurs ML before the Wemby decision. The total is a no-stake lean only.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 237-118, ATS 9-19, totals 11-9, core value 3-3 (~+0.2u), small/secondary 41-44 (≈ −0.71u); Crisp real money 17-16 + 1 early exit (≈ −$18.54)."
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1212/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -35281,7 +35320,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-11T14:22:00+08:00",
+  "fetched_at": "2026-12-11T23:41:18+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
