@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T23:39:05+08:00",
+ "generated_at": "2026-12-13T23:39:38+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-14",
  "latest_review_date": "2026-12-13",
@@ -32984,8 +32984,10 @@
       "Murphy III and Poole available (debuts)"
      ],
      "view": null,
-     "bet": null,
-     "bet_bold": [],
+     "bet": "pre-report entry Nets +8.5 (10 sh ≤50¢): fair ~53% if George plays, ~57% if he rests (≥ fair in both branches; no Q on BKN's side of the bet, L8). Total: pass (model 221 vs 212.5 looks like a big gap, but BOS games run slow and rest lineups are unknown).",
+     "bet_bold": [
+      "pre-report entry Nets +8.5"
+     ],
      "form": "BOS won the Cup (94-84 over SA Fri) and has won 5 of 6 (CHA, DET, ATL, SA). BKN has won 3 of 4 (at OKC, CHI by 27, NOP in OT) but is 2-7 at home (Sports Mole). H2H: BOS 125-124 vs BKN Oct 27.",
      "sentiment": "93% of ML tickets / 88% of money on BOS; spread 62/55% BOS. Dimers BKN +8.5 (53%, Celtics 110-102); Sports Mole BOS -8.5.",
      "avoid": [],
@@ -33041,8 +33043,10 @@
       "Holmgren, J. Williams, Wallace OUT"
      ],
      "view": null,
-     "bet": null,
-     "bet_bold": [],
+     "bet": "no-stake lean Raptors +5.5 (fair ~59%). L6 changes the call: the thin-OKC absences are weeks old and priced, there's no fresh news or line move against OKC, and Murray-Boyles (Q) is on my side, so no stake. Total: pass.",
+     "bet_bold": [
+      "no-stake lean Raptors +5.5"
+     ],
      "form": "TOR has won 2 straight (Barnes 54 vs CHA, 27 at MIL). Thin OKC is 2-2 in its last four (W at BKN, L BKN, L LAL, W at PHX by 19). No H2H yet.",
      "sentiment": "75% of ML tickets / 68% of money on OKC; spread 57/59% OKC; Over 81% of tickets but the total dropped 2. Dimers OKC -5.5 (52%); Sports Mole Over 223.5.",
      "avoid": [
@@ -33100,11 +33104,14 @@
       "Haliburton Q"
      ],
      "view": null,
-     "bet": null,
-     "bet_bold": [],
+     "bet": "Avoid: coin flip. Conditional only: Pistons ML if Haliburton is ruled OUT at ≤52¢ (fair ~55%).",
+     "bet_bold": [
+      "Pistons ML if Haliburton is ruled OUT"
+     ],
      "form": "DET without Cade/Duren is 4-1 since Dec 1 (won 110-93 at PHI Thu; no-Cade DET 6-1 in my log); 9-3 on the road. IND is 3-1 in its last four (CLE, ATL, MIA) but 4-7 at home. No H2H yet.",
      "sentiment": "68% of spread tickets / 85% of money on IND -1.5; ML 53/63% IND. Dimers IND ML (57%); Sports Mole DET +1.5.",
      "avoid": [
+      "Avoid (game note)",
       "Pistons-Pacers (coin flip; only the Haliburton-out conditional)"
      ],
      "result": null
@@ -33158,7 +33165,7 @@
       "L. Miller Q"
      ],
      "view": null,
-     "bet": null,
+     "bet": "Pass on the price (on the market). No-stake lean Over 226.5 (model 231; both teams' games average 234+ per Sports Mole).",
      "bet_bold": [],
      "form": "HOU has won 5 straight (LAL, TOR, PHX, LAC). CHI split its last four (lost by 27 to BKN, beat ORL). No H2H yet.",
      "sentiment": "91% of ML tickets / 79% of money on HOU, but the spread is 50/50 on tickets and 64% of money on CHI +11, and the line moved 1 toward CHI. Dimers Bulls +10.5 (52.9%); Sports Mole Over 226.5.",
@@ -33219,8 +33226,10 @@
       "Beal OUT"
      ],
      "view": null,
-     "bet": null,
-     "bet_bold": [],
+     "bet": "Conditional: Spurs ML if Wembanyama is active, ≤76¢ (fair ~80%; L4: buy the ML, not the spread, for a favorite I like). If he's OUT: pass (LAC +7.5 would have value, but the price will move instantly).",
+     "bet_bold": [
+      "Spurs ML if Wembanyama is active"
+     ],
      "form": "SA lost the Cup final 84-94 but had won 3 straight before it; 10-3 at home (+10.8). LAC has lost 3 straight and is 1-11 on the road (−10.1). H2H: SA 124-112 vs LAC Nov 20.",
      "sentiment": "94% of ML tickets / 95% of money on SA; spread 77/78% SA. Dimers LAC +6.5 (54.3%, Spurs 113-106); Sports Mole SA -6.5.",
      "avoid": [],
@@ -33275,8 +33284,10 @@
       "Keegan Murray Q"
      ],
      "view": null,
-     "bet": null,
-     "bet_bold": [],
+     "bet": "Kings +4.5 best lean, check-gated (fair ~57%). Condition: Keegan Murray not OUT (if he's OUT, only at +5.5). No total bet (lean Under on the B2B/no-LaVine logic, but the model says ~228, too close).",
+     "bet_bold": [
+      "Kings +4.5 best lean, check-gated"
+     ],
      "form": "NOP has lost 3 straight (GSW by 1, at BKN in OT) and is 3-8 on the road; Zion 29 and 31 in his last two. SAC snapped a skid by beating MIN 109-106 Thu; 2-12 at home; hasn't scored over 110 in six games. H2H: NOP 2-0 (132-120 at home, 113-105 at SAC Dec 1).",
      "sentiment": "76% of ML tickets / 79% of money and 76% of spread tickets on NOP. Dimers Kings +3.5 (54.7%); Sports Mole NOP -4.5; Predictem Under 231.5 (NOP B2B, SAC can't score).",
      "avoid": [],
@@ -36558,7 +36569,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-13T23:39:05+08:00",
+  "fetched_at": "2026-12-13T23:39:38+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
