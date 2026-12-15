@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T14:28:05+08:00",
+ "generated_at": "2026-12-15T23:34:15+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-14",
+ "latest_preview_date": "2026-12-16",
  "latest_review_date": "2026-12-14",
  "days": [
   {
@@ -33439,6 +33439,176 @@
      "All scores and stats are from ESPN box scores/pickcenter and AP recaps. Not verified: exact Polymarket last pre-tip prices (I used preview mids); possession counts; whether Crisp has since credited anything (all three bets lost, so cash should stay $36.48)."
     ]
    }
+  },
+  {
+   "date": "2026-12-16",
+   "file": "preview-2026-12-16.md",
+   "written": "~23:30–00:15 MYT Tue Dec 15/Wed Dec 16",
+   "games": [
+    {
+     "id": "2026-12-16-SAS-CLE",
+     "n": 1,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-16T09:00:00+08:00",
+     "status_note": "Spurs 21-5, Cavaliers 10-15",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 65.0,
+     "confidence": 6,
+     "dk_ml": "SA −194 / CLE +162 (open −194/+162) → de-vig SA 63.4%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 63.4
+     },
+     "pm_ml": "SA 64.5¢ / CLE 35.5¢ (64/65)",
+     "spread": {
+      "dk": "SA −4.5 (open −4.5)",
+      "pm": "Spread Spurs (−4.5): 51.5 / Cavaliers 48.5 · (−5.5): Spurs 46.5 / Cavaliers 53.5"
+     },
+     "total": {
+      "dk": "224.5 (open 227.5)",
+      "pm": "O/U 225.5: Over 48.5 · 226.5: Over 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 64.5,
+     "edge": 0.5,
+     "dk_pick_pct": 63.4,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "SA Fox OUT (hamstring, several weeks), Harper Q (right ankle; missed Sunday; Express-News lists him inactive), Kornet OUT (personal), K. Johnson, Quaintance OUT. T. Harris made his season debut Sunday. CLE: only Tomlin, Diop, Udeh OUT (essentially healthy; no CLE Q). Wembanyama is not listed (he has played both legs of all four SA B2Bs this season).",
+     "injury_flags": [
+      "Fox OUT",
+      "Harper Q",
+      "Kornet OUT",
+      "no CLE Q"
+     ],
+     "view": null,
+     "bet": "Cavaliers +4.5 best lean, check-gated (fair ~52% if Harper is OUT; ~49.5% if he plays). Condition: Harper OUT, all four CLE starters active (Mitchell, Harden, Mobley, Allen), line still SA -4.5 or higher. If Harper plays, pass (no fallback). SA ML 65¢ is on my number (pass). Total: pass (my 228 says Over, the market moved 3 pts Under against the tickets; L3).",
+     "bet_bold": [
+      "Cavaliers +4.5 best lean, check-gated"
+     ],
+     "form": "SA has won 4 straight (5-1 in the last 6), 10-3 on the road (+9.0), but 10-16 ATS (FanDuel). CLE is 2-8 in its last 10 (−11.0 per game), 1-4 in the last 5 (−15.6), four straight home losses; 0-2 since Mobley returned. H2H: no meeting yet this season; CLE has won 7 straight vs SA (last SA win Dec 12, 2022, per NBA.com).",
+     "sentiment": "85% of ML tickets / 76% of money on SA; spread 74% tickets / 60% money on SA (money lags tickets by 14, a soft gap toward CLE) and the line hasn't moved off -4.5. Total: 88% of Over tickets but the number fell 3 (sharp Under money). Dimers CLE +4.5 (52.3%); numberFire SA 59.4%; Sport Sludge SA 65.4% (no pick).",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-16-DEN-POR",
+     "n": 2,
+     "away": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "home": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "tip_myt": "12:00",
+     "tip_iso": "2026-12-16T12:00:00+08:00",
+     "status_note": "Nuggets 13-10, Trail Blazers 15-10",
+     "pick": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "win_pct": 53.0,
+     "confidence": 3,
+     "dk_ml": "DEN −124 / POR +105 (open −125/+106) → de-vig DEN 53.2%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 53.2
+     },
+     "pm_ml": "DEN 54.5¢ / POR 45.5¢ (54/55)",
+     "spread": {
+      "dk": "DEN −1.5 (open −1.5)",
+      "pm": "Spread Nuggets (−1.5): 51.5 / Trail Blazers 48.5"
+     },
+     "total": {
+      "dk": "233.5 (open 230.5)",
+      "pm": "O/U 232.5: Over 52.5 · 231.5: Over 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 54.5,
+     "edge": -1.5,
+     "dk_pick_pct": 53.2,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "POR Holiday OUT (left shoulder; last played Dec 3), Lillard DOUBTFUL (calf management; out since Nov 25, priced), Camara Q (illness; 37 min, 20 pts Sunday), Sharpe, Krejci, Yang OUT. DEN S. Jones OUT (thumb, fringe) plus G League assignees. Jokic and Murray are healthy (Murray 31 in 32 min Sat).",
+     "injury_flags": [
+      "Holiday OUT",
+      "Lillard DOUBTFUL",
+      "Camara Q",
+      "S. Jones OUT"
+     ],
+     "view": null,
+     "bet": "Avoid: coin flip on a stale model. No conditional on Camara: if he's ruled OUT the price should move to ~57-58¢, which is my fair (fails the 12-14 post-news rule). Total: pass (model ~228 vs 233.5, but no Unders on a short-handed dog vs a strong offense, L3).",
+     "bet_bold": [],
+     "form": "POR has lost 3 straight (MEM by 14, at DAL by 34, ATL by 7 after blowing a 16-pt lead) since losing Holiday; 100.3 pts/100 in that stretch (Fadeaway). DEN is 5-5 in the last 10 (−3.1), won 137-123 at UTA Sat after losing by 25 at GSW. H2H: POR 118-110 at DEN Nov 3.",
+     "sentiment": "64% of ML tickets / 68% of money on DEN; spread 70/70 DEN; total 77% of tickets/money on the Over (the move followed the tickets). Experts split: iHeart POR ML; USA Today, RotoBot (59.6%), Fadeaway on DEN; two Unders at 231.5.",
+     "avoid": [
+      "Avoid (game note)",
+      "Nuggets-Trail Blazers (coin flip, stale model, Camara Q)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "1) Spurs over Cavaliers (65%, conf 6) · 2) Nuggets over Trail Blazers (53%, conf 3; coin flip) · (only 2 games tonight)."
+    ],
+    "underdogs": [
+     "Cavaliers +4.5 (0.5u best lean, check-gated on Harper OUT): Polymarket \"Spread: Spurs (-4.5)\", buy Cavaliers at ≤48¢ (max 50¢ with the 2¢ allowance; 48.5¢ mid now, ask 49¢; fair ~52%). Cavaliers ML 35.5¢ (fair ~35-37%) is no-stake.",
+     "Trail Blazers ML 45.5¢ / +1.5 48.5¢: no value after the stale-model re-weight."
+    ],
+    "avoid": [
+     "Nuggets-Trail Blazers (coin flip, stale model, Camara Q)",
+     "both totals (model and line moves disagree)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 246-124, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-47 (≈ −1.23u); Crisp real money 19-19 + 1 early exit (≈ −$23.80), cash $36.48."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) Spurs over Cavaliers (65%, conf 6) · 2) Nuggets over Trail Blazers (53%, conf 3; coin flip) · (only 2 games tonight).",
+    "underdogs": "- **Cavaliers +4.5** (0.5u best lean, check-gated on Harper OUT): Polymarket \"Spread: Spurs (-4.5)\", buy **Cavaliers at ≤48¢** (max 50¢ with the 2¢ allowance; 48.5¢ mid now, ask 49¢; fair ~52%). Cavaliers ML 35.5¢ (fair ~35-37%) is no-stake.\n- Trail Blazers ML 45.5¢ / +1.5 48.5¢: no value after the stale-model re-weight.",
+    "avoid": "Nuggets-Trail Blazers (coin flip, stale model, Camara Q); both totals (model and line moves disagree).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 246-124, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-47 (≈ −1.23u); Crisp real money 19-19 + 1 early exit (≈ −$23.80), cash $36.48."
+   },
+   "buys": [],
+   "lessons_applied": [
+    "L4 (don't stack soft dog-friendly adjustments) and L6 (CLE's slump is structural, full weight): I kept SA by ~4-5 instead of ~3, so CLE +4.5 is a modest best lean, not a strong one.",
+    "12-14 L1 (when a check-gate fails, pass): if Harper plays, no fallback number; I'm not buying +5.5.",
+    "12-14 L2 (set limits against the post-news price): no Camara-out conditional on DEN, because the news would take the price to my fair. The CLE limit sits below the current ask, since Harper OUT is already half-expected.",
+    "L1 stale check (15 pts off): POR re-weighted to its 0-3 no-Holiday group and capped at halfway, which turns raw POR 62% into DEN 53%. The pending \"market price at 4+ pts off\" idea points the same way.",
+    "L2 (12-12, Kornet): a missing backup big vs a two-big team is a ~0.5-1 pt named matchup fact. It's one of the two named facts behind the CLE lean (with Harper).",
+    "L3: the SA-CLE total fell against the tickets (sharp) and DEN-POR rose with them (not sharp). Neither is a bet: no Under on a short-handed dog vs Jokic/Murray, and no Over against a sharp move.",
+    "2026-11-20 rule: only one stake tonight; no second bet clears the named-fact bar."
+   ],
+   "pm_raw_file": "raw/d1216/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -36730,7 +36900,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-14T14:28:05+08:00",
+  "fetched_at": "2026-12-15T23:34:15+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
