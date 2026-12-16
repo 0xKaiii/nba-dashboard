@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T23:34:15+08:00",
+ "generated_at": "2026-12-16T14:58:30+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-16",
- "latest_review_date": "2026-12-14",
+ "latest_review_date": "2026-12-16",
  "days": [
   {
    "date": "2026-10-21",
@@ -33503,7 +33503,21 @@
      "form": "SA has won 4 straight (5-1 in the last 6), 10-3 on the road (+9.0), but 10-16 ATS (FanDuel). CLE is 2-8 in its last 10 (−11.0 per game), 1-4 in the last 5 (−15.6), four straight home losses; 0-2 since Mobley returned. H2H: no meeting yet this season; CLE has won 7 straight vs SA (last SA win Dec 12, 2022, per NBA.com).",
      "sentiment": "85% of ML tickets / 76% of money on SA; spread 74% tickets / 60% money on SA (money lags tickets by 14, a soft gap toward CLE) and the line hasn't moved off -4.5. Total: 88% of Over tickets but the number fell 3 (sharp Under money). Dimers CLE +4.5 (52.3%); numberFire SA 59.4%; Sport Sludge SA 65.4% (no pick).",
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "SAS",
+      "final_text": "SAS 117, CLE 113",
+      "scores": {
+       "SAS": 117,
+       "CLE": 113
+      },
+      "hit": true,
+      "reason": "Spurs 65%, conf 6: HIT. My \"SA by ~4 without Harper\" margin came in exactly at 4. It was a coin-flip finish, though, and SA was down 4 with 3:28 left.",
+      "grades": [
+       "Spurs 65%, conf 6: HIT. My \"SA by ~4 without Harper\" margin came in exactly at 4. It was a coin-flip finish, though, and SA was down 4 with 3:28 left. The win was right, the margin estimate was right, and the result itself took a Wembanyama closing burst. The market went the other way on the price: DK de-vig went from 63.4% to a 59.8% close, so I was 5 pts above the close and the favorite won."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-16-DEN-POR",
@@ -33564,7 +33578,21 @@
       "Avoid (game note)",
       "Nuggets-Trail Blazers (coin flip, stale model, Camara Q)"
      ],
-     "result": null
+     "result": {
+      "winner": "DEN",
+      "final_text": "DEN 120, POR 111",
+      "scores": {
+       "DEN": 120,
+       "POR": 111
+      },
+      "hit": true,
+      "reason": "Nuggets 53%, conf 3: HIT. The pick was right, but the margin (+9, and +24 at one point) says the market's DEN-leaning price and the \"short-handed POR\" read were truer than my near-coin-flip.",
+      "grades": [
+       "Nuggets 53%, conf 3: HIT. The pick was right, but the margin (+9, and +24 at one point) says the market's DEN-leaning price and the \"short-handed POR\" read were truer than my near-coin-flip. My re-weight to POR's no-Holiday group (raw POR 62% → DEN 53%) pointed the right way and didn't go far enough. Partly lucky on the number, right on the side."
+      ],
+      "how": null,
+      "notes": null
+     }
     }
    ],
    "summary": {
@@ -33608,18 +33636,45 @@
     "2026-11-20 rule: only one stake tonight; no second bet clears the named-fact bar."
    ],
    "pm_raw_file": "raw/d1216/pm-summary.txt",
-   "review": null
+   "review": {
+    "file": "review-2026-12-16.md",
+    "brier": {
+     "me": 0.172,
+     "dk": 0.19,
+     "pm": 0.167
+    },
+    "units": -1.23,
+    "units_text": "- Value picks: 0-0, 0.00u. Season small value 43-47, ≈ −1.23u; core value 3-3; pre-report entries 6-2.",
+    "day_summary": [
+     "Straight-up: 2-0 (season 248-124).",
+     "ATS (staked): 0-0 (season 11-21; dogs-with-points 11-17). Cavaliers +4.5 gated lean not placed (would have W by 0.5).",
+     "Totals: 0-0 staked (season 11-9). Both passed; the model's side would have gone 2-0 (SA-CLE Over, DEN-POR Under).",
+     "Value picks: 0-0, 0.00u. Season small value 43-47, ≈ −1.23u; core value 3-3; pre-report entries 6-2.",
+     "Units: 0.00u (1u = $10).",
+     "No-stake leans: none (SA ML 65¢ was on my number, pass).",
+     "Avoids: DEN-POR avoid right as process (DEN covered, but there was no price edge); both total passes would have won.",
+     "Crisp real money: 0-0, $0.00. Running 19-19 + 1 early exit, ≈ −$23.80; cash $36.48 ledger / $36.42 on screen."
+    ],
+    "lessons": [
+     "When the trigger news is already half-expected, the line moves before the check, and a line-gated skip is the right call even when the bet would have cashed. Harper OUT was projected by the Express-News at preview time. By the check, CLE +4.5 had gone 48.5¢ → 55¢ and the main line had moved to -3.5, so the price had passed my ~52% fair. It would have won by 0.5, which is a coin flip, not an edge. This confirms 12-14 L2 (\"set limits against the post-news price\") and L7 (\"assume the trigger news moves the price\"). Merged into L7. Add-on: when a gated skip happens because the market moved toward my side, log it as a \"moved-my-way skip.\" That's positive CLV evidence for the model, not a miss.",
+     "Totals: two more model-direction passes would have won (SA-CLE Over 228 vs 224.5, DEN-POR Under 228 vs 233.5). The sharp Under move on SA-CLE was wrong by 6.5, and the DEN-POR pass relied on the \"no Unders on a short-handed dog\" caution. L3 already says a line move is an input, not an automatic pass. I'm not changing the rule on two games; I'm adding these to the passed-model-totals count in L3 (12-09 BOS-ATL and 12-14 BOS-BKN also went the model's way).",
+     "Stale-model re-weights should go to the current group's numbers, and the halfway cap was too timid here. POR's no-Holiday group was 0-3 at −18 per game; I re-weighted only halfway (raw POR 62% → DEN 53%), and DEN led by 24 and won by 9. With 4+ games of the current group, I'll use the market price as the floor (the pending \"market price at 4+ pts off\" idea, now one more point for it). Merged into L1.",
+     "Forward injury notes: SA Harper (ankle) OUT again and Fox (hamstring) still out; Wemby limited to 31 min (4 PF). SA at TOR and CLE at ORL tonight (second night of a B2B, Wed Dec 16 ET). POR: Lillard DNP (coach's decision), Holiday OUT; Camara played 35 min through the illness Q. DEN: S. Jones OUT.",
+     "New-strategy proposals: one small new one, as a proposal only: paper-track model totals (my model ≥3.5 pts off the closing total) as a no-stake record for two weeks before deciding whether to stake any. This slate was 2-0 and recent passed model totals went the model's way, but there's no clean running record yet, so nothing gets staked until you OK it. Still pending your OK: the DD-dog track, held-RLM dog tracking, news-timing, price-based exits, and \"market price at 4+ pts off\" (one more point for it tonight).",
+     "All scores and stats are from ESPN box scores, play-by-play and pickcenter, plus the AP recap for SA-CLE. Not verified: an AP recap for DEN-POR (not posted at writing time), exact Polymarket last pre-tip prices (I used preview mids), possession counts (estimated from box totals), and the source of the $0.06 Crisp cash drift."
+    ]
+   }
   }
  ],
  "season": {
   "record_table": [
    {
     "category": "Straight-up winners",
-    "record": "246-124",
-    "w": 246,
+    "record": "248-124",
+    "w": 248,
     "l": 124,
     "units": null,
-    "notes": "Sum of the daily log, checked against each review's ✅/❌ marks (10-22 is 9-2, not 8-3; no games 11-04); 11-17 is 4-4, 11-18 is 3-2, 11-19 is 5-7, 11-20 is 3-1, 11-21 is 6-3, 11-22 is 5-1, 11-23 is 4-3, 11-24 is 7-3, 11-25 is 2-1 (DET counted ✅ though Cade was a late scratch, same as PHI/Embiid ❌ on 11-24), 11-26 is 6-3, 11-28 is 6-5 (no games 11-27), 11-29 is 3-2, 11-30 is 6-4, 12-01 is 5-2, 12-02 is 3-5, 12-03 is 6-5, 12-04 is 3-0, 12-05 is 2-0, 12-06 is 1-1, 12-07 is 5-2, 12-08 is 3-1, 12-09 is 2-0 (BOS, SA), 12-11 is 7-6 (no games 12-10), 12-12 is 0-1 (Cup final), 12-13 is 4-4, 12-14 is 5-1"
+    "notes": "Sum of the daily log, checked against each review's ✅/❌ marks (10-22 is 9-2, not 8-3; no games 11-04); 11-17 is 4-4, 11-18 is 3-2, 11-19 is 5-7, 11-20 is 3-1, 11-21 is 6-3, 11-22 is 5-1, 11-23 is 4-3, 11-24 is 7-3, 11-25 is 2-1 (DET counted ✅ though Cade was a late scratch, same as PHI/Embiid ❌ on 11-24), 11-26 is 6-3, 11-28 is 6-5 (no games 11-27), 11-29 is 3-2, 11-30 is 6-4, 12-01 is 5-2, 12-02 is 3-5, 12-03 is 6-5, 12-04 is 3-0, 12-05 is 2-0, 12-06 is 1-1, 12-07 is 5-2, 12-08 is 3-1, 12-09 is 2-0 (BOS, SA), 12-11 is 7-6 (no games 12-10), 12-12 is 0-1 (Cup final), 12-13 is 4-4, 12-14 is 5-1, 12-16 is 2-0 (no slate/review for 12-15)"
    },
    {
     "category": "Spread picks",
@@ -33627,7 +33682,7 @@
     "w": 11,
     "l": 21,
     "units": null,
-    "notes": "Staked ATS picks only (12-14: Nets +8.5 pre-report entry L by 1.5 (bought 50¢, closed BOS -7.5, +1 CLV; George/Queta rested as hoped); Kings +5.5 best-lean fallback after Keegan Murray OUT L by 6.5; Raptors +5.5 no-stake L by 0.5; 12-13: Warriors +2.5 best lean W by 12.5 (GSW 116-106; bought 48¢, closed CLE -3.5, negative CLV); Jazz +5.5 no-stake L by 8.5; 12-12: Celtics +2.5 check-gated best lean W by 12.5 (BOS 94-84, Wemby played); 12-11: Suns +3.5 best lean L by 15.5 (OKC 123-104, first loss for a thin-OKC fade); 12-09: no stake; Hawks +5.5 no-stake L by 8.5; Grizzlies +8.5 lean inactive (Jerome OUT), would have lost; 12-08: Raptors -6.5 best lean / pre-report entry L by 0.5 (TOR 117-111; line closed -5.5 after Barrett OUT, PM 45.5¢ vs 49¢ fill); White-out add-on not triggered; 12-07: no stake; Wizards +10.5 check-gated best lean NOT PLACED (Crisp signed out), would have won; Cavaliers -1.5 Allen-active cond. TRIGGERED but NOT PLACED (signed out), would have lost; Lakers +1.5 no-stake W; 12-06: no stake; Tatum/George-out and Holiday+Williams-out conds. not triggered (Holiday OUT, Williams played); Pistons +5.5 no-stake L; 12-05: no stake; Embiid/LeBron-out and Wemby-out conds. not triggered; Mavericks +8.5 no-stake W; 12-04: Bulls +3.5 pre-report entry NOT PLACED (Crisp order failed, confirmed), ungraded (two order attempts 23:37-23:39 MYT ended with Positions $0.00; would have lost by 8.5); Harden-out add-on not triggered; 12-03: no ATS stake (Mavericks ML best lean, see value row); 76ers +6.5 Embiid+LeBron-active cond. not triggered, both OUT; 12-02: Raptors +5.5 check-gated best lean W by 0.5, lucky, VanVleet rest OUT likely explained the move; Hawks ML Giannis-out cond. not triggered, would have lost; 12-01: Mavericks +2.5 check-gated best lean L by 21.5, the \"RLM\" was BOS's George-rest pricing; Nuggets ML Jokic+Murray cond. not triggered, would have lost; 11-30: Hawks +5.5 Hart+Anunoby-out cond. not triggered, Anunoby played, would have won; Kings +7.5 Gobert-out cond. not triggered, would have lost; 11-29 Wizards +3.5 Black-out cond. L by 21.5, Davis also OUT; 11-28 Pacers +2.5 best lean L by 21.5, fallback after Crisp moved off +3.5; Embiid-out Pacers ML cond. not triggered; 11-26 Kings +6.5 Lendeborg-out cond. not triggered, would have lost; 11-25 Mavericks +7.5 Jokic-out cond. not triggered, would have won; 11-24 Kings +10.5 Wemby-out cond. triggered but NOT FILLED, 59¢ > 55¢ limit, ungraded; would have lost); dogs-with-points 11-17 (12-14: Nets +8.5 L, Kings +5.5 L; 12-13: Warriors +2.5 W; 12-12: Celtics +2.5 W; 12-11: Suns +3.5 L; 12-02: Raptors +5.5 W by 0.5; 12-01: Mavericks +2.5 L; 11-29: Wizards +3.5 L; 11-28: Pacers +2.5 L; 11-22: Grizzlies +6.5 L by 2.5 though it beat the +5.5 close, Kings +12.5 Tatum-out cond. W outright; 11-20: Timberwolves +1.5 L by 1.5, model-only edge; 11-19: Jazz +10.5 W, Pelicans +6.5 L; Warriors +6.5 lost by 0.5, 11-12; 11-16: Raptors +4.5 ×2 won by 0.5 in OT, Pacers +6.5 lost by 0.5, Wizards +8.5 lost by 19.5); laying points 0-4 (TOR -6.5 12-08 L by 0.5; MEM -6.5, 11-05; MIN -14.5 and DEN -11.5, 11-15)"
+    "notes": "Staked ATS picks only (12-16: no stake; Cavaliers +4.5 check-gated best lean NOT PLACED (Harper OUT ✔ but line moved to SA -3.5 and Crisp ask 55¢ > 50¢ max), would have W by 0.5, +3.5 would have L by 0.5; 12-14: Nets +8.5 pre-report entry L by 1.5 (bought 50¢, closed BOS -7.5, +1 CLV; George/Queta rested as hoped); Kings +5.5 best-lean fallback after Keegan Murray OUT L by 6.5; Raptors +5.5 no-stake L by 0.5; 12-13: Warriors +2.5 best lean W by 12.5 (GSW 116-106; bought 48¢, closed CLE -3.5, negative CLV); Jazz +5.5 no-stake L by 8.5; 12-12: Celtics +2.5 check-gated best lean W by 12.5 (BOS 94-84, Wemby played); 12-11: Suns +3.5 best lean L by 15.5 (OKC 123-104, first loss for a thin-OKC fade); 12-09: no stake; Hawks +5.5 no-stake L by 8.5; Grizzlies +8.5 lean inactive (Jerome OUT), would have lost; 12-08: Raptors -6.5 best lean / pre-report entry L by 0.5 (TOR 117-111; line closed -5.5 after Barrett OUT, PM 45.5¢ vs 49¢ fill); White-out add-on not triggered; 12-07: no stake; Wizards +10.5 check-gated best lean NOT PLACED (Crisp signed out), would have won; Cavaliers -1.5 Allen-active cond. TRIGGERED but NOT PLACED (signed out), would have lost; Lakers +1.5 no-stake W; 12-06: no stake; Tatum/George-out and Holiday+Williams-out conds. not triggered (Holiday OUT, Williams played); Pistons +5.5 no-stake L; 12-05: no stake; Embiid/LeBron-out and Wemby-out conds. not triggered; Mavericks +8.5 no-stake W; 12-04: Bulls +3.5 pre-report entry NOT PLACED (Crisp order failed, confirmed), ungraded (two order attempts 23:37-23:39 MYT ended with Positions $0.00; would have lost by 8.5); Harden-out add-on not triggered; 12-03: no ATS stake (Mavericks ML best lean, see value row); 76ers +6.5 Embiid+LeBron-active cond. not triggered, both OUT; 12-02: Raptors +5.5 check-gated best lean W by 0.5, lucky, VanVleet rest OUT likely explained the move; Hawks ML Giannis-out cond. not triggered, would have lost; 12-01: Mavericks +2.5 check-gated best lean L by 21.5, the \"RLM\" was BOS's George-rest pricing; Nuggets ML Jokic+Murray cond. not triggered, would have lost; 11-30: Hawks +5.5 Hart+Anunoby-out cond. not triggered, Anunoby played, would have won; Kings +7.5 Gobert-out cond. not triggered, would have lost; 11-29 Wizards +3.5 Black-out cond. L by 21.5, Davis also OUT; 11-28 Pacers +2.5 best lean L by 21.5, fallback after Crisp moved off +3.5; Embiid-out Pacers ML cond. not triggered; 11-26 Kings +6.5 Lendeborg-out cond. not triggered, would have lost; 11-25 Mavericks +7.5 Jokic-out cond. not triggered, would have won; 11-24 Kings +10.5 Wemby-out cond. triggered but NOT FILLED, 59¢ > 55¢ limit, ungraded; would have lost); dogs-with-points 11-17 (12-14: Nets +8.5 L, Kings +5.5 L; 12-13: Warriors +2.5 W; 12-12: Celtics +2.5 W; 12-11: Suns +3.5 L; 12-02: Raptors +5.5 W by 0.5; 12-01: Mavericks +2.5 L; 11-29: Wizards +3.5 L; 11-28: Pacers +2.5 L; 11-22: Grizzlies +6.5 L by 2.5 though it beat the +5.5 close, Kings +12.5 Tatum-out cond. W outright; 11-20: Timberwolves +1.5 L by 1.5, model-only edge; 11-19: Jazz +10.5 W, Pelicans +6.5 L; Warriors +6.5 lost by 0.5, 11-12; 11-16: Raptors +4.5 ×2 won by 0.5 in OT, Pacers +6.5 lost by 0.5, Wizards +8.5 lost by 19.5); laying points 0-4 (TOR -6.5 12-08 L by 0.5; MEM -6.5, 11-05; MIN -14.5 and DEN -11.5, 11-15)"
    },
    {
     "category": "Totals",
@@ -33635,7 +33690,7 @@
     "w": 11,
     "l": 9,
     "units": null,
-    "notes": "Staked/explicit totals only (last one 11-09; 12-14 all passed, Overs 4-2 vs close, HOU-CHI no-stake Over 226.5 L (222, HOU 5-29 3PT); 12-12 SA-BOS no-stake Over 213.5 L by 35.5 (178, ~92 poss); 12-11 all passed, Overs 7-6 vs close, NYK-CHA no-stake Over W (model 217 = final); no-stake Unders 2-0 on 11-21; no-stake Overs 0-2 on 11-22; no-stake Over 1-0 on 11-23; no-stake CLE-CHI Under 1-0 on 11-24; no-stake DAL-DEN Under 1-0 on 11-25; 11-26 all totals passed, Unders 6-3 vs close; 11-28 all passed, Unders 9-2 vs close; 11-29 all passed, Overs 3-2 vs close; 11-30 all passed, Unders 6-4 vs close; 12-01 all passed, Unders 4-3 vs close; 12-02 all passed, Unders 5-3 vs close; 12-03 all passed, Unders 6-5 vs close, IND-ATL Under no-stake L; 12-04 all passed, Overs 2-1; 12-05 both passed, Overs 1-1 vs close; 12-06 both passed, Overs 1-1 vs close). 12-07 all passed, Overs 5-2 vs close. 12-08 all passed, Overs 3-1 vs close, CHA-TOR no-stake Over W (model 220, RLM to Under wrong). 12-09 both passed, Unders 2-0 vs close; BOS-ATL model Under ~213 pass would have won by 9.5 (total ran 207.5 → 217.5 with 74% public Over tickets). Per-day O/U splits vs the close are in the daily log; 11-16 was Overs 7-2 (all passed)"
+    "notes": "Staked/explicit totals only (last one 11-09; 12-16 both passed, Overs 1-1 vs close; the model side would have gone 2-0 (SA-CLE Over: 230 vs 223.5 close, against a 4-pt sharp Under move; DEN-POR Under: 231 vs 234.5, the total rose with the tickets); 12-14 all passed, Overs 4-2 vs close, HOU-CHI no-stake Over 226.5 L (222, HOU 5-29 3PT); 12-12 SA-BOS no-stake Over 213.5 L by 35.5 (178, ~92 poss); 12-11 all passed, Overs 7-6 vs close, NYK-CHA no-stake Over W (model 217 = final); no-stake Unders 2-0 on 11-21; no-stake Overs 0-2 on 11-22; no-stake Over 1-0 on 11-23; no-stake CLE-CHI Under 1-0 on 11-24; no-stake DAL-DEN Under 1-0 on 11-25; 11-26 all totals passed, Unders 6-3 vs close; 11-28 all passed, Unders 9-2 vs close; 11-29 all passed, Overs 3-2 vs close; 11-30 all passed, Unders 6-4 vs close; 12-01 all passed, Unders 4-3 vs close; 12-02 all passed, Unders 5-3 vs close; 12-03 all passed, Unders 6-5 vs close, IND-ATL Under no-stake L; 12-04 all passed, Overs 2-1; 12-05 both passed, Overs 1-1 vs close; 12-06 both passed, Overs 1-1 vs close). 12-07 all passed, Overs 5-2 vs close. 12-08 all passed, Overs 3-1 vs close, CHA-TOR no-stake Over W (model 220, RLM to Under wrong). 12-09 both passed, Unders 2-0 vs close; BOS-ATL model Under ~213 pass would have won by 9.5 (total ran 207.5 → 217.5 with 74% public Over tickets). Per-day O/U splits vs the close are in the daily log; 11-16 was Overs 7-2 (all passed)"
    },
    {
     "category": "Core value picks",
@@ -33651,30 +33706,38 @@
     "w": 43,
     "l": 47,
     "units": -1.23,
-    "notes": "≈ −1.23u (rough; 12-14 −1.58u (Nets +8.5 entry L −0.51u, Pistons ML Haliburton-out cond. L −0.53u at 52¢ = post-news market, Kings +5.5 best lean L −0.53u; Spurs ML cond. skipped on price, would have won); 12-13 +0.52u (Warriors +2.5 best lean W at 48¢, after fees); 12-12 +0.54u (Celtics +2.5 best lean W at 50¢, after fees); 12-11 −0.50u (Suns +3.5 best lean L at 50¢); 12-09 0.00u (no stake; Spurs ML Jerome+Coward-out cond. NOT PLACED, check routine never saved; would not have triggered, Coward Available); 12-08 −0.10u (Pacers ML Giannis-out cond. W +0.39u at 61¢; Raptors -6.5 best lean L −0.49u at 49¢); 12-07 0.00u (both planned bets NOT PLACED, Crisp signed out; would have been W +0.47u / L −0.50u); 12-06 0.00u (no stake); 12-05 0.00u (no stake); 12-04 0.00u confirmed (Bulls +3.5 pre-report entry NOT PLACED, would be −0.49u); 12-03 Mavericks ML best lean (preview-time, ratings-only) L −0.54u; 12-02 Raptors +5.5 check-gated best lean W +0.48u; 12-01 Mavericks +2.5 check-gated best lean L −0.50u; 11-30 Pistons ML report-gated best lean L −0.61u; 11-29 Rockets ML report-gated best lean W +0.16u, Wizards +3.5 cond. L −0.41u; 11-28 Pacers +2.5 best lean L −0.50u; 11-26 Timberwolves ML best lean W +0.53u; 11-25 Pistons ML best lean sold early after Cade OUT, −0.14u, not a W/L; incl. triggered conditionals and pre-report entries; per-day units in the daily log). Best-lean stakes 11-13 + 1 early exit (12-14: Kings +5.5 L −0.53u) (12-13: Warriors +2.5 W +0.52u) (12-12: Celtics +2.5 W +0.54u) (12-11: Suns +3.5 L −0.50u) (12-08: Raptors -6.5 pre-report entry L −0.49u) (Pistons ML 11-25 sold 43¢ vs 55¢ cost, −0.14u, would have won; W: Suns ML 11-13, Grizzlies ML 11-17, Lakers ML 11-18, Grizzlies ML 11-20, Hawks ML 11-21 +0.30u, Grizzlies ML 11-24 +0.40u, Timberwolves ML 11-26 +0.53u, Rockets ML 11-29 +0.16u (report-gated), Raptors +5.5 12-02 +0.48u (check-gated; won by 0.5); L: Warriors +6.5 11-12, Hawks ML 11-14, MIN -14.5 11-15, Pacers +6.5 11-16, Pelicans +6.5 11-19, Grizzlies +6.5 11-22 −0.52u, Pacers +2.5 11-28 −0.50u, Pistons ML 11-30 −0.61u (report-gated; RLM held), Mavericks +2.5 12-01 −0.50u (check-gated; the move was rest pricing), Mavericks ML 12-03 −0.54u (bought 53¢ at preview, closed 50.5¢; lost from 17 up)). Pre-report entries 6-2 (Nets +8.5 12-14 L by 1.5; Raptors -6.5 12-08 L by 0.5; Bulls +3.5 12-04 not placed, order failed; Bulls +3.5 12-04, would be L; Raptors ×2 11-16 incl. add-on, Grizzlies ×2 11-17 incl. add-on, Jazz +10.5 11-19, Pacers ML 11-24 +0.62u). Winning conditionals incl. Pacers ML Giannis-out 12-08 +0.39u. Losing secondaries/conditionals: DEN -11.5 11-15, Wizards +8.5 11-16, Timberwolves +1.5 11-20, Wizards +3.5 11-29, Pistons ML 11-30, Mavericks +2.5 12-01, Mavericks ML 12-03"
+    "notes": "≈ −1.23u (rough; 12-16 0.00u (no stake; Cavaliers +4.5 gated lean not placed, line/price gate failed, would have won ≈ +0.5u hypothetical); 12-14 −1.58u (Nets +8.5 entry L −0.51u, Pistons ML Haliburton-out cond. L −0.53u at 52¢ = post-news market, Kings +5.5 best lean L −0.53u; Spurs ML cond. skipped on price, would have won); 12-13 +0.52u (Warriors +2.5 best lean W at 48¢, after fees); 12-12 +0.54u (Celtics +2.5 best lean W at 50¢, after fees); 12-11 −0.50u (Suns +3.5 best lean L at 50¢); 12-09 0.00u (no stake; Spurs ML Jerome+Coward-out cond. NOT PLACED, check routine never saved; would not have triggered, Coward Available); 12-08 −0.10u (Pacers ML Giannis-out cond. W +0.39u at 61¢; Raptors -6.5 best lean L −0.49u at 49¢); 12-07 0.00u (both planned bets NOT PLACED, Crisp signed out; would have been W +0.47u / L −0.50u); 12-06 0.00u (no stake); 12-05 0.00u (no stake); 12-04 0.00u confirmed (Bulls +3.5 pre-report entry NOT PLACED, would be −0.49u); 12-03 Mavericks ML best lean (preview-time, ratings-only) L −0.54u; 12-02 Raptors +5.5 check-gated best lean W +0.48u; 12-01 Mavericks +2.5 check-gated best lean L −0.50u; 11-30 Pistons ML report-gated best lean L −0.61u; 11-29 Rockets ML report-gated best lean W +0.16u, Wizards +3.5 cond. L −0.41u; 11-28 Pacers +2.5 best lean L −0.50u; 11-26 Timberwolves ML best lean W +0.53u; 11-25 Pistons ML best lean sold early after Cade OUT, −0.14u, not a W/L; incl. triggered conditionals and pre-report entries; per-day units in the daily log). Best-lean stakes 11-13 + 1 early exit (12-14: Kings +5.5 L −0.53u) (12-13: Warriors +2.5 W +0.52u) (12-12: Celtics +2.5 W +0.54u) (12-11: Suns +3.5 L −0.50u) (12-08: Raptors -6.5 pre-report entry L −0.49u) (Pistons ML 11-25 sold 43¢ vs 55¢ cost, −0.14u, would have won; W: Suns ML 11-13, Grizzlies ML 11-17, Lakers ML 11-18, Grizzlies ML 11-20, Hawks ML 11-21 +0.30u, Grizzlies ML 11-24 +0.40u, Timberwolves ML 11-26 +0.53u, Rockets ML 11-29 +0.16u (report-gated), Raptors +5.5 12-02 +0.48u (check-gated; won by 0.5); L: Warriors +6.5 11-12, Hawks ML 11-14, MIN -14.5 11-15, Pacers +6.5 11-16, Pelicans +6.5 11-19, Grizzlies +6.5 11-22 −0.52u, Pacers +2.5 11-28 −0.50u, Pistons ML 11-30 −0.61u (report-gated; RLM held), Mavericks +2.5 12-01 −0.50u (check-gated; the move was rest pricing), Mavericks ML 12-03 −0.54u (bought 53¢ at preview, closed 50.5¢; lost from 17 up)). Pre-report entries 6-2 (Nets +8.5 12-14 L by 1.5; Raptors -6.5 12-08 L by 0.5; Bulls +3.5 12-04 not placed, order failed; Bulls +3.5 12-04, would be L; Raptors ×2 11-16 incl. add-on, Grizzlies ×2 11-17 incl. add-on, Jazz +10.5 11-19, Pacers ML 11-24 +0.62u). Winning conditionals incl. Pacers ML Giannis-out 12-08 +0.39u. Losing secondaries/conditionals: DEN -11.5 11-15, Wizards +8.5 11-16, Timberwolves +1.5 11-20, Wizards +3.5 11-29, Pistons ML 11-30, Mavericks +2.5 12-01, Mavericks ML 12-03"
    },
    {
     "category": "Crisp real money",
-    "record": "19-19 + 1 early exit, ≈ −$23.80 summed (12-14: Nets +8.5 entry 10 sh @50¢ $5.12 (cash $52.35 → $47.23; pre-bet $52.35 confirms the 12-13 payout) L −$5.12; Pistons ML Haliburton-out cond. 10 sh @52¢ $5.33 ($47.18 → $41.85) L; Spurs ML Wemby-active cond. triggered, SKIPPED on price (79¢ vs 78¢ max), would have won ≈ +$2.10; Kings +5.5 fallback (Murray OUT) 10 sh @52¢ $5.32 ($41.80 → $36.48) L; day 0-3, −$15.77; cash $36.48, no open positions; cash basis vs $62.00 start −$25.52; 12-13: Warriors +2.5 best lean 10 sh @48¢, trade $4.80 + ~$0.05 fees, cash $47.33 → $42.48 per fill report (screenshot header $42.40; pre-bet $47.33 vs $47.38 expected confirms 12-12 payout), WON (GSW 116-106) +$5.15 on a $10.00 payout; day 1-0; expected cash ≈ $52.40-52.48, unverified; 12-12: Celtics +2.5 best lean 11 sh @50¢, cost $5.50, cash $42.02 → $36.38 ($5.64 incl. fees; pre-bet $42.02 vs $42.14 expected, −$0.12 drift), WON (BOS 94-84) +$5.36 on an $11.00 payout; day 1-0; expected cash after settlement $47.38, unverified; 12-11: Suns +3.5 best lean 10 sh @50¢, trade amount $5.00, $5.05 by cash $47.19 → $42.14 (fill 23:34 MYT 12-10; pre-bet $47.19 confirms the 12-08 payouts settled vs $47.25 expected), LOST (OKC 123-104) −$5.05; day 0-1; cash $42.14, no open positions; 12-09: $0.00, 0 bets; no unconditional; Spurs ML Jerome+Coward-out conditional NOT PLACED because its check routine was never saved (approval card 23:41 MYT 12-08 expired); would not have triggered (Coward Available), would have won if it had (≈ +$2.35); expected cash $47.25 still unverified; 12-08: Raptors -6.5 10 sh @49¢ $4.90 (23:40 MYT 12-07) L −$4.90; Pacers ML Giannis-out cond. 10 sh @61¢ $6.10 (07:57 MYT) W +$3.90; day 1-1, −$1.00; cash $48.55 → $37.25 verified in fill screenshot (~$0.30 fees/drift); expected cash after resolution $47.25, not yet verified; 12-07: $0.00, Crisp signed out at the 06:41 MYT check so neither the Wizards +10.5 best lean nor the triggered Cavaliers -1.5 conditional was placed; cash $48.55, positions $0.00 verified 14:04 MYT 12-07; 12-06: $0.00, no stake, both conditionals not triggered, no fill evidence; 12-05: $0.00, no stake, both conditionals not triggered; 12-04: $0.00; Bulls +3.5 NOT PLACED (order failed); cash $48.55 verified 23:39 MYT 12-03, −$0.05 drift vs $48.60; pre-bet cash $54.02 on 12-02 23:41 MYT, verified, so the Raptors payout settled; $48.60 after the 12-03 Mavericks ML buy, verified; Mavericks lost → cash ≈ $48.60, no open positions; cash basis vs $62.00 start ≈ −$13.40, ~$0.91 fee/display drift in the summed figure)",
+    "record": "19-19 + 1 early exit, ≈ −$23.80 summed (12-16: no bet; Cavaliers +4.5 gated lean NOT PLACED (Harper OUT, but line moved to SA -3.5 and the Crisp ask was 55¢ vs the 50¢ max), would have won (hypothetical +$4.09 at 55¢ to +$5.42 at 48¢ on $5, not counted); day 0-0, $0.00; cash $36.48 ledger / $36.42 on the 09:00 MYT pre-check screenshot (~$0.06 drift), Positions $0.00, no open positions; 12-14: Nets +8.5 entry 10 sh @50¢ $5.12 (cash $52.35 → $47.23; pre-bet $52.35 confirms the 12-13 payout) L −$5.12; Pistons ML Haliburton-out cond. 10 sh @52¢ $5.33 ($47.18 → $41.85) L; Spurs ML Wemby-active cond. triggered, SKIPPED on price (79¢ vs 78¢ max), would have won ≈ +$2.10; Kings +5.5 fallback (Murray OUT) 10 sh @52¢ $5.32 ($41.80 → $36.48) L; day 0-3, −$15.77; cash $36.48, no open positions; cash basis vs $62.00 start −$25.52; 12-13: Warriors +2.5 best lean 10 sh @48¢, trade $4.80 + ~$0.05 fees, cash $47.33 → $42.48 per fill report (screenshot header $42.40; pre-bet $47.33 vs $47.38 expected confirms 12-12 payout), WON (GSW 116-106) +$5.15 on a $10.00 payout; day 1-0; expected cash ≈ $52.40-52.48, unverified; 12-12: Celtics +2.5 best lean 11 sh @50¢, cost $5.50, cash $42.02 → $36.38 ($5.64 incl. fees; pre-bet $42.02 vs $42.14 expected, −$0.12 drift), WON (BOS 94-84) +$5.36 on an $11.00 payout; day 1-0; expected cash after settlement $47.38, unverified; 12-11: Suns +3.5 best lean 10 sh @50¢, trade amount $5.00, $5.05 by cash $47.19 → $42.14 (fill 23:34 MYT 12-10; pre-bet $47.19 confirms the 12-08 payouts settled vs $47.25 expected), LOST (OKC 123-104) −$5.05; day 0-1; cash $42.14, no open positions; 12-09: $0.00, 0 bets; no unconditional; Spurs ML Jerome+Coward-out conditional NOT PLACED because its check routine was never saved (approval card 23:41 MYT 12-08 expired); would not have triggered (Coward Available), would have won if it had (≈ +$2.35); expected cash $47.25 still unverified; 12-08: Raptors -6.5 10 sh @49¢ $4.90 (23:40 MYT 12-07) L −$4.90; Pacers ML Giannis-out cond. 10 sh @61¢ $6.10 (07:57 MYT) W +$3.90; day 1-1, −$1.00; cash $48.55 → $37.25 verified in fill screenshot (~$0.30 fees/drift); expected cash after resolution $47.25, not yet verified; 12-07: $0.00, Crisp signed out at the 06:41 MYT check so neither the Wizards +10.5 best lean nor the triggered Cavaliers -1.5 conditional was placed; cash $48.55, positions $0.00 verified 14:04 MYT 12-07; 12-06: $0.00, no stake, both conditionals not triggered, no fill evidence; 12-05: $0.00, no stake, both conditionals not triggered; 12-04: $0.00; Bulls +3.5 NOT PLACED (order failed); cash $48.55 verified 23:39 MYT 12-03, −$0.05 drift vs $48.60; pre-bet cash $54.02 on 12-02 23:41 MYT, verified, so the Raptors payout settled; $48.60 after the 12-03 Mavericks ML buy, verified; Mavericks lost → cash ≈ $48.60, no open positions; cash basis vs $62.00 start ≈ −$13.40, ~$0.91 fee/display drift in the summed figure)",
     "w": 19,
     "l": 19,
     "units": null,
     "notes": "Managed since 2026-11-09 (start $62.00); costs incl. fees; per-bet fill detail is in each review. 11-10 Grizzlies ML test W +$4.52; 11-11 none; 11-12 Warriors +6.5 L −$5.18; 11-13 Suns ML W +$3.12; 11-14 Hawks ML L −$7.27; 11-15 Wolves -14.5 L ≈ −$5.33, Nuggets -11.5 cond. L ≈ −$5.52; 11-16 Pacers +6.5 L −$5.37, Raptors +4.5 entry W +$4.78, Barnes add-on W +$4.67, Wizards +8.5 cond. L −$5.27 (day −$1.19); 11-17 Grizzlies ML entry W +$3.94, Edey add-on W +$3.66 (day +$7.60); 11-18 Lakers ML W +$2.54; 11-19 Pelicans +6.5 L −$5.17, Jazz +10.5 entry W +$4.62 (day −$0.55; verified cash $54.57); 11-20 Grizzlies ML W +$3.03, Timberwolves +1.5 L −$5.43 (day −$2.40). 11-21 Hawks ML W +$3.03 (verified pre-bet cash next day $55.04). 11-22: Grizzlies +6.5 best lean, 10 sh at 51¢ ($5.22 incl. fees; cash $55.04 → $49.82) LOST −$5.22; Kings +12.5 Tatum-out cond., 10 sh at 52¢ ($5.38 incl. fees; $49.77 → $44.39) WON +$4.62; Blazers +5.5 triggered but skipped at 67¢ (cap 52¢); day 1-1, ≈ −$0.60. 11-23: no bets (Heat ML skipped by rule: Giannis OUT; Knicks-game conditionals not triggered: Towns and Siakam played); day $0.00. 11-24: Grizzlies ML best lean, 10 sh at 58¢ ($5.98 incl. fees, bought 23:36 MYT 11-23, redeemed $10.00) WON +$4.02; Pacers ML pre-report entry, 10 sh at 37¢ ($3.85 incl. fees, 23:37 MYT, redeemed $10.00) WON +$6.15; SGA-out add-on not triggered (SGA played); Kings +10.5 Wemby-out cond. triggered, 55¢ limit vs 59¢ market, NOT FILLED (cancelled/expired unfilled; 0 shares, nothing in Activity), $0 (would have lost, SA by 16); day 2-0, +$10.17 (Crisp's past-day P&L shows +$10.50). Running Crisp total: 13-9, ≈ +$2.90 (summed daily P&L); account value $64.56 cash, no open positions if the Kings order didn't fill (≈ $58.93 if it did). 11-25: Pistons ML best lean, 10 sh at 55¢ ($5.57 by cash $64.50 → $58.93; Crisp cost $5.50, 23:35 MYT 11-24), SOLD EARLY 10 sh at 43¢ at 07:50 MYT after Cade OUT (received $4.13 after $0.16 fees; cash $58.88 → $63.01) ≈ −$1.44 (would have won, DET 104-86); Mavericks +7.5 Jokic-out cond. not triggered; day 0-0 + 1 early exit, ≈ −$1.44. Running Crisp total: 13-9 (+1 early exit), ≈ +$1.46; cash ≈ $63.01. 11-26: Timberwolves ML best lean, 10 sh at 46¢ (Crisp cost $4.60; $4.72 by cash $63.01 → $58.29, ~23:48 MYT 11-25), WON (MIN 113-106), payout $10.00 ≈ +$5.28; Lendeborg-out and Wemby-out conds. not triggered (both played); day 1-0, ≈ +$5.28. Running Crisp total: 14-9 (+1 early exit), ≈ +$6.74; cash ≈ $68.29 (verified $68.24 before the next buy). 11-27: no games. 11-28: Pacers +2.5 best lean (fallback; Crisp had moved to 76ers -2.5), 10 sh at 49¢ avg (trade amount $4.90; $5.02 by cash $68.24 → $63.22, ~23:39 MYT 11-27), LOST (PHI 111-87) −$5.02; Embiid-out Pacers ML ≤44¢ cond. not triggered (Embiid Available on the 7:15 PM ET report); no live bets; day 0-1, −$5.02. Running Crisp total: 14-10 (+1 early exit), ≈ +$1.72; cash $63.22. 11-29: Wizards +3.5 Black-out cond., 10 sh at 41¢ (trade amount $4.10; $4.14 by cash $63.17 → $59.03, ~05:55 MYT; Davis was also OUT), LOST (ORL 116-91) −$4.14; Rockets ML report-gated best lean (Embiid + LeBron OUT), 10 sh at 83¢ (2¢ allowance; trade amount $8.30; $8.39 by cash $58.91 → $50.52, ~09:26 MYT), WON (HOU 131-93) +$1.61; day 1-1, ≈ −$2.53. Running Crisp total: 15-11 (+1 early exit), ≈ −$0.81; est. cash ≈ $60.52 (−$0.17 unexplained drift on the day; verified $60.45 at 06:52 MYT 11-30, so the Rockets payout settled). 11-30: Pistons ML report-gated best lean (Banchero OUT, Black Available → ≤63¢ branch), 10 sh at 60¢ (trade amount $6.00; $6.06 by cash $60.45 → $54.39, ~06:53 MYT), LOST (ORL 108-101) −$6.06; Hawks +5.5 (Hart+Anunoby OUT) and Kings +7.5 (Gobert OUT) conds. not triggered; day 0-1, −$6.06. Running Crisp total: 15-12 (+1 early exit), ≈ −$6.87; est. cash ≈ $54.39. 12-01: Mavericks +2.5 check-gated best lean (Kyrie active, BOS held -2.5), 10 sh at 49¢ avg, limit 51¢ (trade amount $4.90; $5.02 by cash $54.27 → $49.25, ~08:53 MYT; pre-bet cash $54.27 vs $54.39 logged, −$0.12 drift), LOST (BOS 125-101) −$5.02; Nuggets ML (Jokic+Murray) cond. not triggered (Murray OUT); day 0-1, −$5.02. Running Crisp total: 15-13 (+1 early exit), ≈ −$11.89; est. cash ≈ $49.25. 12-02: Raptors +5.5 check-gated best lean (HOU filed, Barnes active, DK -5.5 held; VanVleet rest OUT not in the gate), 10 sh at 50¢ avg, limit 48¢ +2¢ allowance (trade amount $5.00; $5.18 by cash $49.20 → $44.02, ~09:17 MYT; pre-bet cash $49.20 vs $49.25 est., −$0.05 drift), WON (HOU 119-114, cover by 0.5) +$4.82; Hawks ML Giannis-out cond. not triggered (Giannis Available; Positions $0.00 at 09:14-09:17 MYT confirms no buy); day 1-0, +$4.82. Running Crisp total: 16-13 (+1 early exit), ≈ −$7.07; est. cash ≈ $54.02. 12-03: Mavericks ML best lean (unconditional, placed at preview time), 10 sh at 53¢, limit ≤54¢ (trade amount $5.30; $5.42 by cash $54.02 → $48.60, \"Trade filled\" ~23:41 MYT 12-02; pre-bet cash $54.02 = estimate, $0.00 drift), LOST (ORL 104-96, DAL led by 17) −$5.42; 76ers +6.5 (Embiid+LeBron active) cond. not triggered (both OUT by 07:00 MYT; no screenshot after 23:42); day 0-1, −$5.42. Running Crisp total: 16-14 (+1 early exit), ≈ −$12.49; cash ≈ $48.60. 12-04: Bulls +3.5 pre-report entry (10 sh, 49¢ ticket; limit attempt 23:37 then market attempt 23:39 MYT, both ended with Positions $0.00, cash $48.55, Orders $0.00; no \"Trade filled\", no later screenshot) NOT PLACED (order failed), would have LOST (CLE 116-104) −$4.90 to −$4.95; Harden-out add-on not triggered (Harden Available 7:30 PM ET); day 0-0, $0.00. Running Crisp total: 16-14 (+1 early exit), ≈ −$12.49 (≈ −$17.44 if the Bulls order filled); cash $48.55. Test bets count in dollar P&L only; model leans staked on Crisp also count in units."
+   },
+   {
+    "category": "Take-profit vs hold",
+    "record": "0 bets",
+    "w": null,
+    "l": null,
+    "units": null,
+    "notes": "Rule approved 2026-12-16: right after each buy fills, rest a limit sell at entry + 10¢ (capped at 99¢), no stop-loss, hold to resolution if unfilled; log the TP result and what holding would have paid. Tracking starts with the Dec 17 MYT slate. Running: take-profit $0.00 vs hold $0.00 (0 bets). 12-16: no bets, n/a"
    }
   ],
   "brier": {
    "me": 0.211,
    "dk": 0.207,
    "pm": 0.208,
-   "games": 370,
-   "notes": "Cumulative, 370 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-14: me 0.232 / DK 0.211 / PM 0.208, 6 games; CHI upset HOU, I was 5-6 pts under the market on OKC and NOP, both won; 12-13: me 0.228 / DK 0.221 / PM 0.220, 8 games; WSH and DEN big disagreements both wrong; 12-12: me 0.260 / DK 0.340 / PM 0.286, Crisp/PM ~08:50 MYT 0.325; 1 game, dog won; 12-11: me 0.278 / DK 0.298 / PM 0.295, 13 games, seven dogs won outright, I beat both markets; 12-09: me 0.131 / DK 0.089 / PM 0.097, PM last pre-tip 0.091; both favorites won, I was under the market on both; 12-08: me 0.205 / DK 0.184 / PM 0.210, PM last pre-tip 0.179; closes priced the Giannis and Giddey scratches; 12-07: me 0.195 / DK 0.219 / PM 0.209; NYK and LAL big disagreements both right; 12-06: me 0.274 / DK 0.248 / PM 0.249, PM last pre-tip 0.244, under-rated BOS; 12-05: me 0.162 / DK 0.167 / PM 0.168, PM last pre-tip 0.165; 12-04: me 0.117 / DK 0.080 / PM 0.086, PM last pre-tip 0.080, all three favorites won, I was under the market on all three; 12-03: me 0.248 / DK 0.255 / PM 0.248, PM last pre-tip 0.253, five dogs won outright, favorites 2-9 ATS; 12-02: me 0.305 / DK 0.316 / PM 0.320, PM last pre-tip 0.314, five dogs won outright; 12-01: me 0.260 / DK 0.212 / PM 0.233, PM last pre-tip 0.207; 11-30: me 0.231 / DK 0.230 / PM 0.241, PM last pre-tip 0.229; 11-29: me 0.282 / DK 0.327 / PM 0.314, PM last pre-tip 0.335; 11-28: me 0.229 / DK 0.216 / PM 0.221, PM last pre-tip 0.217)"
+   "games": 372,
+   "notes": "Cumulative, 372 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-16: me 0.172 / DK 0.190 / PM 0.167, 2 games, both favorites won; the SA-CLE close drifted to SA 59.8% and SA won; 12-14: me 0.232 / DK 0.211 / PM 0.208, 6 games; CHI upset HOU, I was 5-6 pts under the market on OKC and NOP, both won; 12-13: me 0.228 / DK 0.221 / PM 0.220, 8 games; WSH and DEN big disagreements both wrong; 12-12: me 0.260 / DK 0.340 / PM 0.286, Crisp/PM ~08:50 MYT 0.325; 1 game, dog won; 12-11: me 0.278 / DK 0.298 / PM 0.295, 13 games, seven dogs won outright, I beat both markets; 12-09: me 0.131 / DK 0.089 / PM 0.097, PM last pre-tip 0.091; both favorites won, I was under the market on both; 12-08: me 0.205 / DK 0.184 / PM 0.210, PM last pre-tip 0.179; closes priced the Giannis and Giddey scratches; 12-07: me 0.195 / DK 0.219 / PM 0.209; NYK and LAL big disagreements both right; 12-06: me 0.274 / DK 0.248 / PM 0.249, PM last pre-tip 0.244, under-rated BOS; 12-05: me 0.162 / DK 0.167 / PM 0.168, PM last pre-tip 0.165; 12-04: me 0.117 / DK 0.080 / PM 0.086, PM last pre-tip 0.080, all three favorites won, I was under the market on all three; 12-03: me 0.248 / DK 0.255 / PM 0.248, PM last pre-tip 0.253, five dogs won outright, favorites 2-9 ATS; 12-02: me 0.305 / DK 0.316 / PM 0.320, PM last pre-tip 0.314, five dogs won outright; 12-01: me 0.260 / DK 0.212 / PM 0.233, PM last pre-tip 0.207; 11-30: me 0.231 / DK 0.230 / PM 0.241, PM last pre-tip 0.229; 11-29: me 0.282 / DK 0.327 / PM 0.314, PM last pre-tip 0.335; 11-28: me 0.229 / DK 0.216 / PM 0.221, PM last pre-tip 0.217)"
   }
  },
  "lessons": [
   {
    "n": 1,
    "title": "Trust my own judgement; markets are an input, not the answer.",
-   "body": "(User directive 2026-10-21.) Don't flip a pick because the line moved. When I can name the reason for a sharp move (a real roster hole, a key returnee confirmed), move my number by that amount. When I can't, keep the pick at slightly lower confidence and skip the value bet if ML money runs far ahead of tickets against me (hard cases 5-for-5: MIA 2026-10-29, CLE pass 2026-10-30, IND pass 2026-11-02, CLE pass 2026-11-03, CLE +4.5 pass 2026-11-08 with NYK at 80% of money on 47% of tickets; each time the money side won). Use the hard pass only when money runs ~30+ pts ahead of tickets; a soft gap (MIA 47% money on 33% tickets, 11-03) cost a winning LAL lean, so treat smaller gaps as an input. Differing from the market by 4+ pts: 40-76 running (0-2 on 12-14: OKC 58 vs 63.7 and NOP 56 vs 61.6 both won the market's way; a 20-ppg scorer's same-day trade debut is not 'neutral' (MPJ 28); 4-3 on 12-11: ORL 68 vs 73.4 L, BKN 55 vs 50.4 W, GSW 57 vs 49.6 W, LAL 63 vs 68.5 L went my way; NYK 59 vs 63.7, PHX 51 vs 40.7, HOU 72 vs 77.1 went the market's way; 0-1 on 12-09: SA 68 vs 74.9 won by 18 the market's way; with BOS 60 vs 63.7 also short, halfway-to-market still left me under healthy elite favorites (Brier me 0.131 vs DK 0.089), more evidence for the pending market-price proposal; 12-04 was the same pattern; 1-0 on 12-08: TOR 72 vs 67.5 won; 2-0 on 12-07: NYK 73 vs 79.2 lost, LAL 55 vs 49.3 won, both my way; the unexplained 4-pt move toward OKC against 84% of LAL money was wrong, one sample against the held-RLM rule, keep it) (older tally: 31-62 (0-2 on 12-01: CHA 53 vs 59.3 won by 12 and DAL 51 vs 43.7 lost by 24, both the market's way; 2-2 on 11-30: PHX 59 vs 64.3 and DEN 52 vs 58.4 lost my way; LAL 55 vs 63.1 and MIN 70 vs 75.1 won the market's way; 2-1 on 11-29: CHA 63 vs 68.5 and OKC 75 vs 81.5 lost outright my way; ORL 52 vs 60.8 won by 25 the market's way after Davis's late scratch; 0-2 on 11-28: PHI 54 vs 59.3 won by 24, DEN 68 vs 79.2 won by 13, both the market's way; a 10+ pt raw gap on a favorite is stale-check territory: don't then stake the dog side of it (PHI raw 47% vs 59.3%, halfway to 54%, Pacers +3.5 best lean lost by 24); the venue-adjusted no-Curry check held again: GSW 0-5 on the road without Curry, POR by 22 even without Lillard; 3-2 on 11-26: CHA, MIN, SA dogs went my way; HOU and GSW favorites the market's way. A no-star stale check must be opponent/venue-adjusted: GSW's no-Curry sample (−21.6) was mostly road games vs SA/DAL/MEM; at home vs 2-16 SAC it won by 19 after I trimmed 73 → 63; 1-1 on 11-25: DEN 66 vs 72.6, DAL won by 19 my way and the raw 59% was closer; BOS 73 vs 78.7 won by 15 the market's way; 3-2 on 11-24; 1-1 on 11-23: ORL 57 vs 64.4, WSH won by 20 my way; DEN 71 vs 76.7 won the market's way. After a stale check, also check who the hot team beat and whether its core is new: WSH with Davis/Dybantsa went 3-0 while ORL's \"best stretch\" came vs weak teams; the pending market-price proposal would have been worse here; 0-1 on 11-22: MIN 59 vs 67.5, MIN won by 9; 1-4 on 11-21: ATL 72 vs 67.5 won; ORL, OKC, PHX and HOU all went the market's way; 1-1 on 11-20: MEM 72 vs 68 won by 28; MIN 55 vs 49, a model-only edge staked at +1.5, lost by 3; 1-6 on 11-19: CLE raw-model MEM side won outright after I moved halfway onto CLE; HOU, MIA, DET, PHX, BKN, BOS went the market's way; 1-0 on 11-18: LAL 76 vs 71.4 won, but only in OT after trailing by 18; 2-1 on 11-17: GS and DEN lost my way, PHI won the market's way; DEN's raw 69% beat the halfway 73%; 0-4 on 11-16, all under-confident favorites after already moving halfway: PHI, BOS, HOU, OKC; 1-1 on 11-15; 1-2 on 11-14; 0-5 on 11-12), so there's no edge there; even after halfway I sat short of the close on HOU/ORL/DEN, who won by 5-15 (11-12). Proposal pending 0xKai's OK: at 4+ pts off with no named roster fact, use the market price, not halfway (11-16: 4-0 the market's way, BOS by 37 and OKC by 22 with no named fact against them; mixed 11-14: my raw side won both stale-model games, IND over NYK and LAC over OKC, while SA by 38 went the market's way). When I'm 5+ pts below the market on a favorite with no named roster fact, move halfway to the market before writing the probability (DEN, NYK, OKC, SA all won by 12-39 on 11-08 vs my 1-9 margins): keep big disagreements as no-stake leans unless I can name a concrete roster fact the market hasn't priced. At 10+ pts off with no fresh news, assume my ratings are stale: re-weight to the current roster's last 2-3 games (OKC's net still carried no-Caruso collapse losses while the current group had just won twice at CLE; lost by 31 at MEM, 11-07). Only at 10+ pts off, and check the opponents: re-weighting OKC at 6.5 pts off on wins over CLE/MEM/WSH moved me 48 → 54% and POR won by 20 (11-11). The stale-model call worked at 26 pts off (DEN 52%, won by 5, 11-12). Hard-pass nuance (11-09): the 63%-money split on Nets +7.5 pointed to a side I had no lean on and lost by 44.5 (DAL 130-93); only apply the hard pass when the money opposes the side I like. 12-02: NYK raw 60% → halfway 67% vs DK 73.4%; CHI won outright (raw closer; big disagreements 1-1 on the night, running 32-63). 12-03: big disagreements 1-3 (running 33-66): halfway lost on thin OKC (raw 72% → 77%, BKN won outright) and NYK (raw 65% → 68%, lost again, Towns late OUT), but won on healthy LAL, SA and PHX. Rule: when the favorite is a flagged thin-roster trend (L6, e.g. thin OKC), use my raw number, not halfway. 12-13: a confirmed star return against a team in a deep skid is a named fact: use raw, not halfway (raw CLE 51% → halfway 53%; GSW with Curry 10-3 won by 10 at 1-7-in-8 CLE; but CLV was negative, close -3.5). Stale-gap rule held again (DEN-UTA 17-pt raw gap, Jazz +5.5 no-stake L by 8.5). Big disagreements 0-2 on 12-13 (WSH, DEN); running 40-74. 12-04: the MIA stale-check re-weight (raw 69 → 76%) overshot; MIA won by 4 at -10.5. When the dog has most of its talent available, cap the recent-form re-weight at halfway. Big disagreements 0-1 (CLE 52 vs 59.3); running 33-67. Stale-check re-weight for returning stars: also check bench and rebounding vs this opponent before moving past halfway (PHI with Embiid/LeBron/Maxey lost to deeper ATL 107-98, boards 49-32, PHI bench 1-12, 12-05)."
+   "body": "(User directive 2026-10-21.) Don't flip a pick because the line moved. When I can name the reason for a sharp move (a real roster hole, a key returnee confirmed), move my number by that amount. When I can't, keep the pick at slightly lower confidence and skip the value bet if ML money runs far ahead of tickets against me (hard cases 5-for-5: MIA 2026-10-29, CLE pass 2026-10-30, IND pass 2026-11-02, CLE pass 2026-11-03, CLE +4.5 pass 2026-11-08 with NYK at 80% of money on 47% of tickets; each time the money side won). Use the hard pass only when money runs ~30+ pts ahead of tickets; a soft gap (MIA 47% money on 33% tickets, 11-03) cost a winning LAL lean, so treat smaller gaps as an input. Differing from the market by 4+ pts: 40-76 running (0-2 on 12-14: OKC 58 vs 63.7 and NOP 56 vs 61.6 both won the market's way; a 20-ppg scorer's same-day trade debut is not 'neutral' (MPJ 28); 4-3 on 12-11: ORL 68 vs 73.4 L, BKN 55 vs 50.4 W, GSW 57 vs 49.6 W, LAL 63 vs 68.5 L went my way; NYK 59 vs 63.7, PHX 51 vs 40.7, HOU 72 vs 77.1 went the market's way; 0-1 on 12-09: SA 68 vs 74.9 won by 18 the market's way; with BOS 60 vs 63.7 also short, halfway-to-market still left me under healthy elite favorites (Brier me 0.131 vs DK 0.089), more evidence for the pending market-price proposal; 12-04 was the same pattern; 1-0 on 12-08: TOR 72 vs 67.5 won; 2-0 on 12-07: NYK 73 vs 79.2 lost, LAL 55 vs 49.3 won, both my way; the unexplained 4-pt move toward OKC against 84% of LAL money was wrong, one sample against the held-RLM rule, keep it) (older tally: 31-62 (0-2 on 12-01: CHA 53 vs 59.3 won by 12 and DAL 51 vs 43.7 lost by 24, both the market's way; 2-2 on 11-30: PHX 59 vs 64.3 and DEN 52 vs 58.4 lost my way; LAL 55 vs 63.1 and MIN 70 vs 75.1 won the market's way; 2-1 on 11-29: CHA 63 vs 68.5 and OKC 75 vs 81.5 lost outright my way; ORL 52 vs 60.8 won by 25 the market's way after Davis's late scratch; 0-2 on 11-28: PHI 54 vs 59.3 won by 24, DEN 68 vs 79.2 won by 13, both the market's way; a 10+ pt raw gap on a favorite is stale-check territory: don't then stake the dog side of it (PHI raw 47% vs 59.3%, halfway to 54%, Pacers +3.5 best lean lost by 24); the venue-adjusted no-Curry check held again: GSW 0-5 on the road without Curry, POR by 22 even without Lillard; 3-2 on 11-26: CHA, MIN, SA dogs went my way; HOU and GSW favorites the market's way. A no-star stale check must be opponent/venue-adjusted: GSW's no-Curry sample (−21.6) was mostly road games vs SA/DAL/MEM; at home vs 2-16 SAC it won by 19 after I trimmed 73 → 63; 1-1 on 11-25: DEN 66 vs 72.6, DAL won by 19 my way and the raw 59% was closer; BOS 73 vs 78.7 won by 15 the market's way; 3-2 on 11-24; 1-1 on 11-23: ORL 57 vs 64.4, WSH won by 20 my way; DEN 71 vs 76.7 won the market's way. After a stale check, also check who the hot team beat and whether its core is new: WSH with Davis/Dybantsa went 3-0 while ORL's \"best stretch\" came vs weak teams; the pending market-price proposal would have been worse here; 0-1 on 11-22: MIN 59 vs 67.5, MIN won by 9; 1-4 on 11-21: ATL 72 vs 67.5 won; ORL, OKC, PHX and HOU all went the market's way; 1-1 on 11-20: MEM 72 vs 68 won by 28; MIN 55 vs 49, a model-only edge staked at +1.5, lost by 3; 1-6 on 11-19: CLE raw-model MEM side won outright after I moved halfway onto CLE; HOU, MIA, DET, PHX, BKN, BOS went the market's way; 1-0 on 11-18: LAL 76 vs 71.4 won, but only in OT after trailing by 18; 2-1 on 11-17: GS and DEN lost my way, PHI won the market's way; DEN's raw 69% beat the halfway 73%; 0-4 on 11-16, all under-confident favorites after already moving halfway: PHI, BOS, HOU, OKC; 1-1 on 11-15; 1-2 on 11-14; 0-5 on 11-12), so there's no edge there; even after halfway I sat short of the close on HOU/ORL/DEN, who won by 5-15 (11-12). Proposal pending 0xKai's OK: at 4+ pts off with no named roster fact, use the market price, not halfway (11-16: 4-0 the market's way, BOS by 37 and OKC by 22 with no named fact against them; mixed 11-14: my raw side won both stale-model games, IND over NYK and LAC over OKC, while SA by 38 went the market's way). When I'm 5+ pts below the market on a favorite with no named roster fact, move halfway to the market before writing the probability (DEN, NYK, OKC, SA all won by 12-39 on 11-08 vs my 1-9 margins): keep big disagreements as no-stake leans unless I can name a concrete roster fact the market hasn't priced. At 10+ pts off with no fresh news, assume my ratings are stale: re-weight to the current roster's last 2-3 games (OKC's net still carried no-Caruso collapse losses while the current group had just won twice at CLE; lost by 31 at MEM, 11-07). Only at 10+ pts off, and check the opponents: re-weighting OKC at 6.5 pts off on wins over CLE/MEM/WSH moved me 48 → 54% and POR won by 20 (11-11). The stale-model call worked at 26 pts off (DEN 52%, won by 5, 11-12). Hard-pass nuance (11-09): the 63%-money split on Nets +7.5 pointed to a side I had no lean on and lost by 44.5 (DAL 130-93); only apply the hard pass when the money opposes the side I like. 12-02: NYK raw 60% → halfway 67% vs DK 73.4%; CHI won outright (raw closer; big disagreements 1-1 on the night, running 32-63). 12-03: big disagreements 1-3 (running 33-66): halfway lost on thin OKC (raw 72% → 77%, BKN won outright) and NYK (raw 65% → 68%, lost again, Towns late OUT), but won on healthy LAL, SA and PHX. Rule: when the favorite is a flagged thin-roster trend (L6, e.g. thin OKC), use my raw number, not halfway. 12-13: a confirmed star return against a team in a deep skid is a named fact: use raw, not halfway (raw CLE 51% → halfway 53%; GSW with Curry 10-3 won by 10 at 1-7-in-8 CLE; but CLV was negative, close -3.5). Stale-gap rule held again (DEN-UTA 17-pt raw gap, Jazz +5.5 no-stake L by 8.5). Big disagreements 0-2 on 12-13 (WSH, DEN); running 40-74. 12-04: the MIA stale-check re-weight (raw 69 → 76%) overshot; MIA won by 4 at -10.5. When the dog has most of its talent available, cap the recent-form re-weight at halfway. Big disagreements 0-1 (CLE 52 vs 59.3); running 33-67. Stale-check re-weight for returning stars: also check bench and rebounding vs this opponent before moving past halfway (PHI with Embiid/LeBron/Maxey lost to deeper ATL 107-98, boards 49-32, PHI bench 1-12, 12-05). 12-16: when the current group has 4+ games, don't stop at halfway; use the market price as the floor. POR raw 62% (built with Holiday) was re-weighted only halfway to DEN 53%; the no-Holiday group was 0-3 at −18, and DEN led by 24 and won by 9 (market side won; one more point for the pending \"market price at 4+ pts off\" idea)."
   },
   {
    "n": 2,
@@ -33684,7 +33747,7 @@
   {
    "n": 3,
    "title": "Totals: a line move is an input, not an automatic pass.",
-   "body": "If my named reasons (pace, shooting, rest) hold, take the lean at the moved number, smaller size (following the move: 5-4). Don't bet totals built on tiny samples vs weak opponents (POR-LAL, 10-28). Don't bet an Under on a short-handed dog facing a strong offense; absences hurt defense more than pace (IND-MIA Over by 32.5, 10-31). Two-good-defenses / B2B Unders mostly work (NYK-PHI 10-31, PHI-CHA 11-01, both at an early number that later moved my way), but MIN-HOU Under 220.5 lost to a 35-pt MIN fourth after the close moved my way to 219.5 (11-05, variance). A model total gap of 6+ pts needs both teams' current form: HOU-PHX Over (model 232 vs 223.5) leaned on PHX's bad defense and ignored HOU's slow pace and three recent ≤111-pt games; it finished 201 (11-08). Check each team's last three totals and skip if the market doesn't move toward me. (That veto applies to 6+ pt gaps; at 4-5 pt gaps it killed two winning Overs on 11-11, BOS-PHI 224 and LAC-PHX 243, so treat it as an input there and track.) Don't lean Under just because a team rests its stars; role players vs a bad defense decide it (GSW 22-49 from three, 236 vs 221.5, 11-02). Model gaps of 10+ pts on a total (PHI-CHI 226 vs 248 actual, 11-09) are stale-model signals even when the last-three check passes; no-stake only. A 6+ gap with no market move stays no-stake: CHA-PHX Over (222 vs 214.5) finished 197 in a 35-turnover game (11-13). Venue O/U trends and \"knockout intensity\" are not named reasons (SA-DAL: DAL home Overs 3 of 11 cited, went Over by 26.5 at ~101 poss, 12-05). A total that moves with the public is not a sharp move (12-09): BOS-ATL ran 207.5 → 217.5 on 74% Over tickets; my ~213 Under pass would have won by 9.5. When the move follows the tickets (no RLM, no named pace/injury fact), keep my model lean as a no-stake lean rather than passing (one sample). 12-13: L3 veto 1-2 (ORL-PHI and MIN-PHX Overs would have won, DEN-UTA Under would have lost); logged, no rule change yet. 12-12: in elite-defense / big-prize games, a model Over that matches the public money and the move is a pass, not a lean (SA-BOS Cup final Over 213.5 lost by 35.5 at ~92 poss; BOS games Under by 9.5 and 35.5 in a row)."
+   "body": "If my named reasons (pace, shooting, rest) hold, take the lean at the moved number, smaller size (following the move: 5-4). Don't bet totals built on tiny samples vs weak opponents (POR-LAL, 10-28). Don't bet an Under on a short-handed dog facing a strong offense; absences hurt defense more than pace (IND-MIA Over by 32.5, 10-31). Two-good-defenses / B2B Unders mostly work (NYK-PHI 10-31, PHI-CHA 11-01, both at an early number that later moved my way), but MIN-HOU Under 220.5 lost to a 35-pt MIN fourth after the close moved my way to 219.5 (11-05, variance). A model total gap of 6+ pts needs both teams' current form: HOU-PHX Over (model 232 vs 223.5) leaned on PHX's bad defense and ignored HOU's slow pace and three recent ≤111-pt games; it finished 201 (11-08). Check each team's last three totals and skip if the market doesn't move toward me. (That veto applies to 6+ pt gaps; at 4-5 pt gaps it killed two winning Overs on 11-11, BOS-PHI 224 and LAC-PHX 243, so treat it as an input there and track.) Don't lean Under just because a team rests its stars; role players vs a bad defense decide it (GSW 22-49 from three, 236 vs 221.5, 11-02). Model gaps of 10+ pts on a total (PHI-CHI 226 vs 248 actual, 11-09) are stale-model signals even when the last-three check passes; no-stake only. A 6+ gap with no market move stays no-stake: CHA-PHX Over (222 vs 214.5) finished 197 in a 35-turnover game (11-13). Venue O/U trends and \"knockout intensity\" are not named reasons (SA-DAL: DAL home Overs 3 of 11 cited, went Over by 26.5 at ~101 poss, 12-05). A total that moves with the public is not a sharp move (12-09): BOS-ATL ran 207.5 → 217.5 on 74% Over tickets; my ~213 Under pass would have won by 9.5. When the move follows the tickets (no RLM, no named pace/injury fact), keep my model lean as a no-stake lean rather than passing (one sample). 12-13: L3 veto 1-2 (ORL-PHI and MIN-PHX Overs would have won, DEN-UTA Under would have lost); logged, no rule change yet. 12-12: in elite-defense / big-prize games, a model Over that matches the public money and the move is a pass, not a lean (SA-BOS Cup final Over 213.5 lost by 35.5 at ~92 poss; BOS games Under by 9.5 and 35.5 in a row). 12-16: passed model totals went 2-0 again (SA-CLE model 228 Over vs 224.5 → 230, against a 4-pt sharp Under move; DEN-POR model 228 Under vs 233.5 → 231), after 12-09 BOS-ATL and 12-14 BOS-BKN also went the model's way. No rule change on that sample, but these passes now feed a proposed paper record (model ≥3.5 pts off the close, no stake until approved)."
   },
   {
    "n": 4,
@@ -33704,7 +33767,7 @@
   {
    "n": 7,
    "title": "Conditional plays: clear trigger + price limit, and assume the trigger news moves the price.",
-   "body": "Triggered conditionals 8-7 (12-14: Pistons ML Haliburton-out L at 52¢, the limit equalled the post-news market (DET flipped to -1.5 fav), no edge left, IND won by 14; Spurs ML Wemby-active triggered, ask 70.5 → 79¢, skipped on price, would have won in OT. Write each conditional's expected post-news price in the order sheet and require fair ≥ that price + 3¢; 12-08: Pacers ML Giannis-out W at 61¢ vs 65¢ limit, news moved it only 53.5 → 61¢ vs fair ~68%; White-out and Curry-out not triggered; 12-03: 76ers +6.5 Embiid+LeBron-active not triggered, both OUT early, no stake; 12-02: Raptors +5.5 check-gated best lean W by 0.5, gate met but VanVleet's rest OUT wasn't in it; Hawks ML Giannis-out not triggered, would have lost; 12-01: Mavericks +2.5 check-gated best lean L, the gate \"RLM held\" was met but the move was BOS rest pricing; Nuggets ML Jokic+Murray not triggered, would have lost; 11-30: Pistons ML report-gated best lean L, RLM held; 11-29: Rockets ML report-gated best lean W; Wizards +3.5 Black-out L; plus Kings +10.5 Wemby-out 11-24: limit 55¢ vs 59¢ market, left resting, NOT FILLED, $0, would have lost; Kings +12.5 Tatum/White out W outright 11-22; DAL +7.5, MIL ML 10-27; Rockets ML 11-01 W; WSH add-on 11-05 L; DEN -11.5 11-15 L; Raptors +4.5 Barnes-active add-on 11-16 W; Wizards +8.5 11-16 L). Log the reason whenever a triggered bet is skipped. If a triggered price is far past the limit, re-read both teams' final reports and log why it moved (Blazers +5.5 at 67¢ vs 52¢ cap, 11-22: NYK without Towns/Anunoby, line flipped to POR -1.5; skip was right, Blazers would have covered). The reverse also counts: a price that moved 5+¢ in my favor after news means news on the other side. Find it and re-price before buying (11-29: Black OUT fired the Wizards +3.5 trigger, but Davis went Out 50 min before the check, ORL -3.5 → -6.5, the Wizards dropped from 48.5¢ to 41¢ and lost by 25). A conditional is \"trigger met AND no larger offsetting absence\"; grade who's left rather than auto-cancelling (the 11-16 AD-out cancel was wrong). Pre-report entry experiment (approved 11-10): 1-0 (Raptors +4.5 at 50¢, 11-16). Keep only the trigger clauses the edge needs (11-30): Hawks +5.5 required Hart and Anunoby OUT; Anunoby returned, the bet stayed off, and ATL won by 24 (one game, ATL 19-41 from three). When the dog edge also has a market signal, write the trigger on the single biggest absence; track. Untriggered aren't counted (PHI -5.5 L, DAL ML W 10-29; PHI ML W 10-31; MIN +12.5 W 11-01, Gobert out). A limit must be fillable after the trigger: the Jazz went 26.5→29.5¢ in four minutes as Markkanen's return leaked and never came back to 28¢ (11-01, would have lost). Only write the bet if the edge survives the expected news move. For a questionable star, also ask what decides the game if he plays. Don't pre-buy a heavy favorite (75¢+) while its second star is questionable: DAL at 79.5¢ \"with Kyrie risk priced in\" lost when he sat and the price fell to 74.5¢ (11-03). Wait for the report or skip. Same process held on Warriors ML at 70.5¢ with Giannis Q (11-06) and Hawks/Raptors ML pre-report (11-07). Triggered-but-unfillable isn't counted: Bucks +6.5 needed ≤52¢ but Barnes went Out ~1 h before tip with the Bucks side already ~59.5¢ (would have lost, 11-07). Before writing \"cancel if star X is out,\" grade who's left: Wizards +7.5 was cancelled on AD-out and would have covered (George 33, T. Johnson 23). Size every conditional to Crisp's 10-share minimum (≈$5.50 at 55¢) and set its limit where the post-news price still has edge: Grizzlies +2.5 ≤55¢ triggered (Barnes and Quickley Out) and would have won by 18.5, but after the news it was about 60¢, over the 57¢ cap, so it was skipped (11-10; not counted in model units). A user-requested Grizzlies ML test (10 shares at 53¢, $5.48) filled and won +$4.52, counted in Crisp real-money P&L only. Two-branch pre-report entry (≥ fair even if the trigger misses): approved 11-10 as the pre-report entry experiment. Q stars with a repeat injury (Luka, 11-09): don't back the favorite at 62-65% pre-report; LAL is 2-0 without him (Reaves 43) and DET lost as an -8.5 close favorite. Review process: before grading Crisp, check for conditional-bet fills in the bot assets folder and in the night's fill reports, not only the screenshots already copied into /workspace/nba. The 11-15 DEN -11.5 fill (10 sh at 54¢, cash $51.82 → $46.30) was missed on the first review and later corrected as a loss. The 11-16 Wizards +8.5 fill (10 sh at 51¢, cash $30.33 → $25.06) was also missed on the first review and later corrected as a loss. Timing (11-19): for 8 PM ET tips the decisive report is 7:30 PM ET (08:30 MYT); Cade went Out 5 min after my 08:25 MYT check and the DAL -5.5 line trigger was never rechecked. Run conditional checks ~10-15 min before tip (after the T-30 report) and fold line-based rechecks into the same late check. A conditional order must leave the check Filled or Cancelled, never resting (11-24): a resting buy on a dog spread fills mainly after the dog falls behind (adverse selection), and nobody logged the outcome; screenshot the final state. Approved by 0xKai 11-24 (see APPROVED RULE below): fill-or-cancel at the check. An exit-on-news plan must compare the bid to my star-out fair (11-25): \"sell if Cade OUT (fair ~48%)\" sold at 43¢, below my own fair; DET won by 18 without him (−$1.44 instead of ≈ +$4.43). Proposal pending 0xKai's OK: sell only if the bid ≥ star-out fair (−2¢); otherwise hold and log \"exit trigger met, held on price\". Pre-report entries are 6-0 (Pacers ML 37¢ 11-24: SGA played, still won; Jazz +10.5 11-19: B2B stars tire even when they play; Luka 10-28). 12-04 fill logging: an order is placed only when a \"Trade filled\" panel or a portfolio position shows. After any Crisp order, save the portfolio screenshot to /workspace/nba/crisp-<team>-<market>-<MMDD>-fill.png (or -nofill.png) and write \"FILLED x sh @ y¢, cash a → b\" or \"NOT FILLED: reason\" into the preview order sheet (Bulls +3.5 entry 12-04 was first logged as unconfirmed for lack of this)."
+   "body": "Triggered conditionals 8-7 (12-14: Pistons ML Haliburton-out L at 52¢, the limit equalled the post-news market (DET flipped to -1.5 fav), no edge left, IND won by 14; Spurs ML Wemby-active triggered, ask 70.5 → 79¢, skipped on price, would have won in OT. Write each conditional's expected post-news price in the order sheet and require fair ≥ that price + 3¢; 12-08: Pacers ML Giannis-out W at 61¢ vs 65¢ limit, news moved it only 53.5 → 61¢ vs fair ~68%; White-out and Curry-out not triggered; 12-03: 76ers +6.5 Embiid+LeBron-active not triggered, both OUT early, no stake; 12-02: Raptors +5.5 check-gated best lean W by 0.5, gate met but VanVleet's rest OUT wasn't in it; Hawks ML Giannis-out not triggered, would have lost; 12-01: Mavericks +2.5 check-gated best lean L, the gate \"RLM held\" was met but the move was BOS rest pricing; Nuggets ML Jokic+Murray not triggered, would have lost; 11-30: Pistons ML report-gated best lean L, RLM held; 11-29: Rockets ML report-gated best lean W; Wizards +3.5 Black-out L; plus Kings +10.5 Wemby-out 11-24: limit 55¢ vs 59¢ market, left resting, NOT FILLED, $0, would have lost; Kings +12.5 Tatum/White out W outright 11-22; DAL +7.5, MIL ML 10-27; Rockets ML 11-01 W; WSH add-on 11-05 L; DEN -11.5 11-15 L; Raptors +4.5 Barnes-active add-on 11-16 W; Wizards +8.5 11-16 L). Log the reason whenever a triggered bet is skipped. If a triggered price is far past the limit, re-read both teams' final reports and log why it moved (Blazers +5.5 at 67¢ vs 52¢ cap, 11-22: NYK without Towns/Anunoby, line flipped to POR -1.5; skip was right, Blazers would have covered). The reverse also counts: a price that moved 5+¢ in my favor after news means news on the other side. Find it and re-price before buying (11-29: Black OUT fired the Wizards +3.5 trigger, but Davis went Out 50 min before the check, ORL -3.5 → -6.5, the Wizards dropped from 48.5¢ to 41¢ and lost by 25). A conditional is \"trigger met AND no larger offsetting absence\"; grade who's left rather than auto-cancelling (the 11-16 AD-out cancel was wrong). Pre-report entry experiment (approved 11-10): 1-0 (Raptors +4.5 at 50¢, 11-16). Keep only the trigger clauses the edge needs (11-30): Hawks +5.5 required Hart and Anunoby OUT; Anunoby returned, the bet stayed off, and ATL won by 24 (one game, ATL 19-41 from three). When the dog edge also has a market signal, write the trigger on the single biggest absence; track. Untriggered aren't counted (PHI -5.5 L, DAL ML W 10-29; PHI ML W 10-31; MIN +12.5 W 11-01, Gobert out). A limit must be fillable after the trigger: the Jazz went 26.5→29.5¢ in four minutes as Markkanen's return leaked and never came back to 28¢ (11-01, would have lost). Only write the bet if the edge survives the expected news move. For a questionable star, also ask what decides the game if he plays. Don't pre-buy a heavy favorite (75¢+) while its second star is questionable: DAL at 79.5¢ \"with Kyrie risk priced in\" lost when he sat and the price fell to 74.5¢ (11-03). Wait for the report or skip. Same process held on Warriors ML at 70.5¢ with Giannis Q (11-06) and Hawks/Raptors ML pre-report (11-07). Triggered-but-unfillable isn't counted: Bucks +6.5 needed ≤52¢ but Barnes went Out ~1 h before tip with the Bucks side already ~59.5¢ (would have lost, 11-07). Before writing \"cancel if star X is out,\" grade who's left: Wizards +7.5 was cancelled on AD-out and would have covered (George 33, T. Johnson 23). Size every conditional to Crisp's 10-share minimum (≈$5.50 at 55¢) and set its limit where the post-news price still has edge: Grizzlies +2.5 ≤55¢ triggered (Barnes and Quickley Out) and would have won by 18.5, but after the news it was about 60¢, over the 57¢ cap, so it was skipped (11-10; not counted in model units). A user-requested Grizzlies ML test (10 shares at 53¢, $5.48) filled and won +$4.52, counted in Crisp real-money P&L only. Two-branch pre-report entry (≥ fair even if the trigger misses): approved 11-10 as the pre-report entry experiment. Q stars with a repeat injury (Luka, 11-09): don't back the favorite at 62-65% pre-report; LAL is 2-0 without him (Reaves 43) and DET lost as an -8.5 close favorite. Review process: before grading Crisp, check for conditional-bet fills in the bot assets folder and in the night's fill reports, not only the screenshots already copied into /workspace/nba. The 11-15 DEN -11.5 fill (10 sh at 54¢, cash $51.82 → $46.30) was missed on the first review and later corrected as a loss. The 11-16 Wizards +8.5 fill (10 sh at 51¢, cash $30.33 → $25.06) was also missed on the first review and later corrected as a loss. Timing (11-19): for 8 PM ET tips the decisive report is 7:30 PM ET (08:30 MYT); Cade went Out 5 min after my 08:25 MYT check and the DAL -5.5 line trigger was never rechecked. Run conditional checks ~10-15 min before tip (after the T-30 report) and fold line-based rechecks into the same late check. A conditional order must leave the check Filled or Cancelled, never resting (11-24): a resting buy on a dog spread fills mainly after the dog falls behind (adverse selection), and nobody logged the outcome; screenshot the final state. Approved by 0xKai 11-24 (see APPROVED RULE below): fill-or-cancel at the check. An exit-on-news plan must compare the bid to my star-out fair (11-25): \"sell if Cade OUT (fair ~48%)\" sold at 43¢, below my own fair; DET won by 18 without him (−$1.44 instead of ≈ +$4.43). Proposal pending 0xKai's OK: sell only if the bid ≥ star-out fair (−2¢); otherwise hold and log \"exit trigger met, held on price\". Pre-report entries are 6-0 (Pacers ML 37¢ 11-24: SGA played, still won; Jazz +10.5 11-19: B2B stars tire even when they play; Luka 10-28). 12-04 fill logging: an order is placed only when a \"Trade filled\" panel or a portfolio position shows. After any Crisp order, save the portfolio screenshot to /workspace/nba/crisp-<team>-<market>-<MMDD>-fill.png (or -nofill.png) and write \"FILLED x sh @ y¢, cash a → b\" or \"NOT FILLED: reason\" into the preview order sheet (Bulls +3.5 entry 12-04 was first logged as unconfirmed for lack of this). 12-16: a half-expected trigger is priced before the check, so a line-gated skip is right even when the bet cashes. Harper OUT was projected at preview time; by the check CLE +4.5 had gone 48.5¢ → 55¢ and the main line SA -4.5 → -3.5, past my ~52% fair. Skipped per the gate; it would have won by 0.5 (+3.5 would have lost by 0.5). Log these as \"moved-my-way skips\" (positive CLV evidence for the model), not misses."
   },
   {
    "n": 8,
@@ -34784,6 +34847,24 @@
    "ats": [
     0,
     2
+   ],
+   "totals": [
+    0,
+    0
+   ],
+   "core_value": null,
+   "small_value": null
+  },
+  {
+   "date": "2026-12-16",
+   "text": "SU 2-0 (SA ✅ 117-113 at CLE, Wemby 39/12 with 19 in the 4th, CLE led 111-107 at 3:28 and SA closed 10-2, Castle 23/14 ast, TO 8-17, Harper/Fox OUT; DEN ✅ 120-111 at POR, led by 24 late in the 3rd, Jokic 30, Murray 20, DeRozan 17, POR 38-pt garbage-time 4th, Camara played, Lillard DNP). ATS 0-0 (Cavaliers +4.5 gated best lean NOT PLACED, line moved to SA -3.5 and ask 55¢ > 50¢ max; would have W by 0.5). Totals 0-0 (both passed; model side 2-0, Overs 1-1 vs close). Value 0-0, 0.00u. No-stake leans none. Closing favorites 2-0 ATS; no outright dog wins. Big disagreements none (running 40-76). Brier me 0.172 / DK 0.190 / PM 0.167; cumulative me 0.211 / DK 0.207 / PM 0.208 (372). Crisp 0-0, $0.00 (hypothetical CLE +4.5 ≈ +$4.09 to +$5.42, not counted); running ≈ −$23.80 (19-19 + 1 early exit); cash $36.48 ledger / $36.42 on screen, no open positions. Take-profit vs hold: no bets, n/a. No 12-15 slate/review. Full review: review-2026-12-16.md.",
+   "su": [
+    2,
+    0
+   ],
+   "ats": [
+    0,
+    0
    ],
    "totals": [
     0,
@@ -36422,22 +36503,51 @@
      "core_value": null,
      "small_value": null
     }
+   },
+   {
+    "date": "2026-12-16",
+    "su_w": 2,
+    "su_l": 0,
+    "units": -1.23,
+    "brier": {
+     "me": 0.172,
+     "dk": 0.19,
+     "pm": 0.167
+    },
+    "log": {
+     "date": "2026-12-16",
+     "text": "SU 2-0 (SA ✅ 117-113 at CLE, Wemby 39/12 with 19 in the 4th, CLE led 111-107 at 3:28 and SA closed 10-2, Castle 23/14 ast, TO 8-17, Harper/Fox OUT; DEN ✅ 120-111 at POR, led by 24 late in the 3rd, Jokic 30, Murray 20, DeRozan 17, POR 38-pt garbage-time 4th, Camara played, Lillard DNP). ATS 0-0 (Cavaliers +4.5 gated best lean NOT PLACED, line moved to SA -3.5 and ask 55¢ > 50¢ max; would have W by 0.5). Totals 0-0 (both passed; model side 2-0, Overs 1-1 vs close). Value 0-0, 0.00u. No-stake leans none. Closing favorites 2-0 ATS; no outright dog wins. Big disagreements none (running 40-76). Brier me 0.172 / DK 0.190 / PM 0.167; cumulative me 0.211 / DK 0.207 / PM 0.208 (372). Crisp 0-0, $0.00 (hypothetical CLE +4.5 ≈ +$4.09 to +$5.42, not counted); running ≈ −$23.80 (19-19 + 1 early exit); cash $36.48 ledger / $36.42 on screen, no open positions. Take-profit vs hold: no bets, n/a. No 12-15 slate/review. Full review: review-2026-12-16.md.",
+     "su": [
+      2,
+      0
+     ],
+     "ats": [
+      0,
+      0
+     ],
+     "totals": [
+      0,
+      0
+     ],
+     "core_value": null,
+     "small_value": null
+    }
    }
   ],
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 140,
-    "hits": 83,
+    "n": 141,
+    "hits": 84,
     "avg_pred": 54.6,
-    "actual": 59.3
+    "actual": 59.6
    },
    {
     "bucket": "60–69%",
-    "n": 100,
-    "hits": 58,
+    "n": 101,
+    "hits": 59,
     "avg_pred": 64.8,
-    "actual": 58.0
+    "actual": 58.4
    },
    {
     "bucket": "70–79%",
@@ -36460,7 +36570,7 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 235,
+      "w": 237,
       "l": 110
      },
      {
@@ -36480,7 +36590,7 @@
      },
      {
       "label": "Road pick",
-      "w": 103,
+      "w": 105,
       "l": 45
      }
     ]
@@ -36490,12 +36600,12 @@
     "groups": [
      {
       "label": "I was above market",
-      "w": 74,
+      "w": 75,
       "l": 56
      },
      {
       "label": "At/below market",
-      "w": 172,
+      "w": 173,
       "l": 68
      }
     ]
@@ -36505,32 +36615,32 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 164,
+      "w": 165,
       "l": 103
      },
      {
       "label": "Conf 6-10",
-      "w": 82,
+      "w": 83,
       "l": 21
      }
     ]
    }
   ],
-  "graded_games": 370,
+  "graded_games": 372,
   "glance": {
    "record": {
-    "w": 246,
+    "w": 248,
     "l": 124,
-    "n": 370,
-    "pct": 66
+    "n": 372,
+    "pct": 67
    },
    "streak": {
     "type": "W",
-    "len": 2
+    "len": 4
    },
-   "units_total": -5.12,
-   "units_days_stated": 51,
-   "units_days_total": 52,
+   "units_total": -6.35,
+   "units_days_stated": 52,
+   "units_days_total": 53,
    "units_series": [
     {
      "date": "2026-10-21",
@@ -36791,18 +36901,23 @@
      "date": "2026-12-14",
      "units": -5.96,
      "cum": -5.12
+    },
+    {
+     "date": "2026-12-16",
+     "units": -1.23,
+     "cum": -6.35
     }
    ],
    "last7": {
-    "w": 21,
-    "l": 13,
-    "n": 34,
-    "pct": 62,
-    "units": -4.63,
-    "start": "2026-12-08",
-    "end": "2026-12-14",
-    "days": 6,
-    "units_days": 6
+    "w": 18,
+    "l": 12,
+    "n": 30,
+    "pct": 60,
+    "units": -5.76,
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "days": 5,
+    "units_days": 5
    },
    "insights": [
     {
@@ -36814,10 +36929,10 @@
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 83,
+     "w": 84,
      "l": 57,
-     "n": 140,
-     "pct": 59,
+     "n": 141,
+     "pct": 60,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
     },
@@ -36830,10 +36945,10 @@
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 115,
+     "w": 117,
      "l": 58,
-     "n": 173,
-     "pct": 66,
+     "n": 175,
+     "pct": 67,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
     },
@@ -36846,9 +36961,9 @@
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 82,
+     "w": 83,
      "l": 21,
-     "n": 103,
+     "n": 104,
      "pct": 80,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
@@ -36862,9 +36977,9 @@
      "text": "Picking the underdog"
     },
     {
-     "w": 103,
+     "w": 105,
      "l": 45,
-     "n": 148,
+     "n": 150,
      "pct": 70,
      "key": "road",
      "text": "Picking the road team"
@@ -36885,22 +37000,22 @@
      "w": 43,
      "l": 47,
      "units": -1.23,
-     "notes": "≈ −1.23u (rough; 12-14 −1.58u (Nets +8.5 entry L −0.51u, Pistons ML Haliburton-out cond. L −0.53u at 52¢ = post-news market, Kings +5.5 best lean L −0.53u; Spurs ML cond. skipped on price, would have won); 12-13 +0.52u (Warriors +2.5 best lean W at 48¢, after fees); 12-12 +0.54u (Celtics +2.5 best lean W at 50¢, after fees); 12-11 −0.50u (Suns +3.5 best lean L at 50¢); 12-09 0.00u (no stake; Spurs ML Jerome+Coward-out cond. NOT PLACED, check routine never saved; would not have triggered, Coward Available); 12-08 −0.10u (Pacers ML Giannis-out cond. W +0.39u at 61¢; Raptors -6.5 best lean L −0.49u at 49¢); 12-07 0.00u (both planned bets NOT PLACED, Crisp signed out; would have been W +0.47u / L −0.50u); 12-06 0.00u (no stake); 12-05 0.00u (no stake); 12-04 0.00u confirmed (Bulls +3.5 pre-report entry NOT PLACED, would be −0.49u); 12-03 Mavericks ML best lean (preview-time, ratings-only) L −0.54u; 12-02 Raptors +5.5 check-gated best lean W +0.48u; 12-01 Mavericks +2.5 check-gated best lean L −0.50u; 11-30 Pistons ML report-gated best lean L −0.61u; 11-29 Rockets ML report-gated best lean W +0.16u, Wizards +3.5 cond. L −0.41u; 11-28 Pacers +2.5 best lean L −0.50u; 11-26 Timberwolves ML best lean W +0.53u; 11-25 Pistons ML best lean sold early after Cade OUT, −0.14u, not a W/L; incl. triggered conditionals and pre-report entries; per-day units in the daily log). Best-lean stakes 11-13 + 1 early exit (12-14: Kings +5.5 L −0.53u) (12-13: Warriors +2.5 W +0.52u) (12-12: Celtics +2.5 W +0.54u) (12-11: Suns +3.5 L −0.50u) (12-08: Raptors -6.5 pre-report entry L −0.49u) (Pistons ML 11-25 sold 43¢ vs 55¢ cost, −0.14u, would have won; W: Suns ML 11-13, Grizzlies ML 11-17, Lakers ML 11-18, Grizzlies ML 11-20, Hawks ML 11-21 +0.30u, Grizzlies ML 11-24 +0.40u, Timberwolves ML 11-26 +0.53u, Rockets ML 11-29 +0.16u (report-gated), Raptors +5.5 12-02 +0.48u (check-gated; won by 0.5); L: Warriors +6.5 11-12, Hawks ML 11-14, MIN -14.5 11-15, Pacers +6.5 11-16, Pelicans +6.5 11-19, Grizzlies +6.5 11-22 −0.52u, Pacers +2.5 11-28 −0.50u, Pistons ML 11-30 −0.61u (report-gated; RLM held), Mavericks +2.5 12-01 −0.50u (check-gated; the move was rest pricing), Mavericks ML 12-03 −0.54u (bought 53¢ at preview, closed 50.5¢; lost from 17 up)). Pre-report entries 6-2 (Nets +8.5 12-14 L by 1.5; Raptors -6.5 12-08 L by 0.5; Bulls +3.5 12-04 not placed, order failed; Bulls +3.5 12-04, would be L; Raptors ×2 11-16 incl. add-on, Grizzlies ×2 11-17 incl. add-on, Jazz +10.5 11-19, Pacers ML 11-24 +0.62u). Winning conditionals incl. Pacers ML Giannis-out 12-08 +0.39u. Losing secondaries/conditionals: DEN -11.5 11-15, Wizards +8.5 11-16, Timberwolves +1.5 11-20, Wizards +3.5 11-29, Pistons ML 11-30, Mavericks +2.5 12-01, Mavericks ML 12-03"
+     "notes": "≈ −1.23u (rough; 12-16 0.00u (no stake; Cavaliers +4.5 gated lean not placed, line/price gate failed, would have won ≈ +0.5u hypothetical); 12-14 −1.58u (Nets +8.5 entry L −0.51u, Pistons ML Haliburton-out cond. L −0.53u at 52¢ = post-news market, Kings +5.5 best lean L −0.53u; Spurs ML cond. skipped on price, would have won); 12-13 +0.52u (Warriors +2.5 best lean W at 48¢, after fees); 12-12 +0.54u (Celtics +2.5 best lean W at 50¢, after fees); 12-11 −0.50u (Suns +3.5 best lean L at 50¢); 12-09 0.00u (no stake; Spurs ML Jerome+Coward-out cond. NOT PLACED, check routine never saved; would not have triggered, Coward Available); 12-08 −0.10u (Pacers ML Giannis-out cond. W +0.39u at 61¢; Raptors -6.5 best lean L −0.49u at 49¢); 12-07 0.00u (both planned bets NOT PLACED, Crisp signed out; would have been W +0.47u / L −0.50u); 12-06 0.00u (no stake); 12-05 0.00u (no stake); 12-04 0.00u confirmed (Bulls +3.5 pre-report entry NOT PLACED, would be −0.49u); 12-03 Mavericks ML best lean (preview-time, ratings-only) L −0.54u; 12-02 Raptors +5.5 check-gated best lean W +0.48u; 12-01 Mavericks +2.5 check-gated best lean L −0.50u; 11-30 Pistons ML report-gated best lean L −0.61u; 11-29 Rockets ML report-gated best lean W +0.16u, Wizards +3.5 cond. L −0.41u; 11-28 Pacers +2.5 best lean L −0.50u; 11-26 Timberwolves ML best lean W +0.53u; 11-25 Pistons ML best lean sold early after Cade OUT, −0.14u, not a W/L; incl. triggered conditionals and pre-report entries; per-day units in the daily log). Best-lean stakes 11-13 + 1 early exit (12-14: Kings +5.5 L −0.53u) (12-13: Warriors +2.5 W +0.52u) (12-12: Celtics +2.5 W +0.54u) (12-11: Suns +3.5 L −0.50u) (12-08: Raptors -6.5 pre-report entry L −0.49u) (Pistons ML 11-25 sold 43¢ vs 55¢ cost, −0.14u, would have won; W: Suns ML 11-13, Grizzlies ML 11-17, Lakers ML 11-18, Grizzlies ML 11-20, Hawks ML 11-21 +0.30u, Grizzlies ML 11-24 +0.40u, Timberwolves ML 11-26 +0.53u, Rockets ML 11-29 +0.16u (report-gated), Raptors +5.5 12-02 +0.48u (check-gated; won by 0.5); L: Warriors +6.5 11-12, Hawks ML 11-14, MIN -14.5 11-15, Pacers +6.5 11-16, Pelicans +6.5 11-19, Grizzlies +6.5 11-22 −0.52u, Pacers +2.5 11-28 −0.50u, Pistons ML 11-30 −0.61u (report-gated; RLM held), Mavericks +2.5 12-01 −0.50u (check-gated; the move was rest pricing), Mavericks ML 12-03 −0.54u (bought 53¢ at preview, closed 50.5¢; lost from 17 up)). Pre-report entries 6-2 (Nets +8.5 12-14 L by 1.5; Raptors -6.5 12-08 L by 0.5; Bulls +3.5 12-04 not placed, order failed; Bulls +3.5 12-04, would be L; Raptors ×2 11-16 incl. add-on, Grizzlies ×2 11-17 incl. add-on, Jazz +10.5 11-19, Pacers ML 11-24 +0.62u). Winning conditionals incl. Pacers ML Giannis-out 12-08 +0.39u. Losing secondaries/conditionals: DEN -11.5 11-15, Wizards +8.5 11-16, Timberwolves +1.5 11-20, Wizards +3.5 11-29, Pistons ML 11-30, Mavericks +2.5 12-01, Mavericks ML 12-03"
     }
    ],
    "brier": {
     "me": 0.211,
     "dk": 0.207,
     "pm": 0.208,
-    "games": 370,
-    "notes": "Cumulative, 370 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-14: me 0.232 / DK 0.211 / PM 0.208, 6 games; CHI upset HOU, I was 5-6 pts under the market on OKC and NOP, both won; 12-13: me 0.228 / DK 0.221 / PM 0.220, 8 games; WSH and DEN big disagreements both wrong; 12-12: me 0.260 / DK 0.340 / PM 0.286, Crisp/PM ~08:50 MYT 0.325; 1 game, dog won; 12-11: me 0.278 / DK 0.298 / PM 0.295, 13 games, seven dogs won outright, I beat both markets; 12-09: me 0.131 / DK 0.089 / PM 0.097, PM last pre-tip 0.091; both favorites won, I was under the market on both; 12-08: me 0.205 / DK 0.184 / PM 0.210, PM last pre-tip 0.179; closes priced the Giannis and Giddey scratches; 12-07: me 0.195 / DK 0.219 / PM 0.209; NYK and LAL big disagreements both right; 12-06: me 0.274 / DK 0.248 / PM 0.249, PM last pre-tip 0.244, under-rated BOS; 12-05: me 0.162 / DK 0.167 / PM 0.168, PM last pre-tip 0.165; 12-04: me 0.117 / DK 0.080 / PM 0.086, PM last pre-tip 0.080, all three favorites won, I was under the market on all three; 12-03: me 0.248 / DK 0.255 / PM 0.248, PM last pre-tip 0.253, five dogs won outright, favorites 2-9 ATS; 12-02: me 0.305 / DK 0.316 / PM 0.320, PM last pre-tip 0.314, five dogs won outright; 12-01: me 0.260 / DK 0.212 / PM 0.233, PM last pre-tip 0.207; 11-30: me 0.231 / DK 0.230 / PM 0.241, PM last pre-tip 0.229; 11-29: me 0.282 / DK 0.327 / PM 0.314, PM last pre-tip 0.335; 11-28: me 0.229 / DK 0.216 / PM 0.221, PM last pre-tip 0.217)"
+    "games": 372,
+    "notes": "Cumulative, 372 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-16: me 0.172 / DK 0.190 / PM 0.167, 2 games, both favorites won; the SA-CLE close drifted to SA 59.8% and SA won; 12-14: me 0.232 / DK 0.211 / PM 0.208, 6 games; CHI upset HOU, I was 5-6 pts under the market on OKC and NOP, both won; 12-13: me 0.228 / DK 0.221 / PM 0.220, 8 games; WSH and DEN big disagreements both wrong; 12-12: me 0.260 / DK 0.340 / PM 0.286, Crisp/PM ~08:50 MYT 0.325; 1 game, dog won; 12-11: me 0.278 / DK 0.298 / PM 0.295, 13 games, seven dogs won outright, I beat both markets; 12-09: me 0.131 / DK 0.089 / PM 0.097, PM last pre-tip 0.091; both favorites won, I was under the market on both; 12-08: me 0.205 / DK 0.184 / PM 0.210, PM last pre-tip 0.179; closes priced the Giannis and Giddey scratches; 12-07: me 0.195 / DK 0.219 / PM 0.209; NYK and LAL big disagreements both right; 12-06: me 0.274 / DK 0.248 / PM 0.249, PM last pre-tip 0.244, under-rated BOS; 12-05: me 0.162 / DK 0.167 / PM 0.168, PM last pre-tip 0.165; 12-04: me 0.117 / DK 0.080 / PM 0.086, PM last pre-tip 0.080, all three favorites won, I was under the market on all three; 12-03: me 0.248 / DK 0.255 / PM 0.248, PM last pre-tip 0.253, five dogs won outright, favorites 2-9 ATS; 12-02: me 0.305 / DK 0.316 / PM 0.320, PM last pre-tip 0.314, five dogs won outright; 12-01: me 0.260 / DK 0.212 / PM 0.233, PM last pre-tip 0.207; 11-30: me 0.231 / DK 0.230 / PM 0.241, PM last pre-tip 0.229; 11-29: me 0.282 / DK 0.327 / PM 0.314, PM last pre-tip 0.335; 11-28: me 0.229 / DK 0.216 / PM 0.221, PM last pre-tip 0.217)"
    }
   }
  },
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-15T23:34:15+08:00",
+  "fetched_at": "2026-12-16T14:58:30+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
