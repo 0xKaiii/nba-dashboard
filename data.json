@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T14:58:53+08:00",
+ "generated_at": "2026-12-16T23:45:01+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-16",
+ "latest_preview_date": "2026-12-17",
  "latest_review_date": "2026-12-16",
  "days": [
   {
@@ -33664,6 +33664,853 @@
      "All scores and stats are from ESPN box scores, play-by-play and pickcenter, plus the AP recap for SA-CLE. Not verified: an AP recap for DEN-POR (not posted at writing time), exact Polymarket last pre-tip prices (I used preview mids), possession counts (estimated from box totals), and the source of the $0.06 Crisp cash drift."
     ]
    }
+  },
+  {
+   "date": "2026-12-17",
+   "file": "preview-2026-12-17.md",
+   "written": "~23:35–00:30 MYT Wed Dec 16/Thu Dec 17",
+   "games": [
+    {
+     "id": "2026-12-17-WSH-BOS",
+     "n": 1,
+     "away": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "home": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-17T08:00:00+08:00",
+     "status_note": "Wizards 9-17, Celtics 18-8",
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 83.0,
+     "confidence": 7,
+     "dk_ml": "WSH +409 / BOS −543 (open +419/−559) → de-vig BOS 81.1%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 81.1
+     },
+     "pm_ml": "BOS 82.5¢ / WSH 17.5¢ (82/83)",
+     "spread": {
+      "dk": "BOS −11.5 (open −11.5)",
+      "pm": "Celtics (−11.5): 50.5 · (−10.5): 55.0 · (−12.5): 47.0"
+     },
+     "total": {
+      "dk": "216.5 (open 215.5)",
+      "pm": "O/U 216.5: Over 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 82.5,
+     "edge": 0.5,
+     "dk_pick_pct": 81.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "BOS White DOUBTFUL (rest), Pritchard probable; Tatum not listed (rested Mon in the 134-103 rout of this same WSH). WSH Sarr Q (foot), Champagnie, Vukcevic, Watkins OUT.",
+     "injury_flags": [
+      "White DOUBTFUL (rest)",
+      "Tatum not listed",
+      "Sarr Q"
+     ],
+     "view": null,
+     "bet": "none. ML 82.5¢ is on my number; laying points is 0-4 staked (L4). Total: pass (model +3.5 is a paper-track entry only).",
+     "bet_bold": [],
+     "form": "BOS has won 5 straight (incl. the Cup final); 134-103 over WSH on Monday without Tatum. WSH has lost 2 straight and 5 of 7. H2H: BOS 134-103 Dec 14 ET.",
+     "sentiment": "94% of ML tickets / 82% money BOS; spread 67/74 BOS; total 89% Over tickets, up 1 (with the public).",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-LAC-CHA",
+     "n": 2,
+     "away": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "home": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-17T08:00:00+08:00",
+     "status_note": "Clippers 5-19, Hornets 7-17",
+     "pick": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "win_pct": 56.0,
+     "confidence": 3,
+     "dk_ml": "LAC +135 / CHA −160 (open +118/−139) → de-vig CHA 59.1%",
+     "dk_devig": {
+      "abbr": "CHA",
+      "pct": 59.1
+     },
+     "pm_ml": "CHA 59.5¢ / LAC 40.5¢ (40/41)",
+     "spread": {
+      "dk": "CHA −3.5 (open −2.5)",
+      "pm": "Hornets (−3.5): 50.5 / Clippers 49.5"
+     },
+     "total": {
+      "dk": "212.5 (open 212.5)",
+      "pm": "O/U 212.5: Over 49.5 · 211.5: Over 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 59.5,
+     "edge": -3.5,
+     "dk_pick_pct": 59.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "LAC Beal OUT (knee management; hasn't played in my last four LAC boxes, so the ratings already reflect it), J. Miller, Niederhauser OUT. CHA Knueppel OUT (hamstring; also absent recently).",
+     "injury_flags": [
+      "Beal OUT",
+      "Knueppel OUT"
+     ],
+     "view": null,
+     "bet": "none. Clippers +3.5 (49.5¢, fair ~55%) is a ratings-only no-stake lean (2026-11-20 rule; L4). Total: pass.",
+     "bet_bold": [
+      "ratings-only no-stake lean"
+     ],
+     "form": "CHA has won 2 straight (WSH, at TOR 110-99) and 3 of 4. LAC lost 3 straight by 1, 14 and 5 (OT at SA).",
+     "sentiment": "73% of ML tickets but 55% of money on CHA (money 18 behind tickets, a soft lean to LAC); line moved −2.5 → −3.5 with the tickets.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-PHX-DET",
+     "n": 3,
+     "away": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-17T08:00:00+08:00",
+     "status_note": "Suns 11-14, Pistons 15-10",
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 64.0,
+     "confidence": 4,
+     "dk_ml": "PHX +168 / DET −202 (open +160/−192) → de-vig DET 64.2%",
+     "dk_devig": {
+      "abbr": "DET",
+      "pct": 64.2
+     },
+     "pm_ml": "DET 64.5¢ / PHX 35.5¢ (64/65)",
+     "spread": {
+      "dk": "DET −5.5 (open −5.5)",
+      "pm": "Pistons (−5.5): 47.5 · (−4.5): 53.5"
+     },
+     "total": {
+      "dk": "214.5 (open 216.5)",
+      "pm": "O/U 215.5: Over 48.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 64.5,
+     "edge": -0.5,
+     "dk_pick_pct": 64.2,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DET Cunningham OUT (knee; out 8+ straight games), Duren Q (also absent 8+ games), Green, Prince, Reed OUT. PHX Gillespie OUT (ankle, new; 25 pts Mon), Kennard DOUBTFUL, M. Williams, Peat OUT.",
+     "injury_flags": [
+      "Cunningham OUT",
+      "Duren Q",
+      "Gillespie OUT",
+      "Kennard DOUBTFUL"
+     ],
+     "view": null,
+     "bet": "none (on the market). Total: pass (model 8.5 over is a 6+ gap; L3 says no stake).",
+     "bet_bold": [],
+     "form": "DET has lost 2 straight (IND by 14, BKN by 2 at home). PHX won 124-106 at ATL Monday (Booker 33).",
+     "sentiment": "ML 81/72 DET; spread 59% tickets / 40% money on DET (19-pt soft gap toward PHX); total down 2.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-GSW-IND",
+     "n": 4,
+     "away": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "home": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-17T08:00:00+08:00",
+     "status_note": "Warriors 14-11, Pacers 10-15",
+     "pick": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "win_pct": 58.0,
+     "confidence": 3,
+     "dk_ml": "GSW +136 / IND −162 (open −103/−114) → de-vig IND 59.3%",
+     "dk_devig": {
+      "abbr": "IND",
+      "pct": 59.3
+     },
+     "pm_ml": "IND 60.5¢ / GSW 39.5¢ (39/40)",
+     "spread": {
+      "dk": "IND −3.5 (open −1.5)",
+      "pm": "Pacers (−3.5): 52.0 · (−2.5): 55.5 · (−1.5): 59.5"
+     },
+     "total": {
+      "dk": "229.5 (open 233.5)",
+      "pm": "O/U 232.5: Over 44.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 60.5,
+     "edge": -2.5,
+     "dk_pick_pct": 59.3,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "GSW Curry Q (right elbow, newly listed; 40 pts Mon), Green Q (shoulder), Butler, Moody, Porzingis OUT. IND Haliburton Q (right calf, near the old Achilles; missed Sunday), Furphy, Q. Jackson, Sheppard OUT. IND is on the front end of a B2B.",
+     "injury_flags": [
+      "Curry Q",
+      "Green Q",
+      "Haliburton Q"
+     ],
+     "view": null,
+     "bet": "Avoid (star Qs on both sides). No Curry-active conditional: if he plays the price should go back to the −1.5 open (Warriors +3.5 ~56¢) vs my ~57% fair, which fails L7 (fair ≥ post-news price + 3¢).",
+     "bet_bold": [
+      "No Curry-active conditional:"
+     ],
+     "form": "IND won 4 of 5 (122-108 over DET without Haliburton). GSW 3-1 since Curry returned, 4-9 on the road. H2H: first meeting.",
+     "sentiment": "ML 48% tickets / 60% money IND; spread 53/55; total 77% Over tickets but down 4 (the Curry news).",
+     "avoid": [
+      "Avoid (game note)",
+      "Warriors-Pacers (Curry/Green/Haliburton Q)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-CLE-ORL",
+     "n": 5,
+     "away": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "home": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-17T08:00:00+08:00",
+     "status_note": "Cavaliers 10-16, Magic 13-11",
+     "pick": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "win_pct": 61.0,
+     "confidence": 4,
+     "dk_ml": "CLE +144 / ORL −172 (open +135/−161) → de-vig ORL 60.7%",
+     "dk_devig": {
+      "abbr": "ORL",
+      "pct": 60.7
+     },
+     "pm_ml": "ORL 60.5¢ / CLE 39.5¢ (60/61)",
+     "spread": {
+      "dk": "ORL −4.5 (open −3.5)",
+      "pm": "Magic (−4.5): 50.0 · (−3.5): 53.5 · (−5.5): 46.5"
+     },
+     "total": {
+      "dk": "218.5 (open 217.5)",
+      "pm": "O/U 217.5: Over 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 60.5,
+     "edge": 0.5,
+     "dk_pick_pct": 60.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ORL Wagner OUT (ankle; missed Mon), Banchero OUT (2 games all season), Isaac, Penda, Nelson OUT: five forwards. CLE NOT YET SUBMITTED (B2B second night; Tomlin OUT per Sports Mole).",
+     "injury_flags": [
+      "Wagner OUT",
+      "Banchero OUT",
+      "NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "none. ORL ML is on my number. If CLE rests a star, the news should move ORL to ~68-70¢, which is my fair then (fails L7). Total: pass (model +8.5 is a 6+ gap, L3).",
+     "bet_bold": [],
+     "form": "CLE has lost 4 straight and 8 of 9 (117-113 to SA last night). ORL has won 2 straight without Wagner (PHI twice, by 18 and 32) but is 2-7 at home. H2H: ORL 118-105 at CLE Dec 6 (Wagner 37).",
+     "sentiment": "ML 66% tickets / 48% money ORL (money 18 behind tickets toward CLE); spread 55/69 ORL; total 94% Over tickets. Experts: numberFire ORL 60.6%; Sports Mole and OddsCrowd ORL −3.5.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-DAL-BKN",
+     "n": 6,
+     "away": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "home": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-17T08:30:00+08:00",
+     "status_note": "Mavericks 14-10, Nets 9-16",
+     "pick": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "win_pct": 57.0,
+     "confidence": 3,
+     "dk_ml": "DAL −160 / BKN +135 (open −152/+128) → de-vig DAL 59.1%",
+     "dk_devig": {
+      "abbr": "DAL",
+      "pct": 59.1
+     },
+     "pm_ml": "DAL 59.5¢ / BKN 40.5¢ (59/60)",
+     "spread": {
+      "dk": "DAL −3.5 (open −3.5)",
+      "pm": "Mavericks (−3.5): 50.5 / Nets 49.5"
+     },
+     "total": {
+      "dk": "224.5 (open 225.5)",
+      "pm": "O/U 225.5: Over 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 59.5,
+     "edge": -2.5,
+     "dk_pick_pct": 59.1,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "DAL Irving Q (thumb; missed Mon), P.J. Washington DOUBTFUL (finger), Howard Q, Larrea doubtful, Lively OUT. BKN Traore, M. Wagner OUT; Sharpe probable.",
+     "injury_flags": [
+      "Irving Q",
+      "P.J. Washington DOUBTFUL",
+      "Lively OUT"
+     ],
+     "view": null,
+     "bet": "Avoid (two DAL starters Q/D, on my number).",
+     "bet_bold": [],
+     "form": "DAL won 119-104 at MIL without Kyrie (Flagg 35). BKN won 2 straight (108-106 at DET) and 4 of its last 6.",
+     "sentiment": "75% of ML tickets / 93% of money on DAL; spread 79/83 DAL; line flat.",
+     "avoid": [
+      "Avoid (game note)",
+      "Mavericks-Nets (Kyrie Q, Washington doubtful)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-SAS-TOR",
+     "n": 7,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-17T08:30:00+08:00",
+     "status_note": "Spurs 22-5, Raptors 10-15",
+     "pick": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "win_pct": 52.0,
+     "confidence": 2,
+     "dk_ml": "SA −104 / TOR −114 (open −123/+104) → de-vig TOR 51.1%",
+     "dk_devig": {
+      "abbr": "TOR",
+      "pct": 51.1
+     },
+     "pm_ml": "SA 47.5¢ / TOR 52.5¢ (47/48)",
+     "spread": {
+      "dk": "TOR −1.5 (open SA −1.5)",
+      "pm": "Raptors (−1.5): 50.0 · Spurs (−1.5): 45.5 / Raptors 54.5"
+     },
+     "total": {
+      "dk": "218.5 (open 219.5)",
+      "pm": "O/U 219.5: Over 47.0 · 217.5: Over 52.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 52.5,
+     "edge": -0.5,
+     "dk_pick_pct": 51.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "SA NOT YET SUBMITTED (B2B second night). Known: Fox OUT (hamstring, weeks), K. Johnson, Quaintance OUT; Harper (ankle) OUT last night. Express-News projects him to start; Hoops Nightly lists him Out; Kornet OUT (personal, per Express-News). TOR Kawhi OUT, Jackson-Davis OUT, Murray-Boyles Q. Express-News lists Barrett inactive (hamstring), but he isn't on the official 10:30 report, so I treat him as available (L2: a secondary-source Out is still a Q).",
+     "injury_flags": [
+      "NOT YET SUBMITTED",
+      "Fox OUT",
+      "Harper",
+      "Kornet OUT",
+      "Kawhi OUT",
+      "Murray-Boyles Q",
+      "Barrett"
+     ],
+     "view": null,
+     "bet": "check-gated best lean: Spurs ML if Wembanyama is active, limit ≤55¢. I expect the post-news price around the 55¢ open (SA −1.5). Fair is 58% (≈60% if Harper also plays), so it clears L7's +3¢ bar, just barely. Gate details are in the order sheet. If Wemby sits: no bet (TOR would move to ~65¢, my fair).",
+     "bet_bold": [
+      "check-gated best lean: Spurs ML if Wembanyama is active"
+     ],
+     "form": "SA won 5 of 6 (at CLE 117-113 last night: Wemby 19 in the 4th, 31 min). SA is 3-1 on B2B second nights; the loss was 11-30 at MIL, when Wemby and Harper sat. TOR lost 110-99 at CHA Monday, 2-3 in its last 5. H2H: SA 120-109 Dec 3 (Wemby 34, Harper 31).",
+     "sentiment": "87% of ML tickets / 84% of money on SA, but the line moved 3 pts toward TOR (SA −1.5 → TOR −1.5). Sports Mole: SA −1.5.",
+     "avoid": [
+      "and Spurs-Raptors before SA files"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-UTA-CHI",
+     "n": 8,
+     "away": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "home": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-17T09:00:00+08:00",
+     "status_note": "Jazz 7-20, Bulls 10-15",
+     "pick": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "win_pct": 53.0,
+     "confidence": 2,
+     "dk_ml": "UTA −106 / CHI −112 (open −102/−116) → de-vig CHI 50.7%",
+     "dk_devig": {
+      "abbr": "CHI",
+      "pct": 50.7
+     },
+     "pm_ml": "CHI 50.5¢ / UTA 49.5¢ (49/50 Jazz)",
+     "spread": {
+      "dk": "CHI −1.5 (open −1.5)",
+      "pm": "Bulls (−1.5): 47.5 / Jazz 52.5"
+     },
+     "total": {
+      "dk": "235.5 (open 236.5)",
+      "pm": "O/U 236.5: Over 48.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 50.5,
+     "edge": 2.5,
+     "dk_pick_pct": 50.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "UTA Peterson OUT (adductor), J. Green OUT. CHI C. Wilson OUT (hand, long), L. Miller Q (illness).",
+     "injury_flags": [
+      "Peterson OUT",
+      "C. Wilson OUT"
+     ],
+     "view": null,
+     "bet": "Avoid (coin flip). Total: model 7.5 under is paper-track only (6+ gap, L3).",
+     "bet_bold": [],
+     "form": "UTA lost 119-115 at MIN and 137-123 to DEN. CHI lost 125-120 to MIA after beating HOU.",
+     "sentiment": "ML 66/70 CHI, spread 74/66 CHI; total flat.",
+     "avoid": [
+      "Avoid (game note)",
+      "Jazz-Bulls (coin flip)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-MIA-MEM",
+     "n": 9,
+     "away": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "home": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-17T09:00:00+08:00",
+     "status_note": "Heat 17-8, Grizzlies 18-9",
+     "pick": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "win_pct": 53.0,
+     "confidence": 3,
+     "dk_ml": "MIA −130 / MEM +110 (open −126/+106) → de-vig MIA 54.3%",
+     "dk_devig": {
+      "abbr": "MIA",
+      "pct": 54.3
+     },
+     "pm_ml": "MIA 54.5¢ / MEM 45.5¢ (54/55)",
+     "spread": {
+      "dk": "MIA −2.5 (open −1.5)",
+      "pm": "Heat (−2.5): 49.5 / Grizzlies 50.5"
+     },
+     "total": {
+      "dk": "227.5 (open 230.5)",
+      "pm": "O/U 229.5: Over 43.5 · 230.5: Over 41.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 54.5,
+     "edge": -1.5,
+     "dk_pick_pct": 54.3,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "MEM Jerome OUT (hamstring, 3rd straight; leading scorer, 21.9), Boozer OUT (ankle, since Nov 19), GG Jackson, K. Lopez, Saunders OUT; Lovering GTD. MIA only Jovic Q.",
+     "injury_flags": [
+      "Jerome OUT",
+      "Boozer OUT",
+      "Jovic Q"
+     ],
+     "view": null,
+     "bet": "Avoid (stale model). Lesson change: raw MEM 70% would have made MEM ML 45.5¢ a \"big edge\". L1 (10+ pts = stale; don't stake the dog side) kills it. Total: pass (model Over vs a sharp 3-pt Under move, L3).",
+     "bet_bold": [
+      "Lesson change:"
+     ],
+     "form": "MIA has won 3 straight, 8-2 in its last 10 (Giannis 20+ in 20 straight). MEM is 2-1 without Jerome (beat MIL by 33 and GSW 135-129, Coward 44) and 6-5 without Boozer (+33 total).",
+     "sentiment": "84% of ML tickets / 83% money MIA; spread 83/88 MIA (moved with the public); total 86% Over tickets but down 3 (sharp Under).",
+     "avoid": [
+      "Avoid (game note)",
+      "Heat-Grizzlies (stale model)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-NYK-NOP",
+     "n": 10,
+     "away": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "home": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-17T09:00:00+08:00",
+     "status_note": "Knicks 14-12, Pelicans 8-19",
+     "pick": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "win_pct": 66.0,
+     "confidence": 5,
+     "dk_ml": "NYK −242 / NOP +199 (open −241/+199) → de-vig NYK 67.9%",
+     "dk_devig": {
+      "abbr": "NYK",
+      "pct": 67.9
+     },
+     "pm_ml": "NYK 68.5¢ / NOP 31.5¢ (68/69)",
+     "spread": {
+      "dk": "NYK −6.5 (open −6.5)",
+      "pm": "Knicks (−7.5): 45.5 · (−3.5): 59.0"
+     },
+     "total": {
+      "dk": "222.5 (open 220.5)",
+      "pm": "O/U 222.5: Over 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 68.5,
+     "edge": -2.5,
+     "dk_pick_pct": 67.9,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "NYK Clarkson, McBride, Diawara OUT. NOP Mathurin, Matkovic OUT. M. Porter Jr. is 1-1 since his trade debut (28 at SAC, 13 vs LAL).",
+     "injury_flags": [],
+     "view": null,
+     "bet": "none. Pelicans +6.5 (fair ~55%) is a ratings-only no-stake lean; Polymarket has no 6.5 line (−7.5 Pelicans 54.5¢ is about fair).",
+     "bet_bold": [
+      "ratings-only no-stake lean"
+     ],
+     "form": "NYK won 113-107 at HOU Monday (Bridges 30) after losing to MIA. NOP lost 111-103 to LAL.",
+     "sentiment": "91% of ML tickets and money NYK; spread 59/54; total up 2.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-SAC-OKC",
+     "n": 11,
+     "away": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "home": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-17T09:00:00+08:00",
+     "status_note": "Kings 3-21, Thunder 13-12",
+     "pick": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "win_pct": 85.0,
+     "confidence": 5,
+     "dk_ml": "SAC +503 / OKC −700 (open +640/−970) → de-vig OKC 84.1%",
+     "dk_devig": {
+      "abbr": "OKC",
+      "pct": 84.1
+     },
+     "pm_ml": "OKC 84.5¢ / SAC 15.5¢ (15/16)",
+     "spread": {
+      "dk": "OKC −13.5 (open −14.5)",
+      "pm": "Thunder (−12.5): 55.0 · (−11.5): 58.5"
+     },
+     "total": {
+      "dk": "224.5 (open 225.5)",
+      "pm": "O/U 226.5: Over 43.5 · 224.5: Over 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 84.5,
+     "edge": 0.5,
+     "dk_pick_pct": 84.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "OKC Hartenstein Q (back spasms; missed Dec 12), Holmgren, J. Williams, Wallace, Sorber OUT (the thin-OKC group). SAC K. Murray Q (ankle), Simmons OUT.",
+     "injury_flags": [
+      "Hartenstein Q",
+      "K. Murray Q"
+     ],
+     "view": null,
+     "bet": "none. Kings +13.5 has the line move (L6 trigger), but my raw number is OKC by more than the line, so there's no edge.",
+     "bet_bold": [],
+     "form": "OKC 2-2 in its last 4 (beat PHX by 19, TOR by 6), 3 days' rest. SAC lost at NOP; beat MIN 109-106 on Dec 11.",
+     "sentiment": "94% of ML tickets / 80% money OKC, yet ML −970 → −700 and spread −14.5 → −13.5 toward SAC; spread money 58% SAC.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-MIL-HOU",
+     "n": 12,
+     "away": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "home": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "tip_myt": "09:30",
+     "tip_iso": "2026-12-17T09:30:00+08:00",
+     "status_note": "Bucks 5-22, Rockets 19-7",
+     "pick": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "win_pct": 87.0,
+     "confidence": 6,
+     "dk_ml": "MIL +620 / HOU −920 (open +640/−970) → de-vig HOU 86.7%",
+     "dk_devig": {
+      "abbr": "HOU",
+      "pct": 86.7
+     },
+     "pm_ml": "HOU 87.5¢ / MIL 12.5¢ (12/13)",
+     "spread": {
+      "dk": "HOU −14.5 (open −15.5)",
+      "pm": "Rockets (−13.5): 55.5 · (−12.5): 58.5"
+     },
+     "total": {
+      "dk": "228.5 (open 229.5)",
+      "pm": "O/U 229.5: Over 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 87.5,
+     "edge": -0.5,
+     "dk_pick_pct": 86.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "HOU Sengun Q (illness; DNP Mon, as was VanVleet, who isn't listed today). MIL Turner OUT (MCL), Jaquez OUT, Ament Q, Kuzma probable.",
+     "injury_flags": [
+      "Sengun Q",
+      "Turner OUT",
+      "Jaquez OUT"
+     ],
+     "view": null,
+     "bet": "none (ML on my number; laying 14.5 is 0-4 territory, L4).",
+     "bet_bold": [],
+     "form": "HOU lost 2 straight (at CHI, 113-107 to NYK without Sengun/VanVleet). MIL lost 4 straight by 11-33.",
+     "sentiment": "95% of ML tickets / 89% money HOU; spread 55/59 HOU.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-17-LAL-MIN",
+     "n": 13,
+     "away": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "home": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "tip_myt": "10:30",
+     "tip_iso": "2026-12-17T10:30:00+08:00",
+     "status_note": "Lakers 19-6, Timberwolves 20-7",
+     "pick": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "win_pct": 60.0,
+     "confidence": 4,
+     "dk_ml": "LAL +124 / MIN −147 (open +108/−127) → de-vig MIN 57.1%",
+     "dk_devig": {
+      "abbr": "MIN",
+      "pct": 57.1
+     },
+     "pm_ml": "MIN 58.5¢ / LAL 41.5¢ (41/42)",
+     "spread": {
+      "dk": "MIN −3.5 (open −2.5)",
+      "pm": "Timberwolves (−3.5): 49.5 / Lakers 50.5"
+     },
+     "total": {
+      "dk": "224.5 (open 223.5)",
+      "pm": "O/U 223.5: Over 51.5 · 227.5: Over 42.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 58.5,
+     "edge": 1.5,
+     "dk_pick_pct": 57.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "LAL Doncic Q (calf contusion, missed 2; Redick \"being cautious\"), Bronny OUT. MIN Edwards OUT (knee, ~Dec 21), DiVincenzo OUT, Shannon Q, Beringer Q, Clark Q; Ball returned Monday (29 pts).",
+     "injury_flags": [
+      "Doncic Q",
+      "Edwards OUT",
+      "Shannon Q, Beringer Q, Clark Q"
+     ],
+     "view": null,
+     "bet": "Avoid. Lesson change: a \"Luka OUT → MIN ML\" conditional prices out at ~+6¢, but the money runs 34 pts ahead of the tickets on LAL, which triggers the L1 hard pass (5-for-5). No MIN bet.",
+     "bet_bold": [
+      "Lesson change:"
+     ],
+     "form": "LAL 3-1 without Luka this season (111-103 over NOP, Reaves 31/10). MIN won 3 straight (at PHX, at UTA). Back-to-back meeting set (they play again Fri).",
+     "sentiment": "ML tickets 41% LAL but money 75% LAL (34 pts ahead), while the line moved toward MIN on the Luka Q. Predictem: Under 225.5.",
+     "avoid": [
+      "Avoid (game note)",
+      "Lakers-Timberwolves (Luka Q, hard-pass money split)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "1) Celtics over Wizards (83%, conf 7) · 2) Rockets over Bucks (87%, conf 6; Sengun Q) · 3) Thunder over Kings (85%, conf 5)."
+    ],
+    "underdogs": [
+     "Spurs ML at 55¢ or less (0.5u best lean, check-gated, only if Wembanyama is active): Polymarket \"Spurs vs. Raptors\", buy Spurs at ≤55¢ (max 57¢; 47.5¢ mid now, but buy only after SA files, see gate). Fair ~58%.",
+     "Clippers +3.5 (Polymarket \"Spread: Hornets (-3.5)\", Clippers 49.5¢) and Pelicans +6.5 (no 6.5 PM line; Pelicans 54.5¢ on −7.5): no-stake, ratings-only.",
+     "Grizzlies (45.5¢ on the winner market): no value after the stale-model re-weight."
+    ],
+    "avoid": [
+     "Warriors-Pacers (Curry/Green/Haliburton Q)",
+     "Lakers-Timberwolves (Luka Q, hard-pass money split)",
+     "Mavericks-Nets (Kyrie Q, Washington doubtful)",
+     "Jazz-Bulls (coin flip)",
+     "Heat-Grizzlies (stale model)",
+     "and Spurs-Raptors before SA files"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 248-124, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-47 (≈ −1.23u); Crisp real money 19-19 + 1 early exit (≈ −$23.80), cash $36.48; take-profit vs hold 0 bets."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) Celtics over Wizards (83%, conf 7) · 2) Rockets over Bucks (87%, conf 6; Sengun Q) · 3) Thunder over Kings (85%, conf 5).",
+    "underdogs": "- **Spurs ML at 55¢ or less** (0.5u best lean, check-gated, only if Wembanyama is active): Polymarket \"Spurs vs. Raptors\", buy **Spurs at ≤55¢** (max 57¢; 47.5¢ mid now, but buy only after SA files, see gate). Fair ~58%.\n- Clippers +3.5 (Polymarket \"Spread: Hornets (-3.5)\", Clippers 49.5¢) and Pelicans +6.5 (no 6.5 PM line; Pelicans 54.5¢ on −7.5): no-stake, ratings-only.\n- Grizzlies (45.5¢ on the winner market): no value after the stale-model re-weight.",
+    "avoid": "Warriors-Pacers (Curry/Green/Haliburton Q), Lakers-Timberwolves (Luka Q, hard-pass money split), Mavericks-Nets (Kyrie Q, Washington doubtful), Jazz-Bulls (coin flip), Heat-Grizzlies (stale model), and Spurs-Raptors before SA files.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 248-124, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-47 (≈ −1.23u); Crisp real money 19-19 + 1 early exit (≈ −$23.80), cash $36.48; take-profit vs hold 0 bets."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-17-SAS-TOR",
+     "team": "SAS",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "SAS ML",
+     "price": 55.0,
+     "units": 0.5,
+     "tier": null,
+     "condition": "only if Wembanyama is active",
+     "context": "Spurs ML at 55¢ or less (0.5u best lean, check-gated, only if Wembanyama is active): Polymarket \"Spurs vs",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "SAS @ TOR",
+     "polymarket": {
+      "event": "Spurs vs. Raptors",
+      "market": "Spurs vs. Raptors",
+      "outcome": "Spurs",
+      "price_raw": 47.5
+     },
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [
+    "L1 stale check (10+ pts off): MEM raw 70% → re-weighted to Jerome/Boozer-less MEM vs Giannis-era MIA, market as the floor (12-16 lesson) → MIA 53%. It would have been a \"big-edge\" MEM bet without this.",
+    "L1 hard pass (money 30+ ahead of tickets against my side): kills a Luka-out MIN conditional.",
+    "L7 (fair ≥ post-news price + 3¢): kills a Curry-active Warriors +3.5 conditional and a CLE-rest ORL conditional. The SA-Wemby conditional clears only by ~3¢, so the limit sits at the expected post-news price.",
+    "L2 / 12-01 (pre-report move vs a B2B favorite = rest pricing): no SA buy until SA files. The gate also requires the RLM to reverse (the 11-30 rule).",
+    "L6 thin OKC: raw number, confidence capped at 5. The line move toward SAC is there, but my raw margin exceeds the line, so no Kings bet.",
+    "L4: no stakes on laying points (BOS, HOU) and no soft-adjustment stacking; ratings-only dog leans (LAC, NOP) stay unstaked (2026-11-20 rule).",
+    "L2: Barrett \"inactive\" per Express-News but absent from the official report, so he's treated as available."
+   ],
+   "pm_raw_file": "raw/d1217/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -37015,7 +37862,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-16T14:58:53+08:00",
+  "fetched_at": "2026-12-16T23:45:01+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
