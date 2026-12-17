@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T14:26:16+08:00",
+ "generated_at": "2026-12-17T23:36:18+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-17",
+ "latest_preview_date": "2026-12-18",
  "latest_review_date": "2026-12-17",
  "days": [
   {
@@ -34720,6 +34720,262 @@
      "All scores and stats are from ESPN box scores, line scores, play-by-play, win probability and pickcenter, plus the AP recaps (not available for GSW-IND). Not verified: Flagg's rebound/assist split (box vs AP disagree), Barnes' diagnosis, the exact Crisp/Polymarket tip prices outside SA-TOR (I used preview mids), any Crisp price path during SA-TOR (the TP proxy uses ESPN win probability), possession counts, and the source of the $0.06 Crisp cash drift."
     ]
    }
+  },
+  {
+   "date": "2026-12-18",
+   "file": "preview-2026-12-18.md",
+   "written": "~23:30–00:30 MYT Thu Dec 17/Fri Dec 18",
+   "games": [
+    {
+     "id": "2026-12-18-POR-IND",
+     "n": 1,
+     "away": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "home": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-18T08:00:00+08:00",
+     "status_note": "Trail Blazers 15-11, Pacers 11-15",
+     "pick": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "win_pct": 52.0,
+     "confidence": 3,
+     "dk_ml": "POR −129 / IND +109 (open −112/−106) → de-vig POR 54.1%",
+     "dk_devig": {
+      "abbr": "POR",
+      "pct": 54.1
+     },
+     "pm_ml": "POR 55.5¢ / IND 44.5¢ (POR 55/56; IND ask 45)",
+     "spread": {
+      "dk": "POR −2.5 (open −1.5)",
+      "pm": "Trail Blazers (−1.5): 52.5 · (−2.5): 47.5 / Pacers 52.5"
+     },
+     "total": {
+      "dk": "227.5 (open 225.5)",
+      "pm": "O/U 227.5: Over 49.5 · 225.5: Over 54.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 44.5,
+     "edge": 7.5,
+     "dk_pick_pct": 45.9,
+     "pick_is_favorite": false,
+     "pick_is_home": true,
+     "injuries": "IND NOT YET SUBMITTED (B2B second night). Haliburton OUT per Carlisle (felt the left hamstring again, MRI in a couple of days; he also wasn't going to play the B2B back end). ESPN/AP: Sheppard OUT, Q. Jackson OUT, Furphy DTD. POR (official): Holiday DOUBTFUL (shoulder, missed 4 straight), Lillard OUT (calf; possible blood clot per Predictem/SI, unverified), Sharpe, Krejci, Yang OUT.",
+     "injury_flags": [
+      "NOT YET SUBMITTED",
+      "Haliburton OUT per Carlisle",
+      "Holiday DOUBTFUL",
+      "Lillard OUT"
+     ],
+     "view": null,
+     "bet": "Pacers ML at 45¢ (0.5u, 45–59 rule): Polymarket \"Trail Blazers vs. Pacers\", buy Pacers at ≤45¢ (max 47¢). Fair 52% (48% if Holiday plays), so both Holiday branches are at or above the price. Risk: IND's B2B filing (a Siakam/Nembhard/Zubac rest would cut fair to ~44%).",
+     "bet_bold": [
+      "Pacers ML at 45¢ (0.5u, 45–59 rule)"
+     ],
+     "form": "IND won 5 of 6 (129-106 over GSW last night, Oubre 33; won at ATL and vs DET without Haliburton). POR lost 4 straight, all by 7+ (88-102 MEM, 95-129 at DAL, 114-121 ATL, 111-120 DEN). It's 15-7 before the skid and 0-4 without Holiday (Predictem's count, unverified). H2H: no meeting yet this season; POR won 5 of the last 6 (FLM).",
+     "sentiment": "ML tickets 45% POR / 55% IND, money 48/52: balanced. Spread 49/51. Over 80% of tickets. The line moved POR −1.5 → −2.5 on the Haliburton news. SI: Blazers ML. Predictem: Pacers +1.5.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-18-DAL-PHI",
+     "n": 2,
+     "away": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "home": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-18T08:00:00+08:00",
+     "status_note": "Mavericks 15-10, 76ers 18-9",
+     "pick": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "win_pct": 66.0,
+     "confidence": 4,
+     "dk_ml": "DAL +243 / PHI −299 (open +185/−223) → de-vig PHI 72.0%",
+     "dk_devig": {
+      "abbr": "PHI",
+      "pct": 72.0
+     },
+     "pm_ml": "PHI 72.5¢ / DAL 27.5¢ (27/28)",
+     "spread": {
+      "dk": "PHI −7.5 (open −5.5)",
+      "pm": "76ers (−7.5): 52.5 / Mavericks 47.5 · (−8.5): 47.5 · (−5.5): 59.5"
+     },
+     "total": {
+      "dk": "225.5 (open 224.5)",
+      "pm": "O/U 224.5: Over 52.5 · 226.5: Over 48.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 72.5,
+     "edge": -6.5,
+     "dk_pick_pct": 72.0,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DAL NOT YET SUBMITTED (B2B). Kyrie left last night with left knee soreness (played 20 min; fractured left thumb Dec 10, playing in a splint); Dusty May \"very, very cautious\" (Sports Mole), no designation yet. P.J. Washington OUT (finger, ≥1 week), Lively OUT (foot), De Larrea, Lawal, Howard, Biberovic out/DTD (SI/Sports Mole). PHI (official): Jaylen Brown Q (hamstring, missed 8 straight, \"aiming to return\" per Nurse), Wade Q, Philon Jr. Q (illness), Hukporti OUT. Embiid, LeBron, Maxey not listed.",
+     "injury_flags": [
+      "NOT YET SUBMITTED",
+      "Kyrie",
+      "P.J. Washington OUT",
+      "Lively OUT",
+      "Jaylen Brown Q"
+     ],
+     "view": null,
+     "bet": "none. PHI at 72.5¢ is outside the 45–59 band, and the ratings are stale anyway. DAL +7.5 is a no-stake lean (no spread stakes under the new rule).",
+     "bet_bold": [],
+     "form": "PHI lost 4 straight, scoring 98, 93, 100, 101 (101-133 at ORL Monday). DAL won 3 straight (Flagg 35 in each of the last two; 124-118 at BKN last night). H2H: no meeting yet this season.",
+     "sentiment": "ML tickets 82% PHI / money 66% PHI (money behind the tickets, not against). Spread tickets 53% DAL, money 50/50. Over 80% of tickets. The line moved PHI −5.5 → −7.5. TheSpread and Sports Mole: DAL +7.5.",
+     "avoid": [
+      "Hawks-Nuggets (on my number, unexplained RLM) and Mavericks-76ers (stale model, DAL not filed, Kyrie/Brown Q)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-18-ATL-DEN",
+     "n": 3,
+     "away": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "home": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-18T10:00:00+08:00",
+     "status_note": "Hawks 15-10, Nuggets 14-10",
+     "pick": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "win_pct": 60.0,
+     "confidence": 4,
+     "dk_ml": "ATL +149 / DEN −178 (open +200/−242) → de-vig DEN 61.5%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 61.5
+     },
+     "pm_ml": "DEN 61.5¢ / ATL 38.5¢ (38/39)",
+     "spread": {
+      "dk": "DEN −4.5 (open −7.5)",
+      "pm": "Nuggets (−4.5): 49.5 / Hawks 50.5 · (−5.5): 45.5 · (−3.5): 53.5"
+     },
+     "total": {
+      "dk": "233.5 (open 232.5)",
+      "pm": "O/U 233.5: Over 49.5 · 231.5: Over 54.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 61.5,
+     "edge": -1.5,
+     "dk_pick_pct": 61.5,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ATL (official): Jalen Johnson OUT (left ankle; missed the last 2), McCollum OUT (calf), Newell, Gueye, Veesaar OUT. DEN: only Spencer Jones OUT plus G-League assignees. Jokić and Murray are not listed (DNVR: \"no other Nuggets are injured\").",
+     "injury_flags": [
+      "Jalen Johnson OUT",
+      "McCollum OUT",
+      "Jokić and Murray are not listed"
+     ],
+     "view": null,
+     "bet": "Avoid. DEN at 61.5¢ is outside the 45–59 band, and the price is on my number. If DEN drifted to ≤59¢ the edge would be only ~1¢, so I'm not listing a price-trigger conditional. Paper-total: Under 233.5 (model 228), with the caveat that DEN's last three games went way over.",
+     "bet_bold": [],
+     "form": "DEN 3-2 last 5 (120-111 at POR Tue, 137-123 at UTA; lost 117-142 to GSW). ATL 2-3 last 5, 1-1 without Johnson (121-114 at POR, 106-124 at PHX). H2H: no meeting yet this season.",
+     "sentiment": "ML tickets 81% / money 80% DEN, spread 71/67 DEN, but the line moved 3 pts toward ATL (−7.5 → −4.5; BettingPros: \"2 points in 15 minutes\"). numberFire DEN 62.2%, Dimers DEN 66.9% (likes the Nuggets ML at 62¢), Snapp ATL +4.5 / Under.",
+     "avoid": [
+      "Avoid (game note)",
+      "Hawks-Nuggets (on my number, unexplained RLM) and Mavericks-76ers (stale model, DAL not filed, Kyrie/Brown Q)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "1) 76ers over Mavericks (66%, conf 4; Kyrie/Brown Q) · 2) Nuggets over Hawks (60%, conf 4) · 3) Pacers over Trail Blazers (52%, conf 3)."
+    ],
+    "underdogs": [
+     "Pacers ML at 45¢ (0.5u, 45–59 rule): Polymarket \"Trail Blazers vs. Pacers\", buy Pacers at ≤45¢ (max 47¢). Fair ~52% (≈48% if Holiday plays).",
+     "Mavericks +7.5 (Polymarket \"Spread: 76ers (-7.5)\", Mavericks 47.5¢): no-stake lean, since spreads aren't staked under the new rule.",
+     "Hawks (38.5¢ on the winner market) and Hawks +4.5 (50.5¢): no value; my number matches the moved line."
+    ],
+    "avoid": [
+     "Hawks-Nuggets (on my number, unexplained RLM) and Mavericks-76ers (stale model, DAL not filed, Kyrie/Brown Q)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 256-129, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-47 (≈ −1.23u); Crisp real money 19-19 + 1 early exit (≈ −$23.80), cash $36.42; take-profit vs hold 0 bets; 45–59¢ rule 0-0 ($0.00)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) 76ers over Mavericks (66%, conf 4; Kyrie/Brown Q) · 2) Nuggets over Hawks (60%, conf 4) · 3) Pacers over Trail Blazers (52%, conf 3).",
+    "underdogs": "- **Pacers ML at 45¢** (0.5u, 45–59 rule): Polymarket \"Trail Blazers vs. Pacers\", buy **Pacers at ≤45¢** (max 47¢). Fair ~52% (≈48% if Holiday plays).\n- Mavericks +7.5 (Polymarket \"Spread: 76ers (-7.5)\", Mavericks 47.5¢): no-stake lean, since spreads aren't staked under the new rule.\n- Hawks (38.5¢ on the winner market) and Hawks +4.5 (50.5¢): no value; my number matches the moved line.",
+    "avoid": "Hawks-Nuggets (on my number, unexplained RLM) and Mavericks-76ers (stale model, DAL not filed, Kyrie/Brown Q).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 256-129, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-47 (≈ −1.23u); Crisp real money 19-19 + 1 early exit (≈ −$23.80), cash $36.42; take-profit vs hold 0 bets; 45–59¢ rule 0-0 ($0.00)."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-18-POR-IND",
+     "team": "IND",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "IND ML",
+     "price": 45.0,
+     "units": 0.5,
+     "tier": null,
+     "condition": null,
+     "context": "Pacers ML at 45¢ (0.5u, 45–59 rule): Polymarket \"Trail Blazers vs. Pacers\", buy Pacers at ≤45¢ (max 47¢).",
+     "sources": [
+      "game bet (bold)",
+      "summary: underdogs"
+     ],
+     "matchup": "POR @ IND",
+     "polymarket": {
+      "event": "Trail Blazers vs. Pacers",
+      "market": "Trail Blazers vs. Pacers",
+      "outcome": "Pacers",
+      "price_raw": 44.5
+     },
+     "my_pct": 52.0
+    }
+   ],
+   "lessons_applied": [
+    "45–59¢ rule (new, first slate): only IND qualifies (45¢ ask). PHI (72.5¢) and DEN (61.5¢) are out of the band, so no stake on either despite being my picks.",
+    "L1 stale check (10+ pts off): PHI raw 48% vs market 72%, re-weighted with named facts and leaning to the market → 66%. The game is out of the band anyway, so no bet.",
+    "L1 (4+ pt gaps vs the market are 40-76): IND confidence capped at 3. The hard pass isn't triggered (POR money 48% on 45% tickets).",
+    "L2 (grade the players who are left; don't trim once the group has played through it): Haliburton has played 8 of 26 games and IND won at ATL/vs DET without him, so I trim only 0.3 pts. Haliburton OUT is a coach quote, not yet an official filing.",
+    "L2 12-17 lesson (don't shade a star's play probability because of an RLM): the ATL-DEN RLM with Jokić/Murray off the report → keep them at full strength.",
+    "L4: B2B capped at 1 pt (IND, DAL); DAL +7.5 stays unstaked.",
+    "L9: no national/travel news found; recheck any game that moves 2+ pts before tip."
+   ],
+   "pm_raw_file": "raw/d1218/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -38147,7 +38403,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-17T14:26:16+08:00",
+  "fetched_at": "2026-12-17T23:36:18+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
