@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T14:26:16+08:00",
+ "generated_at": "2026-12-18T23:42:05+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-18",
+ "latest_preview_date": "2026-12-19",
  "latest_review_date": "2026-12-18",
  "days": [
   {
@@ -35038,6 +35038,132 @@
     ],
     "lessons": []
    }
+  },
+  {
+   "date": "2026-12-19",
+   "file": "preview-2026-12-19.md",
+   "written": null,
+   "games": [],
+   "summary": {
+    "top3": [
+     "1) Celtics over Jazz (85%, conf 9) · 2) Spurs over Bulls (83%, conf 8) · 3) Heat over Clippers (82%, conf 8)."
+    ],
+    "underdogs": [
+     "Pistons ML at 50.5¢ (ask 51¢) (0.5u, 45–59 rule): Polymarket \"Cavaliers vs. Pistons\", buy Pistons at ≤51¢ (max 53¢). Fair ~56% (DET #4 defense at home vs 4-8 road CLE).",
+     "Conditional — Warriors ML at 49.5¢ (0.5u, 45–59 rule): check ~07:45 MYT; buy Warriors at ≤55¢ if Stephen Curry is confirmed ACTIVE (fair ~58% vs Barnes/Kawhi-less TOR).",
+     "Conditional — Timberwolves ML at 56.5¢ (0.5u, 45–59 rule): check ~08:45 MYT; buy Timberwolves at ≤59¢ if Luka Doncic is OUT, or ≤53¢ if Luka + Kuminga both play.",
+     "Unstaked underdog watch: Nets ML at 37.5¢ (ORL missing Banchero & Franz; outside 45–59¢ band and ORL still favored)."
+    ],
+    "avoid": [
+     "OKC@CHA",
+     "NYK@WSH",
+     "UTA@BOS",
+     "ORL@BKN",
+     "LAC@MIA",
+     "HOU@MEM",
+     "PHX@MIL",
+     "SAC@NOP",
+     "CHI@SAS (all 9 predicted winners priced above 59¢, outside the 45–59¢ staking rule)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 257-131, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-48 (≈ −1.74u); Crisp real money 19-20 + 1 early exit (≈ −$28.94 summed, cash $31.29); take-profit vs hold 1 bet (TP −$5.14 vs hold −$5.14); 45–59¢ rule 0-1 (−$5.14); paper model totals 4-3."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) Celtics over Jazz (85%, conf 9) · 2) Spurs over Bulls (83%, conf 8) · 3) Heat over Clippers (82%, conf 8).",
+    "underdogs": "- **Pistons ML at 50.5¢ (ask 51¢)** (0.5u, 45–59 rule): Polymarket \"Cavaliers vs. Pistons\", buy **Pistons at ≤51¢** (max 53¢). Fair ~56% (DET #4 defense at home vs 4-8 road CLE).\n- **Conditional — Warriors ML at 49.5¢** (0.5u, 45–59 rule): check ~07:45 MYT; buy **Warriors at ≤55¢** if Stephen Curry is confirmed ACTIVE (fair ~58% vs Barnes/Kawhi-less TOR).\n- **Conditional — Timberwolves ML at 56.5¢** (0.5u, 45–59 rule): check ~08:45 MYT; buy **Timberwolves at ≤59¢** if Luka Doncic is OUT, or **≤53¢** if Luka + Kuminga both play.\n- *Unstaked underdog watch:* **Nets ML at 37.5¢** (ORL missing Banchero & Franz; outside 45–59¢ band and ORL still favored).",
+    "avoid": "OKC@CHA, NYK@WSH, UTA@BOS, ORL@BKN, LAC@MIA, HOU@MEM, PHX@MIL, SAC@NOP, CHI@SAS (all 9 predicted winners priced above 59¢, outside the 45–59¢ staking rule).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 257-131, ATS 11-21, totals 11-9, core value 3-3, small/secondary 43-48 (≈ −1.74u); Crisp real money 19-20 + 1 early exit (≈ −$28.94 summed, cash $31.29); take-profit vs hold 1 bet (TP −$5.14 vs hold −$5.14); 45–59¢ rule 0-1 (−$5.14); paper model totals 4-3."
+   },
+   "buys": [
+    {
+     "game_id": null,
+     "team": "DET",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "DET ML",
+     "price": 50.5,
+     "units": 0.5,
+     "tier": null,
+     "condition": null,
+     "context": "Pistons ML at 50.5¢ (ask 51¢) (0.5u, 45–59 rule): Polymarket \"Cavaliers vs. Pistons\", buy Pistons at ≤51¢ (ma",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": null,
+     "polymarket": null,
+     "my_pct": null
+    },
+    {
+     "game_id": null,
+     "team": "GSW",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "GSW ML",
+     "price": 49.5,
+     "units": 0.5,
+     "tier": null,
+     "condition": null,
+     "context": "Conditional — Warriors ML at 49.5¢ (0.5u, 45–59 rule): check ~07:45 MYT; buy Warriors at ≤55¢ if Stephen Curry is confirmed",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": null,
+     "polymarket": null,
+     "my_pct": null
+    },
+    {
+     "game_id": null,
+     "team": "MIN",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "MIN ML",
+     "price": 56.5,
+     "units": 0.5,
+     "tier": null,
+     "condition": null,
+     "context": "Conditional — Timberwolves ML at 56.5¢ (0.5u, 45–59 rule): check ~08:45 MYT; buy Timberwolves at ≤59¢ if Luka Doncic is OUT, or",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": null,
+     "polymarket": null,
+     "my_pct": null
+    },
+    {
+     "game_id": null,
+     "team": "BKN",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "BKN ML",
+     "price": 37.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Unstaked underdog watch: Nets ML at 37.5¢ (ORL missing Banchero & Franz; outside 45–59¢ band and ORL still favored).",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": null,
+     "polymarket": null,
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1219/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -38517,7 +38643,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-18T14:26:16+08:00",
+  "fetched_at": "2026-12-18T23:42:05+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -40888,5 +41014,10 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": []
+ "parse_warnings": [
+  "preview-2026-12-19.md: bet 'DET ML' could not be matched to a game",
+  "preview-2026-12-19.md: bet 'GSW ML' could not be matched to a game",
+  "preview-2026-12-19.md: bet 'MIN ML' could not be matched to a game",
+  "preview-2026-12-19.md: bet 'BKN ML' could not be matched to a game"
+ ]
 }
