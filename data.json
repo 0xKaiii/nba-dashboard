@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T14:29:57+08:00",
+ "generated_at": "2026-12-19T23:35:37+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-19",
+ "latest_preview_date": "2026-12-20",
  "latest_review_date": "2026-12-19",
  "days": [
   {
@@ -36112,6 +36112,343 @@
     ],
     "lessons": []
    }
+  },
+  {
+   "date": "2026-12-20",
+   "file": "preview-2026-12-20.md",
+   "written": null,
+   "games": [
+    {
+     "id": "2026-12-20-POR-CHA",
+     "n": 1,
+     "away": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "home": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-20T07:00:00+08:00",
+     "status_note": "Trail Blazers 16-11, Hornets 9-17",
+     "pick": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "win_pct": 64.0,
+     "confidence": 6,
+     "dk_ml": "POR -179 / CHA +150 → de-vig POR 61.6%",
+     "dk_devig": {
+      "abbr": "POR",
+      "pct": 61.6
+     },
+     "pm_ml": "POR 63.5¢ / CHA 36.5¢ (POR 63/64¢; CHA ask 37¢, vol $52.1k)",
+     "spread": {
+      "dk": "POR -4.5 (open -4.0)",
+      "pm": "Trail Blazers (-4.5) 50.5¢ (50/51¢, vol $1.9k)"
+     },
+     "total": {
+      "dk": "211.5 (open 209.5)",
+      "pm": "O/U 211.5: Over 51.5¢ (51/52¢, vol $1.0k)"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 63.5,
+     "edge": 0.5,
+     "dk_pick_pct": 61.6,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "POR: Damian Lillard OUT (right calf), Shaedon Sharpe OUT (right meniscus surgery), Vit Krejci OUT (left ankle fracture), Jrue Holiday Q (left shoulder strain — missed Dec 17), Yang Hansen Q (left ankle sprain). CHA (NOT YET SUBMITTED, B2B): Brandon Miller Day-to-Day (hit in head last night vs OKC, played 17m and sat the entire 2nd half; being evaluated), Kon Knueppel OUT, Coby White (missed last night, left calf).",
+     "injury_flags": [
+      "Damian Lillard OUT",
+      "Shaedon Sharpe OUT",
+      "Vit Krejci OUT",
+      "Jrue Holiday Q",
+      "Yang Hansen Q",
+      "NOT YET SUBMITTED",
+      "Brandon Miller Day-to-Day",
+      "Kon Knueppel OUT",
+      "Coby White"
+     ],
+     "view": null,
+     "bet": "Avoid. Trail Blazers ML at 63.5¢ (ask 64¢) is above the 45–59¢ staking band and fairly priced.",
+     "bet_bold": [],
+     "form": "POR 2-4 L6 (snapped 4-game skid with 108-100 win @ IND Dec 17 behind Avdija 22p, Morant 21p, Camara 18p). CHA on a 4-game win streak (@WSH, vsTOR, vsLAC by 23, vsOKC 121-109 last night behind Grayson Allen 28p, Kalkbrenner 16p, Naz Reid 14p). First meeting this season.",
+     "sentiment": "ScoresAndOdds ML 72% bets / 66% money POR, spread 61% bets / 56% money POR -4.5, total 92% bets / 91% money Over 211.5. Line ticked from POR -4 → -4.5 and total 209.5 → 211.5. ESPN BPI: POR 64.5%.",
+     "avoid": [
+      "Avoid (game note)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-20-ORL-ATL",
+     "n": 2,
+     "away": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-20T08:00:00+08:00",
+     "status_note": "Magic 14-12, Hawks 16-10",
+     "pick": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "win_pct": 65.0,
+     "confidence": 6,
+     "dk_ml": "ORL +154 / ATL -184 → de-vig ATL 62.2%",
+     "dk_devig": {
+      "abbr": "ATL",
+      "pct": 62.2
+     },
+     "pm_ml": "ORL 38.5¢ / ATL 61.5¢ (ORL 38/39¢; ATL ask 62¢, vol $44.3k)",
+     "spread": {
+      "dk": "ATL -4.5 (open -4.5)",
+      "pm": "Hawks (-4.5) 50.5¢ (50/51¢, vol $7.3k)"
+     },
+     "total": {
+      "dk": "216.5 (open 219.5, −3 pts)",
+      "pm": "O/U 217.5: Over 45.5¢ / Under 54.5¢ (vol $13.3k)"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 61.5,
+     "edge": 3.5,
+     "dk_pick_pct": 62.2,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ATL: Jalen Johnson OUT (right ankle sprain, 19.7 PPG), CJ McCollum OUT (left calf strain, 14.5 PPG), Aaron Wiggins OUT (left Achilles, 13.7 PPG), Mouhamed Gueye OUT, Asa Newell OUT, Henri Veesaar OUT, Rafael Castro Q. ORL (NOT YET SUBMITTED, B2B): Paolo Banchero OUT, Franz Wagner OUT, Jonathan Isaac OUT, Noah Penda OUT, Wendell Carter Jr. Day-to-Day (sprain, sat last night @ BKN).",
+     "injury_flags": [
+      "Jalen Johnson OUT",
+      "CJ McCollum OUT",
+      "Aaron Wiggins OUT",
+      "NOT YET SUBMITTED",
+      "Paolo Banchero OUT",
+      "Franz Wagner OUT",
+      "Jonathan Isaac OUT",
+      "Noah Penda OUT",
+      "Wendell Carter Jr. Day-to-Day"
+     ],
+     "view": null,
+     "bet": "Conditional pre-tip watch (07:45 MYT). Currently 62¢ ask (just above the 45–59¢ band). If ORL's B2B report (e.g., WCJ upgraded) nudges Hawks ML into 45–59¢ with no new ATL outs, buy 10 shares @ ≤59¢ (45–59 rule, TP @ fill + 10¢). Paper-total: Under 216.5 (sharp RLM + B2B fatigue, model ~213.5).",
+     "bet_bold": [
+      "Conditional pre-tip watch (07:45 MYT).",
+      "Hawks ML",
+      "45–59¢"
+     ],
+     "form": "ORL 4-2 L6, 12-4 on the road (vs 2-8 home), grinding out a 101-97 win @ BKN last night on Jalen Suggs's 45-point explosion (36m). ATL 3-3 L6 (16-10 overall), coming off an impressive 122-115 road win @ DEN Dec 17 without Johnson/McCollum (Nickeil Alexander-Walker 32p, Kingston Flemings 19p, Okongwu 17p, Kispert 16p). H2H: ATL won 132-125 @ ORL on Oct 21.",
+     "sentiment": "ScoresAndOdds ML 73% bets / 69% money ATL, spread 66% bets / 62% money ATL -4.5, total 86% bets / 77% money Over 216.5 — sharp reverse line movement as the total still dropped 3 points (219.5 → 216.5). ESPN BPI: ATL 67.2%.",
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-20-CHI-DAL",
+     "n": 3,
+     "away": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "home": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-20T09:00:00+08:00",
+     "status_note": "Bulls 12-15, Mavericks 15-11",
+     "pick": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "win_pct": 62.0,
+     "confidence": 5,
+     "dk_ml": "CHI +190 / DAL -229 → de-vig DAL 66.9%",
+     "dk_devig": {
+      "abbr": "DAL",
+      "pct": 66.9
+     },
+     "pm_ml": "CHI 33.5¢ / DAL 66.5¢ (CHI 33/34¢; DAL ask 67¢, vol $21.6k)",
+     "spread": {
+      "dk": "DAL -6.5 (open -6.5)",
+      "pm": "Mavericks (-6.5) 48.5¢ (48/49¢, vol $24.5k)"
+     },
+     "total": {
+      "dk": "227.5 (open 227.5)",
+      "pm": "O/U 227.5: Over 48.5¢ / Under 51.5¢ (vol $3.3k)"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 66.5,
+     "edge": -4.5,
+     "dk_pick_pct": 66.9,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DAL: Kyrie Irving OUT (left knee management, 19.4 PPG), P.J. Washington OUT (left fourth finger sprain, 14.0 PPG), Dereck Lively II OUT (right foot surgery), Jett Howard OUT, Tarik Biberovic Doubtful, Sergio de Larrea Q, Caleb Martin Available. CHI (NOT YET SUBMITTED, B2B): Noa Essengue Day-to-Day, Caleb Wilson OUT; core rotation healthy last night.",
+     "injury_flags": [
+      "Kyrie Irving OUT",
+      "P.J. Washington OUT",
+      "Dereck Lively II OUT",
+      "NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "Avoid. Mavericks ML at 66.5¢ is above the 45–59¢ band and overpriced vs our 62% estimate; Bulls ML (33.5¢) is below 45¢ and not our predicted winner.",
+     "bet_bold": [],
+     "form": "CHI 4-1 L5 (beat @ORL, HOU, UTA 131-96, and upset @SA 111-107 last night behind Norman Powell 24p, Tre Jones 15p, Okoro 14p, Giddey 13p, Jalen Smith 13p). DAL 3-2 L5 (home 9-5; beat POR by 34, MIL by 15, @BKN 124-118; lost 108-111 @ PHI Dec 17 behind Aldama 23p, Flagg 19p, Gafford 18p, Marshall 15p). First meeting this season.",
+     "sentiment": "ScoresAndOdds ML 69% bets / 53% money DAL (47% money on CHI ML on just 31% bets — +16% sharp money split toward Chicago); spread 63% bets / 66% money CHI +6.5; total 84% bets / 82% money Over 227.5. ESPN BPI: DAL 63.3%.",
+     "avoid": [
+      "Avoid (game note)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-20-LAL-DEN",
+     "n": 4,
+     "away": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "home": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-20T10:00:00+08:00",
+     "status_note": "Lakers 21-6, Nuggets 14-11",
+     "pick": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "win_pct": 59.0,
+     "confidence": 5,
+     "dk_ml": "LAL +169 / DEN -203 → de-vig DEN 64.3%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 64.3
+     },
+     "pm_ml": "LAL 35.5¢ / DEN 64.5¢ (LAL 35/36¢; DEN ask 65¢, vol $190.4k)",
+     "spread": {
+      "dk": "DEN -5.5 (open -2.5, +3 pts DEN)",
+      "pm": "Nuggets (-5.5) 48.5¢ (48/49¢, vol $3.6k); (-4.5) 53.5¢"
+     },
+     "total": {
+      "dk": "233.5 (open 231.5)",
+      "pm": "O/U 233.5: Over 51.5¢ / Under 48.5¢ (vol $9.8k)"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 64.5,
+     "edge": -5.5,
+     "dk_pick_pct": 64.3,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DEN: Rui Hachimura Q (Trade Pending, 14.0 PPG), Derrick Jones Jr. Q (Trade Pending, 10.8 PPG), Kris Dunn Q (Trade Pending, 6.1 PPG), Trevon Brazile OUT, Cam Whitmore OUT; Spencer Jones off the report (returns). LAL (NOT YET SUBMITTED, B2B): Matisse Thybulle Day-to-Day (bruise — played 6m last night), Bronny James OUT. Major pre-tip watch: Luka Doncic (37m/42p) and Austin Reaves (38m/35p) carried huge workloads in Minneapolis last night and have not yet had their B2B status cleared.",
+     "injury_flags": [
+      "Rui Hachimura Q",
+      "Derrick Jones Jr. Q",
+      "Kris Dunn Q",
+      "NOT YET SUBMITTED",
+      "Major pre-tip watch:"
+     ],
+     "view": null,
+     "bet": "Conditional pre-tip watch (09:45 MYT). Neither side is in the 45–59¢ band right now (DEN 65¢ / LAL 36¢). Wait for LAL's B2B report and DEN's trade trio status before touching this game.",
+     "bet_bold": [
+      "Conditional pre-tip watch (09:45 MYT)."
+     ],
+     "form": "LAL 21-6 (12-3 road, 5-1 L6; swept back-to-back games @ MIN 121-118 and 131-116 last night). DEN 14-11 (5-5 home, 3-3 L6; lost 115-122 vs ATL Dec 17 despite Jokic 29p & Murray 33p while shorthanded after trading Aaron Gordon & Zeke Nnaji). First meeting this season.",
+     "sentiment": "ScoresAndOdds ML 66% bets / 74% money LAL, spread 69% bets / 70% money LAL +5.5, total 80% bets / 85% money Over 233.5 — massive 3-point reverse line movement toward Denver (DEN -2.5 → -5.5), pricing in high Luka/Reaves B2B rest risk plus Denver's trade additions. ESPN BPI: LAL 52.9% (unadjusted for B2B rest); Dimers: DEN 69.9%.",
+     "avoid": [
+      "LAL @ DEN pre-report: Extreme injury/rest uncertainty on both sides (LAL B2B report unsubmitted; DEN 3 trade additions Q-Trade Pending)."
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "Hawks over Magic (65%, conf 6/10) — Rested ATL perimeter defense (Daniels/Dort/NAW) hosting a road-B2B Orlando squad that leaned on 6 players for 33–37m (and 45 from Suggs) in Brooklyn last night.",
+     "Trail Blazers over Hornets (64%, conf 6/10) — Rested road-strong Portland (9-5 away, +2.9 Net) catches Charlotte on a home B2B with Brandon Miller banged up after sitting the entire 2nd half last night.",
+     "Mavericks over Bulls (62%, conf 5/10) — Rested Dallas (9-5 home) still has enough frontcourt/wing punch (Flagg, Aldama, Gafford) to beat road-B2B Chicago, though the -6.5 price is slightly inflated without Kyrie/P.J."
+    ],
+    "underdogs": [
+     "Bulls ML @ 33.5¢ (ask 34¢ vs our 38% fair, +4.5% edge; 4-1 L5 and 47% ML money on 31% tickets against a Kyrie/P.J.-less Dallas team). Not staked under 45–59¢ rule.",
+     "Lakers ML @ 35.5¢ (ask 36¢ vs our 41% blended fair — only if Luka Doncic & Austin Reaves are both confirmed active on the pre-tip report; 21-6 overall, 12-3 road). Not staked unless pre-tip news moves our predicted winner into 45–59¢."
+    ],
+    "avoid": [
+     "All 4 games unconditionally right now: Every predicted winner is priced above 59¢ (ATL 61.5¢, POR 63.5¢, DEN 64.5¢, DAL 66.5¢) and every underdog is below 45¢ (33.5¢–38.5¢), leaving zero unconditional bets under the 45–59¢ ML-only staking rule.",
+     "LAL @ DEN pre-report: Extreme injury/rest uncertainty on both sides (LAL B2B report unsubmitted; DEN 3 trade additions Q-Trade Pending)."
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 263-137, ATS 11-21, totals 11-9, core value 3-3, small/secondary 44-49 (≈ −1.81u hold); Brier me 0.213 / DK 0.208 / PM 0.210 (400 games); Crisp real money 20-21 + 1 early exit (≈ −$29.59 hold); take-profit vs hold 3 bets (TP proxy −$3.49 vs hold −$5.79); 45–59¢ rule 1-2; paper model totals 6-6."
+    ]
+   },
+   "summary_raw": {
+    "top3": "1. **Hawks over Magic** (65%, conf 6/10) — Rested ATL perimeter defense (Daniels/Dort/NAW) hosting a road-B2B Orlando squad that leaned on 6 players for 33–37m (and 45 from Suggs) in Brooklyn last night.\n2. **Trail Blazers over Hornets** (64%, conf 6/10) — Rested road-strong Portland (9-5 away, +2.9 Net) catches Charlotte on a home B2B with Brandon Miller banged up after sitting the entire 2nd half last night.\n3. **Mavericks over Bulls** (62%, conf 5/10) — Rested Dallas (9-5 home) still has enough frontcourt/wing punch (Flagg, Aldama, Gafford) to beat road-B2B Chicago, though the -6.5 price is slightly inflated without Kyrie/P.J.",
+    "underdogs": "- **Bulls ML @ 33.5¢** (ask 34¢ vs our 38% fair, +4.5% edge; 4-1 L5 and 47% ML money on 31% tickets against a Kyrie/P.J.-less Dallas team). *Not staked under 45–59¢ rule.*\n- **Lakers ML @ 35.5¢** (ask 36¢ vs our 41% blended fair — **only if Luka Doncic & Austin Reaves are both confirmed active** on the pre-tip report; 21-6 overall, 12-3 road). *Not staked unless pre-tip news moves our predicted winner into 45–59¢.*",
+    "avoid": "- **All 4 games unconditionally right now:** Every predicted winner is priced **above 59¢** (ATL 61.5¢, POR 63.5¢, DEN 64.5¢, DAL 66.5¢) and every underdog is **below 45¢** (33.5¢–38.5¢), leaving **zero unconditional bets** under the 45–59¢ ML-only staking rule.\n- **LAL @ DEN pre-report:** Extreme injury/rest uncertainty on both sides (LAL B2B report unsubmitted; DEN 3 trade additions Q-Trade Pending).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 263-137, ATS 11-21, totals 11-9, core value 3-3, small/secondary 44-49 (≈ −1.81u hold); Brier me 0.213 / DK 0.208 / PM 0.210 (400 games); Crisp real money 20-21 + 1 early exit (≈ −$29.59 hold); take-profit vs hold 3 bets (TP proxy −$3.49 vs hold −$5.79); 45–59¢ rule 1-2; paper model totals 6-6."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-20-CHI-DAL",
+     "team": "CHI",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "CHI ML",
+     "price": 33.5,
+     "units": null,
+     "tier": null,
+     "condition": null,
+     "context": "Bulls ML @ 33.5¢ (ask 34¢ vs our 38% fair, +4.5% edge; 4-1 L5 and 47% ML money on 31% tickets against a Ky",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "CHI @ DAL",
+     "polymarket": null,
+     "my_pct": null
+    },
+    {
+     "game_id": "2026-12-20-LAL-DEN",
+     "team": "LAL",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "LAL ML",
+     "price": 35.5,
+     "units": null,
+     "tier": null,
+     "condition": "only if Luka Doncic & Austin Reaves are both confirmed active on the pre-tip report",
+     "context": "Lakers ML @ 35.5¢ (ask 36¢ vs our 41% blended fair — only if Luka Doncic & Austin Reaves are both confirmed",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "LAL @ DEN",
+     "polymarket": null,
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [],
+   "pm_raw_file": null,
+   "review": null
   }
  ],
  "season": {
@@ -39643,7 +39980,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-19T14:29:57+08:00",
+  "fetched_at": "2026-12-19T23:35:37+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
