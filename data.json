@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T14:29:51+08:00",
+ "generated_at": "2026-12-21T23:40:08+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-21",
+ "latest_preview_date": "2026-12-22",
  "latest_review_date": "2026-12-21",
  "days": [
   {
@@ -35300,6 +35300,608 @@
      "Respect recent multi-game form when a team's season rating is stale. Phoenix entered on a winning streak with Booker rolling (fourth straight 30+ game) while Memphis had just been blown out by 27 without Boozer/Jerome — even after discounting Memphis's stale +7.2 rating, weighting recent 3-game form would have trimmed MEM from 64% closer to a true coin flip."
     ]
    }
+  },
+  {
+   "date": "2026-12-22",
+   "file": "preview-2026-12-22.md",
+   "written": null,
+   "games": [
+    {
+     "id": "2026-12-22-PHI-CHA",
+     "n": 1,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-22T08:00:00+08:00",
+     "status_note": "76ers 19-9, Hornets 9-18",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "PHI −124 / CHA +104 (open −119/+100) → de-vig PHI 53.0%",
+     "dk_devig": {
+      "abbr": "PHI",
+      "pct": 53.0
+     },
+     "pm_ml": "76ers 53.5¢ / Hornets 46.5¢ (76ers 53/54, Hornets 46/47)",
+     "spread": {
+      "dk": "PHI −1.5 (open −1.5)",
+      "pm": "76ers (−1.5): 50.5 / Hornets 49.5"
+     },
+     "total": {
+      "dk": "214.5 (open 209.5)",
+      "pm": "O/U 215.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "PHI Joel Embiid OUT (left ankle sprain/bone bruise, reevaluated in a week), Ariel Hukporti OUT, Rayan Rupert Doubtful, Dominick Barlow Probable; LeBron James, Jaylen Brown, Tyrese Maxey, VJ Edgecombe all active. CHA Kon Knueppel OUT (left hamstring strain); Brandon Miller, Naz Reid, Coby White, Grayson Allen, Moussa Diabate active.",
+     "injury_flags": [
+      "Joel Embiid OUT",
+      "LeBron James, Jaylen Brown, Tyrese Maxey, VJ Edgecombe",
+      "Kon Knueppel OUT",
+      "Brandon Miller, Naz Reid, Coby White, Grayson Allen, Moussa Diabate"
+     ],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (unconditional, 0.5u). Both injury reports are officially filed and PHI ML ask is 54¢ (mid 53.5¢). 76ers vs. Hornets — 76ers — buy at ≤55¢ (10 shares ≈ $5.40–$5.50; max 57¢ w/ 2¢ allowance), plus resting take-profit limit sell 10 shares at entry + 10¢.",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (unconditional, 0.5u).",
+      "76ers vs. Hornets — 76ers — buy at ≤55¢"
+     ],
+     "form": "PHI rested (3 days off since Dec 17 W 111-108 vs DAL; 8-4 road). CHA rested (1 day off since Dec 19 L 108-119 vs POR; beat OKC 121-109 Dec 18; 7-9 home). H2H: PHI won 109-104 @ CHA Oct 31. Ratings: PHI ORtg 111.0 / DRtg 112.0 (Net −1.0, pace 100.2) vs CHA ORtg 105.5 / DRtg 112.4 (Net −6.9, pace 97.4). Model 50%-regressed: PHI 53.4% (full 63.8%).",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-NYK-CLE",
+     "n": 2,
+     "away": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "home": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-22T08:00:00+08:00",
+     "status_note": "Knicks 15-13, Cavaliers 12-17",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "NY +105 / CLE −125 (open +120/−143) → de-vig CLE 53.2%",
+     "dk_devig": {
+      "abbr": "CLE",
+      "pct": 53.2
+     },
+     "pm_ml": "Cavaliers 52.5¢ / Knicks 47.5¢ (Cavaliers 52/53, Knicks 47/48)",
+     "spread": {
+      "dk": "CLE −1.5 (open −2.5)",
+      "pm": "Cavaliers (−1.5): 50.5 / Knicks 49.5"
+     },
+     "total": {
+      "dk": "219.5 (open 219.5)",
+      "pm": "O/U 219.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "NY (submitted) Jalen Brunson OUT (left wrist soreness, 25.4 ppg), Miles McBride OUT, Jordan Clarkson OUT, Landry Shamet OUT, Mohamed Diawara OUT — backcourt completely gutted; Karl-Anthony Towns, OG Anunoby, Mikal Bridges, Josh Hart active. CLE NOT YET SUBMITTED (home B2B after beating UTAH 119-115 yesterday; Donovan Mitchell 37m, Evan Mobley 36m, James Harden 34m, Jarrett Allen 27m).",
+     "injury_flags": [
+      "Jalen Brunson OUT",
+      "Miles McBride OUT",
+      "Jordan Clarkson OUT",
+      "Landry Shamet OUT",
+      "NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (conditional, 0.5u). CLE ML ask is 53¢ (mid 52.5¢), but CLE's B2B injury report is still pending. Check ~07:45 MYT (15 min before tip): trigger = CLE files with Donovan Mitchell, James Harden, Evan Mobley, and Jarrett Allen active. If confirmed, Knicks vs. Cavaliers — Cavaliers — buy at ≤54¢ (10 shares ≈ $5.30–$5.40; max 56¢ w/ 2¢ allowance), plus resting TP sell at entry + 10¢. No pre-report entry (if Mitchell or Harden sits, fair value drops well below 53¢).",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (conditional, 0.5u).",
+      "~07:45 MYT",
+      "Donovan Mitchell, James Harden, Evan Mobley, and Jarrett Allen",
+      "Knicks vs. Cavaliers — Cavaliers — buy at ≤54¢"
+     ],
+     "form": "NY rested (2 days off since Dec 18 L 105-108 @ WSH; 8-7 road). CLE on home B2B (8-8 home). H2H: NY leads 2-1 (won 109-97 @ CLE Nov 8, lost 107-115 Nov 12, won 121-102 Nov 26). Ratings: NY ORtg 110.7 / DRtg 107.6 (Net +3.1, pace 98.7) vs CLE ORtg 112.2 / DRtg 115.2 (Net −3.0, pace 102.3). Raw model likes NY (53.8%), but losing Brunson + all three backup guards is a ~4–5 pt hit, flipping the slight edge to a healthy CLE at home.",
+     "sentiment": null,
+     "avoid": [
+      "*Knicks @ Cavaliers pre-report (CLE B2B IR pending)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-SAC-ORL",
+     "n": 3,
+     "away": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "home": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-22T08:00:00+08:00",
+     "status_note": "Kings 4-23, Magic 14-13",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "SAC +406 / ORL −537 (open +408/−540) → de-vig ORL 81.0%",
+     "dk_devig": {
+      "abbr": "ORL",
+      "pct": 81.0
+     },
+     "pm_ml": "Magic 80.5¢ / Kings 19.5¢ (Magic 80/81, Kings 19/20)",
+     "spread": {
+      "dk": "ORL −12.5 (open −10.5)",
+      "pm": "Magic (−11.5): 51.5 / Kings 48.5"
+     },
+     "total": {
+      "dk": "215.5 (open 219.5)",
+      "pm": "O/U 216.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "SAC NOT YET SUBMITTED (road B2B after losing @ MIA 107-119; Sabonis 36m, De'Andre Hunter 38m, Zach LaVine 34m). ORL (submitted) Paolo Banchero OUT, Franz Wagner OUT, Goga Bitadze OUT (season, ruptured left pec), Jonathan Isaac OUT, Noah Penda OUT; Jalen Suggs, Desmond Bane, Wendell Carter Jr., Tristan da Silva active.",
+     "injury_flags": [
+      "NOT YET SUBMITTED",
+      "Paolo Banchero OUT",
+      "Franz Wagner OUT",
+      "Goga Bitadze OUT (season, ruptured left pec)",
+      "Jonathan Isaac OUT"
+     ],
+     "view": null,
+     "bet": "Pass (80.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "SAC 4-23 (2-10 road, −12.1 Net, ORtg 104.4 / DRtg 116.4) on road B2B. ORL 14-13 (+0.6 Net, 1 day rest after L 91-99 @ ATL Dec 19). H2H: ORL won 107-100 @ SAC Nov 11. Model 50%-regressed ORL 77.0% (full 89.4%).",
+     "sentiment": null,
+     "avoid": [
+      "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-POR-BKN",
+     "n": 4,
+     "away": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "home": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-22T08:30:00+08:00",
+     "status_note": "Trail Blazers 17-11, Nets 10-18",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "POR −259 / BKN +213 (open −207/+173) → de-vig POR 69.3%",
+     "dk_devig": {
+      "abbr": "POR",
+      "pct": 69.3
+     },
+     "pm_ml": "Trail Blazers 69.5¢ / Nets 30.5¢ (Blazers 69/70, Nets 30/31)",
+     "spread": {
+      "dk": "POR −7.5 (open −5.5)",
+      "pm": "Trail Blazers (−6.5): 52.5 / Nets 47.5"
+     },
+     "total": {
+      "dk": "219.5 (open 223.5)",
+      "pm": "O/U 220.5: Over 46.5 / Under 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "POR (submitted) Damian Lillard OUT, Shaedon Sharpe OUT, Vit Krejci OUT, Jrue Holiday Questionable (left shoulder); Ja Morant (31p vs CHA), Deni Avdija, Toumani Camara, Donovan Clingan active. BKN NOT YET SUBMITTED (home B2B after beating WSH 105-102 yesterday; Julius Randle 38m, Trey Murphy III 33m).",
+     "injury_flags": [
+      "Damian Lillard OUT",
+      "Shaedon Sharpe OUT",
+      "Jrue Holiday Questionable",
+      "NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "Pass (69.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "POR 17-11 (10-5 road!, +2.9 Net, DRtg 108.4) rested off consecutive road wins @ IND and @ CHA. BKN 10-18 (3-10 home, −5.4 Net, DRtg 115.4) on B2B. First H2H meeting.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-CHI-MIA",
+     "n": 5,
+     "away": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "home": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-22T08:30:00+08:00",
+     "status_note": "Bulls 12-16, Heat 19-9",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "CHI +228 / MIA −279 (open +272/−339) → de-vig MIA 70.7%",
+     "dk_devig": {
+      "abbr": "MIA",
+      "pct": 70.7
+     },
+     "pm_ml": "Heat 70.5¢ / Bulls 29.5¢ (Heat 70/71, Bulls 29/30)",
+     "spread": {
+      "dk": "MIA −7.5 (open −9.5)",
+      "pm": "Heat (−7.5): 49.5 / Bulls 50.5"
+     },
+     "total": {
+      "dk": "235.5 (open 235.5)",
+      "pm": "O/U 234.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "CHI (submitted) Jalen Smith OUT, Caleb Wilson OUT, Noa Essengue Q, Nic Claxton Probable; Josh Giddey, Norman Powell, Matas Buzelis, Isaac Okoro active. MIA NOT YET SUBMITTED (home B2B after beating SAC 119-107; Giannis Antetokounmpo 33p/33m, Bam Adebayo 30p/34m; Andrew Wiggins sat yesterday with back spasms).",
+     "injury_flags": [
+      "NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "Pass (70.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "CHI 12-16 (6-7 road, −5.2 Net, pace 104.3) rested (1 day off after 107-128 L @ DAL; beat SA 111-107 Dec 18). MIA 19-9 (12-3 home!, +2.4 Net, ORtg 114.6, pace 103.8) on home B2B. H2H: MIA won 125-120 @ CHI Dec 15. Model 50%-regressed MIA 69.9% (full 80.1%), Total ~234.9 — dead on market.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-PHX-MIN",
+     "n": 6,
+     "away": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "home": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-22T09:00:00+08:00",
+     "status_note": "Suns 14-14, Timberwolves 20-9",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "PHX +272 / MIN −339 (open +254/−315) → de-vig MIN 74.2%",
+     "dk_devig": {
+      "abbr": "MIN",
+      "pct": 74.2
+     },
+     "pm_ml": "Timberwolves 74.5¢ / Suns 25.5¢ (Wolves 74/75, Suns 25/26)",
+     "spread": {
+      "dk": "MIN −8.5 (open −8.5)",
+      "pm": "Timberwolves (−8.5): 49.5 / Suns 50.5"
+     },
+     "total": {
+      "dk": "221.5 (open 223.5)",
+      "pm": "O/U 222.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "PHX NOT YET SUBMITTED (road B2B after winning @ MEM 105-96; Devin Booker 35p/39m, Miles Bridges 38m, Dejounte Murray 32m). MIN (submitted) Anthony Edwards OUT (right knee arthroscopy), Donte DiVincenzo OUT (Achilles), Bones Hyland Q, Terrence Shannon Jr. Q; LaMelo Ball, Rudy Gobert, Jaden McDaniels, Jonathan Kuminga, Ayo Dosunmu active.",
+     "injury_flags": [
+      "NOT YET SUBMITTED",
+      "Anthony Edwards OUT",
+      "Donte DiVincenzo OUT",
+      "LaMelo Ball, Rudy Gobert, Jaden McDaniels, Jonathan Kuminga, Ayo Dosunmu"
+     ],
+     "view": null,
+     "bet": "Pass (74.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "MIN 20-9 (+8.5 Net, elite 104.3 DRtg) well-rested (2 days off since Dec 18 L 116-131 vs LAL). PHX 14-14 (−2.0 Net) on road B2B after 2 straight road wins (@ MIL, @ MEM). H2H: MIN won 131-119 @ PHX Dec 13. Model 50%-regressed MIN 74.1% (full 86.0%) — right on market.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-MEM-NOP",
+     "n": 7,
+     "away": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "home": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-22T09:00:00+08:00",
+     "status_note": "Grizzlies 19-11, Pelicans 8-22",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "MEM −183 / NO +153 (open −150/+126) → de-vig MEM 62.1%",
+     "dk_devig": {
+      "abbr": "MEM",
+      "pct": 62.1
+     },
+     "pm_ml": "Grizzlies 61.5¢ / Pelicans 38.5¢ (Grizzlies 61/62, Pelicans 38/39)",
+     "spread": {
+      "dk": "MEM −4.5 (open −3.5)",
+      "pm": "Grizzlies (−4.5): 49.5 / Pelicans 50.5"
+     },
+     "total": {
+      "dk": "226.5 (open 229.5)",
+      "pm": "O/U 226.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "BOTH NOT YET SUBMITTED (both on B2Bs: MEM lost vs PHX 96-105 yesterday — Cedric Coward 31p/36m, Cam Spencer 36m, Keegan Murray 31m, Zach Edey 25m; NO lost vs SA 96-109 yesterday — Zion Williamson 40m, Jeremiah Fears 37m, Jalen Green 32m, Michael Porter Jr. 30m).",
+     "injury_flags": [
+      "BOTH NOT YET SUBMITTED",
+      "Zion Williamson 40m"
+     ],
+     "view": null,
+     "bet": "Pass (currently 61.5¢ mid / 62¢ ask — just above the 45–59¢ ML band, and both IRs pending).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "Both on B2Bs. MEM 19-11 (11-3 road, +7.2 Net, ORtg 115.5 / DRtg 108.3). NO 8-22 (4-13 home, −5.5 Net, DRtg 114.7). H2H: split 1-1 (NO won 135-134 @ MEM Nov 3; MEM won 142-111 @ NO Nov 14). Model 50%-regressed MEM 65.3% (full 82.5%).",
+     "sentiment": null,
+     "avoid": [
+      "Grizzlies @ Pelicans (both B2B IRs pending, 61.5¢ outside band)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-MIL-SAS",
+     "n": 8,
+     "away": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "home": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-22T09:00:00+08:00",
+     "status_note": "Bucks 5-25, Spurs 24-6",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "MIL +630 / SA −950 (open +557/−800) → de-vig SA 86.9%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 86.9
+     },
+     "pm_ml": "Spurs 87.5¢ / Bucks 12.5¢ (Spurs 87/88, Bucks 12/13)",
+     "spread": {
+      "dk": "SA −15.5 (open −15.5)",
+      "pm": "Spurs (−15.5): 48.0 / Bucks 52.0"
+     },
+     "total": {
+      "dk": "223.5 (open 226.5)",
+      "pm": "O/U 223.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "BOTH NOT YET SUBMITTED (both on B2Bs: MIL lost vs GS 101-116; SA won @ NO 109-96 — Victor Wembanyama 27p/35m, Julian Champagnie 24p, Devin Vassell 21p, Stephon Castle 16p, Dylan Harper 13p).",
+     "injury_flags": [
+      "BOTH NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "Pass (87.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "SA 24-6 (+9.4 Net, ORtg 114.6 / DRtg 105.2, 11-4 home) vs MIL 5-25 (1-13 road, −10.4 Net, DRtg 118.4). Revenge spot: MIL upset SA 132-125 in Milwaukee Dec 1. Model 50%-regressed SA 84.9% (full 95.9%).",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-IND-LAL",
+     "n": 9,
+     "away": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "home": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-22T11:00:00+08:00",
+     "status_note": "Pacers 12-16, Lakers 22-6",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "IND +311 / LAL −394 (open +317/−402) → de-vig LAL 76.6%",
+     "dk_devig": {
+      "abbr": "LAL",
+      "pct": 76.6
+     },
+     "pm_ml": "Lakers 77.5¢ / Pacers 22.5¢ (Lakers 77/78, Pacers 22/23)",
+     "spread": {
+      "dk": "LAL −9.5 (open −10.5)",
+      "pm": "Lakers (−9.5): 50.5 / Pacers 49.5"
+     },
+     "total": {
+      "dk": "229.5 (open 228.5)",
+      "pm": "O/U 229.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "IND NOT YET SUBMITTED (B2B after winning @ LAC 132-124 yesterday — zero travel, stayed in LA; Pascal Siakam 36m, Andrew Nembhard 33m, Aaron Nesmith 31m, Ivica Zubac 29m). LAL (submitted) Quentin Grimes Available, Adou Thiero Q, Matisse Thybulle Q — Luka Doncic (sat Dec 19 B2B @ DEN, now off the report!), Austin Reaves, Walker Kessler, Jake LaRavia all healthy.",
+     "injury_flags": [
+      "NOT YET SUBMITTED",
+      "Luka Doncic",
+      "Austin Reaves, Walker Kessler, Jake LaRavia"
+     ],
+     "view": null,
+     "bet": "Pass (77.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "LAL 22-6 (9-3 home, +5.4 Net, ORtg 114.9) rested off road wins @ MIN (131-116) and @ DEN (114-106). IND 12-16 (−0.7 Net) on B2B. First H2H meeting. Full model LAL 76.4% (50%-regressed 67.5%).",
+     "sentiment": null,
+     "avoid": [
+      "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-22-DEN-LAC",
+     "n": 10,
+     "away": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "home": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-22T11:30:00+08:00",
+     "status_note": "Nuggets 14-12, Clippers 5-22",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "DEN −379 / LAC +301 (open −353/+282) → de-vig DEN 76.0%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 76.0
+     },
+     "pm_ml": "Nuggets 76.5¢ / Clippers 23.5¢ (Nuggets 76/77, Clippers 23/24)",
+     "spread": {
+      "dk": "DEN −9.5 (open −8.5)",
+      "pm": "Nuggets (−9.5): 50.5 / Clippers 49.5"
+     },
+     "total": {
+      "dk": "230.5 (open 228.5)",
+      "pm": "O/U 230.5: Over 50.5 / Under 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": "DEN (submitted) only Trevon Brazile + G-League players OUT — Nikola Jokic, Jamal Murray, Cam Johnson, Rui Hachimura, Christian Braun all healthy. LAC NOT YET SUBMITTED (home B2B after losing 124-132 vs IND; Darius Garland 37m, Brandon Ingram 30m, Brook Lopez 28m).",
+     "injury_flags": [
+      "Nikola Jokic, Jamal Murray, Cam Johnson, Rui Hachimura, Christian Braun",
+      "NOT YET SUBMITTED"
+     ],
+     "view": null,
+     "bet": "Pass (76.5¢ is outside the 45–59¢ ML rule).",
+     "bet_bold": [
+      "Pass"
+     ],
+     "form": "DEN 14-12 (8-6 road, −0.4 Net) rested (1 day off after 106-114 L vs LAL Dec 19). LAC 5-22 (4-8 home, −5.8 Net) on B2B. First H2H meeting. Lesson #1 stale-rating check applied: raw 50%-regressed model is only DEN 52.5% because DEN's season Net reflects earlier injuries — with a fully healthy Jokic/Murray core vs 5-22 LAC on a B2B, we respect the market (76.0–76.5%) and avoid fading healthy elite talent.",
+     "sentiment": null,
+     "avoid": [
+      "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [],
+    "avoid": [
+     "*Knicks @ Cavaliers pre-report (CLE B2B IR pending)",
+     "Grizzlies @ Pelicans (both B2B IRs pending, 61.5¢ outside band)",
+     "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "Straight-up 273–141 (65.9%) · Brier Me 0.213 / DK 0.207 / PM 0.209 · Crisp real money 20–21 + 1 early exit (≈ −$29.59 hold; cash $30.64) · 45–59¢ rule: 1–2 (−$5.79, −36.6% ROI)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "",
+    "avoid": "**Knicks @ Cavaliers** pre-report (CLE B2B IR pending), **Grizzlies @ Pelicans** (both B2B IRs pending, 61.5¢ outside band), and heavy chalk (**MIL@SA, SAC@ORL, IND@LAL, DEN@LAC**).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "Straight-up **273–141 (65.9%)** · Brier **Me 0.213 / DK 0.207 / PM 0.209** · Crisp real money **20–21 + 1 early exit (≈ −$29.59 hold; cash $30.64)** · **45–59¢ rule: 1–2 (−$5.79, −36.6% ROI)**."
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": null,
+   "review": null
   }
  ],
  "season": {
@@ -38759,7 +39361,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-21T14:29:51+08:00",
+  "fetched_at": "2026-12-21T23:40:08+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -41130,5 +41732,26 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": []
+ "parse_warnings": [
+  "preview-2026-12-22.md game 1: pick line not parsed",
+  "preview-2026-12-22.md game 1: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 2: pick line not parsed",
+  "preview-2026-12-22.md game 2: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 3: pick line not parsed",
+  "preview-2026-12-22.md game 3: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 4: pick line not parsed",
+  "preview-2026-12-22.md game 4: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 5: pick line not parsed",
+  "preview-2026-12-22.md game 5: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 6: pick line not parsed",
+  "preview-2026-12-22.md game 6: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 7: pick line not parsed",
+  "preview-2026-12-22.md game 7: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 8: pick line not parsed",
+  "preview-2026-12-22.md game 8: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 9: pick line not parsed",
+  "preview-2026-12-22.md game 9: Polymarket winner price not parsed",
+  "preview-2026-12-22.md game 10: pick line not parsed",
+  "preview-2026-12-22.md game 10: Polymarket winner price not parsed"
+ ]
 }
