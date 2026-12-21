@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:29:13+08:00",
+ "generated_at": "2026-12-21T14:29:51+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-21",
  "latest_review_date": "2026-12-21",
@@ -35170,6 +35170,79 @@
       "how": null,
       "notes": null
      }
+    },
+    {
+     "id": "2026-12-21-IND-LAC",
+     "n": 10,
+     "away": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "home": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-21T11:00:00+08:00",
+     "status_note": "Pacers 11-16, Clippers 5-21",
+     "pick": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "win_pct": 63.0,
+     "confidence": 6,
+     "dk_ml": "IND −202 / LAC +168 (open −152/+128) → de-vig IND 64.2%",
+     "dk_devig": {
+      "abbr": "IND",
+      "pct": 64.2
+     },
+     "pm_ml": "IND 64.5¢ / LAC 35.5¢ (64/65)",
+     "spread": {
+      "dk": "IND −5.5 (open −3.5)",
+      "pm": "Pacers (−4.5): 52.0 · (−3.5): 55.5"
+     },
+     "total": {
+      "dk": "224.5 (open 224.5)",
+      "pm": "O/U 224.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 64.5,
+     "edge": -1.5,
+     "dk_pick_pct": 64.2,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "IND Tyrese Haliburton OUT (hamstring), Quenton Jackson OUT, Ben Sheppard OUT, Johnny Furphy Q, Braden Smith Q (Siakam, Zubac, Nembhard, Nesmith, Oubre active). LAC Bradley Beal OUT, Aaron Gordon OUT, Jordan Miller OUT, Brandon Ingram Q (head contusion), Isaiah Jackson Q (head contusion), Yanic Konan Niederhauser Q (Garland, Brandon Miller, Strus, Keaton Wagler active).",
+     "injury_flags": [
+      "Tyrese Haliburton OUT",
+      "Bradley Beal OUT",
+      "Aaron Gordon OUT",
+      "Brandon Ingram Q",
+      "Isaiah Jackson Q"
+     ],
+     "view": null,
+     "bet": "None (64.5¢ is above 45–59¢).",
+     "bet_bold": [],
+     "form": "IND has 2 days rest (last played Dec 17, lost 100-108 vs POR after beating GS 129-106). LAC is flying home from an East road trip (86-109 @ CHA, 106-117 @ MIA on Dec 18). Both on front end of B2B tomorrow (IND @ LAL, LAC vs DEN). H2H: First meeting this season.",
+     "sentiment": "Big 2-point move from IND −3.5 to −5.5 (ML −152 to −202) as LAC's injuries piled up. ML 79% tickets / 90% money IND; spread 68% tickets / 58% money IND −5.5; total 78% tickets / 75% money Over 224.5.",
+     "avoid": [],
+     "result": {
+      "winner": "IND",
+      "final_text": "IND 132, LAC 124",
+      "scores": {
+       "IND": 132,
+       "LAC": 124
+      },
+      "hit": true,
+      "reason": "Pacers 63%, conf 6: HIT. Spot-on calibration (63% vs 62.9% DK close / 64.5¢ PM) and Indiana covered −5.5 cleanly. No bet (64.5¢ > 59¢).",
+      "grades": [
+       "Pacers 63%, conf 6: HIT. Spot-on calibration (63% vs 62.9% DK close / 64.5¢ PM) and Indiana covered −5.5 cleanly. No bet (64.5¢ > 59¢)."
+      ],
+      "how": "---",
+      "notes": null
+     }
     }
    ],
    "summary": {
@@ -38172,7 +38245,7 @@
    },
    {
     "date": "2026-12-21",
-    "su_w": 6,
+    "su_w": 7,
     "su_l": 3,
     "units": 0.0,
     "brier": {
@@ -38210,10 +38283,10 @@
    },
    {
     "bucket": "60–69%",
-    "n": 104,
-    "hits": 61,
+    "n": 105,
+    "hits": 62,
     "avg_pred": 64.8,
-    "actual": 58.7
+    "actual": 59.0
    },
    {
     "bucket": "70–79%",
@@ -38236,7 +38309,7 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 243,
+      "w": 244,
       "l": 112
      },
      {
@@ -38256,7 +38329,7 @@
      },
      {
       "label": "Road pick",
-      "w": 107,
+      "w": 108,
       "l": 46
      }
     ]
@@ -38271,7 +38344,7 @@
      },
      {
       "label": "At/below market",
-      "w": 178,
+      "w": 179,
       "l": 68
      }
     ]
@@ -38286,23 +38359,23 @@
      },
      {
       "label": "Conf 6-10",
-      "w": 87,
+      "w": 88,
       "l": 23
      }
     ]
    }
   ],
-  "graded_games": 381,
+  "graded_games": 382,
   "glance": {
    "record": {
-    "w": 254,
+    "w": 255,
     "l": 127,
-    "n": 381,
+    "n": 382,
     "pct": 67
    },
    "streak": {
     "type": "W",
-    "len": 3
+    "len": 4
    },
    "units_total": -1.91,
    "units_days_stated": 53,
@@ -38580,10 +38653,10 @@
     }
    ],
    "last7": {
-    "w": 8,
+    "w": 9,
     "l": 3,
-    "n": 11,
-    "pct": 73,
+    "n": 12,
+    "pct": 75,
     "units": 0.0,
     "start": "2026-12-15",
     "end": "2026-12-21",
@@ -38616,9 +38689,9 @@
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 122,
+     "w": 123,
      "l": 60,
-     "n": 182,
+     "n": 183,
      "pct": 67,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
@@ -38632,9 +38705,9 @@
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 87,
+     "w": 88,
      "l": 23,
-     "n": 110,
+     "n": 111,
      "pct": 79,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
@@ -38648,9 +38721,9 @@
      "text": "Picking the underdog"
     },
     {
-     "w": 107,
+     "w": 108,
      "l": 46,
-     "n": 153,
+     "n": 154,
      "pct": 70,
      "key": "road",
      "text": "Picking the road team"
@@ -38686,7 +38759,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-21T14:29:13+08:00",
+  "fetched_at": "2026-12-21T14:29:51+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -41057,7 +41130,5 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": [
-  "2026-12-21: learnings.md daily log says SU 7-3 but graded games (review marks/scores vs preview picks) give 6-3"
- ]
+ "parse_warnings": []
 }
