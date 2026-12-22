@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T23:40:40+08:00",
+ "generated_at": "2026-12-22T14:27:23+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-22",
- "latest_review_date": "2026-12-21",
+ "latest_review_date": "2026-12-22",
  "days": [
   {
    "date": "2026-10-21",
@@ -35365,7 +35365,21 @@
      "form": "PHI rested (3 days off since Dec 17 W 111-108 vs DAL; 8-4 road). CHA rested (1 day off since Dec 19 L 108-119 vs POR; beat OKC 121-109 Dec 18; 7-9 home). H2H: PHI won 109-104 @ CHA Oct 31. Ratings: PHI ORtg 111.0 / DRtg 112.0 (Net −1.0, pace 100.2) vs CHA ORtg 105.5 / DRtg 112.4 (Net −6.9, pace 97.4). Model 50%-regressed: PHI 53.4% (full 63.8%).",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "CHA",
+      "final_text": "CHA 107, PHI 96",
+      "scores": {
+       "CHA": 107,
+       "PHI": 96
+      },
+      "hit": false,
+      "reason": "76ers 55%, conf 6: MISS. Underestimated how badly Embiid's absence exposed PHI's rebounding (54-26!) against Reid/Diabate and Charlotte's hot recent form (now 5-1 in last 6).",
+      "grades": [
+       "76ers 55%, conf 6: MISS. Underestimated how badly Embiid's absence exposed PHI's rebounding (54-26!) against Reid/Diabate and Charlotte's hot recent form (now 5-1 in last 6). My preview did flag Hornets ML (46.5¢) as the best underdog look, which proved right."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-NYK-CLE",
@@ -35431,7 +35445,21 @@
      "avoid": [
       "*Knicks @ Cavaliers pre-report (CLE B2B IR pending)"
      ],
-     "result": null
+     "result": {
+      "winner": "CLE",
+      "final_text": "CLE 107, NYK 100",
+      "scores": {
+       "CLE": 107,
+       "NYK": 100
+      },
+      "hit": true,
+      "reason": "Cavaliers 53%, conf 5: HIT. Reasoning was spot-on: once CLE's core played, New York's missing guard depth couldn't keep up and CLE covered −2.5 wire-to-wire.",
+      "grades": [
+       "Cavaliers 53%, conf 5: HIT. Reasoning was spot-on: once CLE's core played, New York's missing guard depth couldn't keep up and CLE covered −2.5 wire-to-wire."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-SAC-ORL",
@@ -35494,7 +35522,21 @@
      "avoid": [
       "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
      ],
-     "result": null
+     "result": {
+      "winner": "ORL",
+      "final_text": "ORL 136, SAC 103",
+      "scores": {
+       "ORL": 136,
+       "SAC": 103
+      },
+      "hit": true,
+      "reason": "Magic 79%, conf 8: HIT. Clean read (79% vs 80.5% close/PM) and ORL crushed −11.5. Heavy chalk pass right.",
+      "grades": [
+       "Magic 79%, conf 8: HIT. Clean read (79% vs 80.5% close/PM) and ORL crushed −11.5. Heavy chalk pass right."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-POR-BKN",
@@ -35554,7 +35596,21 @@
      "form": "POR 17-11 (10-5 road!, +2.9 Net, DRtg 108.4) rested off consecutive road wins @ IND and @ CHA. BKN 10-18 (3-10 home, −5.4 Net, DRtg 115.4) on B2B. First H2H meeting.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "BKN",
+      "final_text": "BKN 112, POR 95",
+      "scores": {
+       "BKN": 112,
+       "POR": 95
+      },
+      "hit": false,
+      "reason": "Trail Blazers 68%, conf 7: MISS. Biggest Brier hit of the night for the market too (DK closed 75.0% POR!), so our 68% actually saved −0.100 Brier vs DK close.",
+      "grades": [
+       "Trail Blazers 68%, conf 7: MISS. Biggest Brier hit of the night for the market too (DK closed 75.0% POR!), so our 68% actually saved −0.100 Brier vs DK close. Late Morant scratch plus an extreme shooting/FT variance swing (POR 23% 3P / 52% FT vs BKN 43% 3P / 91% FT). No bet (69.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-CHI-MIA",
@@ -35611,7 +35667,21 @@
      "form": "CHI 12-16 (6-7 road, −5.2 Net, pace 104.3) rested (1 day off after 107-128 L @ DAL; beat SA 111-107 Dec 18). MIA 19-9 (12-3 home!, +2.4 Net, ORtg 114.6, pace 103.8) on home B2B. H2H: MIA won 125-120 @ CHI Dec 15. Model 50%-regressed MIA 69.9% (full 80.1%), Total ~234.9 — dead on market.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "MIA",
+      "final_text": "MIA 128, CHI 122",
+      "scores": {
+       "MIA": 128,
+       "CHI": 122
+      },
+      "hit": true,
+      "reason": "Heat 69%, conf 7: HIT. Nailed both the winner and the margin call (\"B2B keeps the margin tighter than −9.5\"; my estimate was MIA by ~6.5, actual 6, CHI covered +7.5). No bet (70.5¢ > 59¢).",
+      "grades": [
+       "Heat 69%, conf 7: HIT. Nailed both the winner and the margin call (\"B2B keeps the margin tighter than −9.5\"; my estimate was MIA by ~6.5, actual 6, CHI covered +7.5). No bet (70.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-PHX-MIN",
@@ -35671,7 +35741,21 @@
      "form": "MIN 20-9 (+8.5 Net, elite 104.3 DRtg) well-rested (2 days off since Dec 18 L 116-131 vs LAL). PHX 14-14 (−2.0 Net) on road B2B after 2 straight road wins (@ MIL, @ MEM). H2H: MIN won 131-119 @ PHX Dec 13. Model 50%-regressed MIN 74.1% (full 86.0%) — right on market.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "PHX",
+      "final_text": "PHX 119, MIN 113",
+      "scores": {
+       "PHX": 119,
+       "MIN": 113
+      },
+      "hit": false,
+      "reason": "Timberwolves 73%, conf 8: MISS. Well-calibrated to the market (73% vs 72.6% DK close / 74.5¢ PM) and MIN blew a 92.5% WP lead at 4:18 Q4, so mostly late-game execution/FT variance — though Phoenix's 5-game surge and Booker's foul-drawing…",
+      "grades": [
+       "Timberwolves 73%, conf 8: MISS. Well-calibrated to the market (73% vs 72.6% DK close / 74.5¢ PM) and MIN blew a 92.5% WP lead at 4:18 Q4, so mostly late-game execution/FT variance — though Phoenix's 5-game surge and Booker's foul-drawing were underweighted against an Edwards-less Wolves squad. No bet (74.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-MEM-NOP",
@@ -35731,7 +35815,21 @@
      "avoid": [
       "Grizzlies @ Pelicans (both B2B IRs pending, 61.5¢ outside band)"
      ],
-     "result": null
+     "result": {
+      "winner": "MEM",
+      "final_text": "MEM 102, NOP 90",
+      "scores": {
+       "MEM": 102,
+       "NOP": 90
+      },
+      "hit": true,
+      "reason": "Grizzlies 64%, conf 7: HIT. Great read — my B2B fatigue call on Zion and net-rating gap beat both DK close (60.3%) and PM (61.5%) on Brier, and MEM covered −3.5 easily. Pass was right under the 45–59¢ rule (61.5¢ > 59¢).",
+      "grades": [
+       "Grizzlies 64%, conf 7: HIT. Great read — my B2B fatigue call on Zion and net-rating gap beat both DK close (60.3%) and PM (61.5%) on Brier, and MEM covered −3.5 easily. Pass was right under the 45–59¢ rule (61.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-MIL-SAS",
@@ -35788,7 +35886,21 @@
      "form": "SA 24-6 (+9.4 Net, ORtg 114.6 / DRtg 105.2, 11-4 home) vs MIL 5-25 (1-13 road, −10.4 Net, DRtg 118.4). Revenge spot: MIL upset SA 132-125 in Milwaukee Dec 1. Model 50%-regressed SA 84.9% (full 95.9%).",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "SAS",
+      "final_text": "SAS 118, MIL 103",
+      "scores": {
+       "SAS": 118,
+       "MIL": 103
+      },
+      "hit": true,
+      "reason": "Spurs 86%, conf 9: HIT. Even without Wembanyama, San Antonio's depth blew out Milwaukee's 5-26 skeleton crew and covered −12.5. Heavy chalk pass right.",
+      "grades": [
+       "Spurs 86%, conf 9: HIT. Even without Wembanyama, San Antonio's depth blew out Milwaukee's 5-26 skeleton crew and covered −12.5. Heavy chalk pass right."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-IND-LAL",
@@ -35849,7 +35961,21 @@
      "avoid": [
       "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
      ],
-     "result": null
+     "result": {
+      "winner": "LAL",
+      "final_text": "LAL 109, IND 108",
+      "scores": {
+       "LAL": 109,
+       "IND": 108
+      },
+      "hit": true,
+      "reason": "Lakers 76%, conf 8: HIT (lucky on margin). Right side and well-calibrated (76% vs 77.1% close), but LAL shot 11-39 from three (28%) and needed a scoreless final 1:38 to survive by 1; IND +10.5 covered easily. Heavy chalk pass right.",
+      "grades": [
+       "Lakers 76%, conf 8: HIT (lucky on margin). Right side and well-calibrated (76% vs 77.1% close), but LAL shot 11-39 from three (28%) and needed a scoreless final 1:38 to survive by 1; IND +10.5 covered easily. Heavy chalk pass right."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-22-DEN-LAC",
@@ -35909,7 +36035,21 @@
      "avoid": [
       "and heavy chalk (MIL@SA, SAC@ORL, IND@LAL, DEN@LAC)"
      ],
-     "result": null
+     "result": {
+      "winner": "DEN",
+      "final_text": "DEN 126, LAC 88",
+      "scores": {
+       "DEN": 126,
+       "LAC": 88
+      },
+      "hit": true,
+      "reason": "Nuggets 73%, conf 8: HIT. Applying the Lesson #1 stale-rating check (ignoring DEN's injury-skewed −0.4 season Net) worked cleanly, and DEN blew out −10.5. Heavy chalk pass right.",
+      "grades": [
+       "Nuggets 73%, conf 8: HIT. Applying the Lesson #1 stale-rating check (ignoring DEN's injury-skewed −0.4 season Net) worked cleanly, and DEN blew out −10.5. Heavy chalk pass right."
+      ],
+      "how": "---",
+      "notes": null
+     }
     }
    ],
    "summary": {
@@ -35941,18 +36081,43 @@
    "buys": [],
    "lessons_applied": [],
    "pm_raw_file": null,
-   "review": null
+   "review": {
+    "file": "review-2026-12-22.md",
+    "brier": {
+     "me": 0.194,
+     "dk": 0.004,
+     "pm": 0.004
+    },
+    "units": 0.0,
+    "units_text": "",
+    "day_summary": [
+     "Straight-up: 7–3 (season: 280–144, 66.0%, 424 games)",
+     "Spreads (staked): 0–0 (season: 11–21; closing favorites 5–5 ATS)",
+     "Totals (staked): 0–0 (season: 11–9; Unders 7–3 vs close)",
+     "Value picks (staked): 0–0 (season: Core 3–3, Small/secondary 44–49)",
+     "Units: 0.00u (0 bets staked)",
+     "Crisp real money: $0.00 (season: 20–21 + 1 early exit, ≈ −$29.59; @HamChoi cash $30.64)",
+     "45–59¢ rule: 0–0 today (running: 1–2, −$5.79, −36.6% ROI)",
+     "Take-profit vs hold: 0 bets today (running: 3 bets, 0 TP fills; actual −$5.79 vs hold −$5.79)",
+     "Brier: Me 0.194 / DK 0.198 / Polymarket 0.195 (cumulative 424 games: Me 0.213 / DK 0.207 / Polymarket 0.209)"
+    ],
+    "lessons": [
+     "Resolve the @HamChoi Crisp login mismatch immediately. Two consecutive slates have now had 0 bets placed because the default Chrome profile remains on @Jamie ($0.01) — blocking both yesterday's Hawks ML and tonight's 76ers ML (and both counterfactuals would have hit the +10¢ TP proxy in-game before losing at resolution).",
+     "Don't ignore rebounding holes when a star center sits against a hot team. Without Embiid, Philadelphia was outrebounded 54-26 by Charlotte (Naz Reid 16r) while CHA won its 5th in 6 games — factor frontcourt rebounding gaps more heavily into Embiid-less PHI games.",
+     "Keep respecting the 2¢ price cap and B2B-fatigue reads. Skipping Cavaliers ML at 57¢ (vs 54¢ limit) followed the 11-24 rule cleanly, and targeting heavy-minute B2B legs (Zion played 40m yesterday, then managed just 8p on 2-5 FG today) continues to outperform the closing line."
+    ]
+   }
   }
  ],
  "season": {
   "record_table": [
    {
     "category": "Straight-up winners",
-    "record": "273-141",
-    "w": 273,
-    "l": 141,
+    "record": "280-144",
+    "w": 280,
+    "l": 144,
     "units": null,
-    "notes": "Sum of the daily log (65.9%, 414 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1 (12-17..20 restored from chat log after box rollback) + 12-21 7-3"
+    "notes": "Sum of the daily log (66.0%, 424 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1 + 12-21 7-3 + 12-22 7-3"
    },
    {
     "category": "Spread picks",
@@ -35960,7 +36125,7 @@
     "w": 11,
     "l": 21,
     "units": null,
-    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..21: 0 ATS stakes)"
+    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..22: 0 ATS stakes)"
    },
    {
     "category": "Totals",
@@ -35968,7 +36133,7 @@
     "w": 11,
     "l": 9,
     "units": null,
-    "notes": "Staked/explicit totals only (last staked 11-09; 12-21 all passed, Unders 7-3 vs close)"
+    "notes": "Staked/explicit totals only (last staked 11-09; 12-22 all passed, Unders 7-3 vs close)"
    },
    {
     "category": "Core value picks",
@@ -35984,7 +36149,7 @@
     "w": 44,
     "l": 49,
     "units": -1.81,
-    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20 0.00u; 12-21 0.00u, 0 bets)"
+    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..22 0.00u, 0 bets)"
    },
    {
     "category": "Crisp real money",
@@ -35992,7 +36157,7 @@
     "w": 20,
     "l": 21,
     "units": null,
-    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38, day −$0.65; 12-20 $0.00; 12-21 $0.00, 0 bets — Nets skipped AD played, Hawks blocked by @Jamie login)"
+    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38, day −$0.65; 12-20 $0.00; 12-21 $0.00; 12-22 $0.00, 0 bets — 76ers blocked by @Jamie login, Cavaliers skipped on price 57¢ > 56¢ max + @Jamie login)"
    },
    {
     "category": "45–59¢ rule",
@@ -36000,7 +36165,7 @@
     "w": 1,
     "l": 2,
     "units": null,
-    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21: 0 bets, 1 skipped by rule, 1 blocked by @Jamie login)"
+    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21 & 12-22: 0 bets — @Jamie login blocker on both slates + 12-22 CLE 57¢ price skip)"
    },
    {
     "category": "Take-profit vs hold",
@@ -36008,15 +36173,15 @@
     "w": null,
     "l": null,
     "units": null,
-    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed on Crisp; 12-21: 0 bets; counterfactual ATL 50¢ hit 67.4% WP in Q3 so 60¢ TP proxy would have hit vs −$5.18 hold L)"
+    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed on Crisp; 12-22: 0 bets; counterfactual PHI 54¢ peaked 83.7% WP in Q1 so 64¢ TP proxy would have hit ~+$1.00 vs −$5.40 hold L)"
    }
   ],
   "brier": {
    "me": 0.213,
    "dk": 0.207,
    "pm": 0.209,
-   "games": 414,
-   "notes": "Cumulative, 414 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-21: me 0.197 / DK 0.186 / PM 0.184, 10 games; trailed on OKC@ATL 55% vs 50.4% and GS@MIL 62% vs 73.2% close after Curry cleared)"
+   "games": 424,
+   "notes": "Cumulative, 424 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-22: me 0.194 / DK 0.198 / PM 0.195, 10 games — beat both DK close and PM, led by POR@BKN 68% vs 75.0% close and MEM@NO 64% vs 60.3%)"
   }
  },
  "lessons": [
@@ -37222,6 +37387,18 @@
     0,
     0
    ],
+   "core_value": null,
+   "small_value": null
+  },
+  {
+   "date": "2026-12-22",
+   "text": "SU 7-3 (CLE ✅ 107-100 over NY, Merrill 26p 8-13 3P, wire-to-wire; ORL ✅ 136-103 over SAC, Bane 30p/Suggs 22p-11a; MIA ✅ 128-122 over CHI, Giannis/Bam 24p each, Klay 3,000th 3P; MEM ✅ 102-90 at NO, Zion held to 8p on B2B; SA ✅ 118-103 over MIL without Wemby, Harper 30p/Castle 25p; LAL ✅ 109-108 over IND, Doncic 39p/Kessler 17p-20r, scoreless final 1:38; DEN ✅ 126-88 at LAC, Hachimura 23p/Jokic 13-8-12; misses: PHI ❌ 96-107 at CHA, outrebounded 54-26 without Embiid, Allen 22p/Reid 17p-16r; POR ❌ 95-112 at BKN, Morant ruled OUT, POR 23% 3P/52% FT; MIN ❌ 113-119 vs PHX, blew 109-103 lead at 4:18 Q4, Booker 40p on 17-18 FT, PHX 33-36 FT). ATS/Totals staked: 0-0 (closing favs 5-5 ATS, Unders 7-3 vs close). Value picks: 0-0 (0.00u). Crisp: $0.00 (0 bets — 76ers ML 54¢ uncond. blocked by @Jamie $0.01 login [counterfactual −$5.40 hold / ~+$1.00 TP@64¢ proxy after 83.7% Q1 WP]; Cavaliers ML cond. trigger met but skipped on price 57¢ > 56¢ max + @Jamie login); cash $30.64. Brier: me 0.194 / DK 0.198 / PM 0.195 (beat both). Lessons: resolve @HamChoi login blocker immediately; weight rebounding holes without Embiid; keep honoring the 2¢ price cap and B2B-fatigue reads. Full review: review-2026-12-22.md.",
+   "su": [
+    7,
+    3
+   ],
+   "ats": null,
+   "totals": null,
    "core_value": null,
    "small_value": null
   }
@@ -38913,36 +39090,59 @@
      "core_value": null,
      "small_value": null
     }
+   },
+   {
+    "date": "2026-12-22",
+    "su_w": 7,
+    "su_l": 3,
+    "units": 0.0,
+    "brier": {
+     "me": 0.194,
+     "dk": 0.004,
+     "pm": 0.004
+    },
+    "log": {
+     "date": "2026-12-22",
+     "text": "SU 7-3 (CLE ✅ 107-100 over NY, Merrill 26p 8-13 3P, wire-to-wire; ORL ✅ 136-103 over SAC, Bane 30p/Suggs 22p-11a; MIA ✅ 128-122 over CHI, Giannis/Bam 24p each, Klay 3,000th 3P; MEM ✅ 102-90 at NO, Zion held to 8p on B2B; SA ✅ 118-103 over MIL without Wemby, Harper 30p/Castle 25p; LAL ✅ 109-108 over IND, Doncic 39p/Kessler 17p-20r, scoreless final 1:38; DEN ✅ 126-88 at LAC, Hachimura 23p/Jokic 13-8-12; misses: PHI ❌ 96-107 at CHA, outrebounded 54-26 without Embiid, Allen 22p/Reid 17p-16r; POR ❌ 95-112 at BKN, Morant ruled OUT, POR 23% 3P/52% FT; MIN ❌ 113-119 vs PHX, blew 109-103 lead at 4:18 Q4, Booker 40p on 17-18 FT, PHX 33-36 FT). ATS/Totals staked: 0-0 (closing favs 5-5 ATS, Unders 7-3 vs close). Value picks: 0-0 (0.00u). Crisp: $0.00 (0 bets — 76ers ML 54¢ uncond. blocked by @Jamie $0.01 login [counterfactual −$5.40 hold / ~+$1.00 TP@64¢ proxy after 83.7% Q1 WP]; Cavaliers ML cond. trigger met but skipped on price 57¢ > 56¢ max + @Jamie login); cash $30.64. Brier: me 0.194 / DK 0.198 / PM 0.195 (beat both). Lessons: resolve @HamChoi login blocker immediately; weight rebounding holes without Embiid; keep honoring the 2¢ price cap and B2B-fatigue reads. Full review: review-2026-12-22.md.",
+     "su": [
+      7,
+      3
+     ],
+     "ats": null,
+     "totals": null,
+     "core_value": null,
+     "small_value": null
+    }
    }
   ],
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 143,
-    "hits": 85,
+    "n": 145,
+    "hits": 86,
     "avg_pred": 54.6,
-    "actual": 59.4
+    "actual": 59.3
    },
    {
     "bucket": "60–69%",
-    "n": 105,
-    "hits": 62,
+    "n": 108,
+    "hits": 64,
     "avg_pred": 64.8,
-    "actual": 59.0
+    "actual": 59.3
    },
    {
     "bucket": "70–79%",
-    "n": 91,
-    "hits": 70,
+    "n": 95,
+    "hits": 73,
     "avg_pred": 73.8,
-    "actual": 76.9
+    "actual": 76.8
    },
    {
     "bucket": "80%+",
-    "n": 43,
-    "hits": 38,
-    "avg_pred": 84.0,
-    "actual": 88.4
+    "n": 44,
+    "hits": 39,
+    "avg_pred": 84.1,
+    "actual": 88.6
    }
   ],
   "splits": [
@@ -38951,8 +39151,8 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 244,
-      "l": 112
+      "w": 251,
+      "l": 115
      },
      {
       "label": "Picked underdog",
@@ -38966,13 +39166,13 @@
     "groups": [
      {
       "label": "Home pick",
-      "w": 147,
-      "l": 81
+      "w": 152,
+      "l": 82
      },
      {
       "label": "Road pick",
-      "w": 108,
-      "l": 46
+      "w": 110,
+      "l": 48
      }
     ]
    },
@@ -38981,13 +39181,13 @@
     "groups": [
      {
       "label": "I was above market",
-      "w": 76,
-      "l": 59
+      "w": 78,
+      "l": 60
      },
      {
       "label": "At/below market",
-      "w": 179,
-      "l": 68
+      "w": 184,
+      "l": 70
      }
     ]
    },
@@ -38996,23 +39196,23 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 167,
+      "w": 168,
       "l": 104
      },
      {
       "label": "Conf 6-10",
-      "w": 88,
-      "l": 23
+      "w": 94,
+      "l": 26
      }
     ]
    }
   ],
-  "graded_games": 382,
+  "graded_games": 392,
   "glance": {
    "record": {
-    "w": 255,
-    "l": 127,
-    "n": 382,
+    "w": 262,
+    "l": 130,
+    "n": 392,
     "pct": 67
    },
    "streak": {
@@ -39020,8 +39220,8 @@
     "len": 4
    },
    "units_total": -1.91,
-   "units_days_stated": 53,
-   "units_days_total": 54,
+   "units_days_stated": 54,
+   "units_days_total": 55,
    "units_series": [
     {
      "date": "2026-10-21",
@@ -39292,32 +39492,37 @@
      "date": "2026-12-21",
      "units": 0.0,
      "cum": -1.91
+    },
+    {
+     "date": "2026-12-22",
+     "units": 0.0,
+     "cum": -1.91
     }
    ],
    "last7": {
-    "w": 9,
-    "l": 3,
-    "n": 12,
-    "pct": 75,
+    "w": 16,
+    "l": 6,
+    "n": 22,
+    "pct": 73,
     "units": 0.0,
-    "start": "2026-12-15",
-    "end": "2026-12-21",
-    "days": 2,
-    "units_days": 2
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "days": 3,
+    "units_days": 3
    },
    "insights": [
     {
-     "w": 108,
-     "l": 26,
-     "n": 134,
+     "w": 112,
+     "l": 27,
+     "n": 139,
      "pct": 81,
      "key": "big_fav",
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 85,
-     "l": 58,
-     "n": 143,
+     "w": 86,
+     "l": 59,
+     "n": 145,
      "pct": 59,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
@@ -39331,26 +39536,26 @@
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 123,
-     "l": 60,
-     "n": 183,
+     "w": 129,
+     "l": 63,
+     "n": 192,
      "pct": 67,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
     },
     {
-     "w": 102,
+     "w": 103,
      "l": 38,
-     "n": 140,
+     "n": 141,
      "pct": 73,
      "key": "disagree_down",
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 88,
-     "l": 23,
-     "n": 111,
-     "pct": 79,
+     "w": 94,
+     "l": 26,
+     "n": 120,
+     "pct": 78,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
     },
@@ -39363,9 +39568,9 @@
      "text": "Picking the underdog"
     },
     {
-     "w": 108,
-     "l": 46,
-     "n": 154,
+     "w": 110,
+     "l": 48,
+     "n": 158,
      "pct": 70,
      "key": "road",
      "text": "Picking the road team"
@@ -39386,22 +39591,22 @@
      "w": 44,
      "l": 49,
      "units": -1.81,
-     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20 0.00u; 12-21 0.00u, 0 bets)"
+     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..22 0.00u, 0 bets)"
     }
    ],
    "brier": {
     "me": 0.213,
     "dk": 0.207,
     "pm": 0.209,
-    "games": 414,
-    "notes": "Cumulative, 414 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-21: me 0.197 / DK 0.186 / PM 0.184, 10 games; trailed on OKC@ATL 55% vs 50.4% and GS@MIL 62% vs 73.2% close after Curry cleared)"
+    "games": 424,
+    "notes": "Cumulative, 424 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-22: me 0.194 / DK 0.198 / PM 0.195, 10 games — beat both DK close and PM, led by POR@BKN 68% vs 75.0% close and MEM@NO 64% vs 60.3%)"
    }
   }
  },
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-21T23:40:40+08:00",
+  "fetched_at": "2026-12-22T14:27:23+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
