@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T14:27:23+08:00",
+ "generated_at": "2026-12-22T23:40:40+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-22",
+ "latest_preview_date": "2026-12-23",
  "latest_review_date": "2026-12-22",
  "days": [
   {
@@ -36107,6 +36107,263 @@
      "Keep respecting the 2¢ price cap and B2B-fatigue reads. Skipping Cavaliers ML at 57¢ (vs 54¢ limit) followed the 11-24 rule cleanly, and targeting heavy-minute B2B legs (Zion played 40m yesterday, then managed just 8p on 2-5 FG today) continues to outperform the closing line."
     ]
    }
+  },
+  {
+   "date": "2026-12-23",
+   "file": "preview-2026-12-23.md",
+   "written": null,
+   "games": [
+    {
+     "id": "2026-12-23-TOR-WSH",
+     "n": 1,
+     "away": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "home": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-23T08:00:00+08:00",
+     "status_note": "Raptors 12-16, Wizards 10-19",
+     "pick": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "win_pct": 54.0,
+     "confidence": 5,
+     "dk_ml": "TOR −101 / WSH −117 (open −114/−104) → de-vig WSH 51.8%",
+     "dk_devig": {
+      "abbr": "WSH",
+      "pct": 51.8
+     },
+     "pm_ml": "WSH 51.5¢ / TOR 48.5¢ (WSH 51/52, TOR 48/49)",
+     "spread": {
+      "dk": "WSH −1.5 (open TOR −1.5)",
+      "pm": "Wizards (−1.5): 48.5 / Raptors 51.5"
+     },
+     "total": {
+      "dk": "221.5 (open 218.5)",
+      "pm": "O/U 221.5: Over 51.5 / Under 48.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 51.5,
+     "edge": 2.5,
+     "dk_pick_pct": 51.8,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "- TOR: Scottie Barnes OUT (right knee strain), Kawhi Leonard OUT (left knee surgery), Trayce Jackson-Davis OUT (left ankle sprain), Jaden Bradley OUT (G League), Jakob Poeltl QUESTIONABLE (right oblique strain — played 15m vs GS Dec 19, sat vs HOU Dec 20). Active core: RJ Barrett, Immanuel Quickley, Collin Murray-Boyles, Jamal Shead, Allen Graves.",
+     "injury_flags": [
+      "TOR:",
+      "Scottie Barnes OUT",
+      "Kawhi Leonard OUT",
+      "Trayce Jackson-Davis OUT",
+      "Jakob Poeltl QUESTIONABLE"
+     ],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (conditional, 0.5u). Wizards ML ask is 52¢ (mid 51.5¢), inside 45–59¢, but Jakob Poeltl is Questionable (and season ratings are stale by 15+ pts). Check ~07:45 MYT (15 min before tip): trigger = Jakob Poeltl confirmed OUT AND Anthony Davis + Trae Young + Alex Sarr active (leaving TOR with zero healthy NBA centers). If confirmed, Raptors vs. Wizards — Wizards — buy at ≤53¢ (10 shares ≈ $5.20–$5.30; max 55¢ w/ 2¢ allowance), plus resting take-profit limit sell 10 shares at entry + 10¢ (63¢). Skip if Poeltl plays (fair value drops to ~52%, no real edge over 52¢ ask). No pre-report entry.",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (conditional, 0.5u).",
+      "Jakob Poeltl is Questionable",
+      "~07:45 MYT",
+      "Jakob Poeltl confirmed OUT",
+      "Anthony Davis + Trae Young + Alex Sarr active",
+      "Raptors vs. Wizards — Wizards — buy at ≤53¢"
+     ],
+     "form": "Both teams have 1 day of rest (last played Dec 20 ET). TOR (5-8 road; ORtg 115.6 / DRtg 115.2 / Net +0.4 / Pace 96.4; L10 5-5, −1.1) enters on a 2-game home win streak (115-112 vs GS, 108-106 vs HOU). WSH (5-8 home; ORtg 110.9 / DRtg 117.4 / Net −6.5 / Pace 97.4; L10 3-7, −7.9) just got Anthony Davis back on Dec 20 @ BKN (35m, 23p/9r/3a in a 102-105 loss) after beating NY 108-105 on Dec 19. H2H: Series tied 1-1 (TOR won 112-102 Oct 23; WSH won 103-99 Nov 19).",
+     "sentiment": null,
+     "avoid": [
+      "*Mavericks @ Warriors (until 11:15 MYT injury confirmation — 5 GSW players Q including Curry) and Raptors @ Wizards (until 07:45 MYT Poeltl confirmation)."
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-23-DET-OKC",
+     "n": 2,
+     "away": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "home": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-23T09:00:00+08:00",
+     "status_note": "Pistons 16-12, Thunder 15-13",
+     "pick": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "win_pct": 55.0,
+     "confidence": 6,
+     "dk_ml": "DET +103 / OKC −122 (open +111/−131) → de-vig OKC 52.7%",
+     "dk_devig": {
+      "abbr": "OKC",
+      "pct": 52.7
+     },
+     "pm_ml": "OKC 53.5¢ / DET 46.5¢ (OKC 53/54, DET 46/47)",
+     "spread": {
+      "dk": "OKC −1.5 (open OKC −2.5)",
+      "pm": "Thunder (−1.5): 50.5 / Pistons 49.5"
+     },
+     "total": {
+      "dk": "219.5 (open 217.5)",
+      "pm": "O/U 219.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 53.5,
+     "edge": 1.5,
+     "dk_pick_pct": 52.7,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "- DET: Cade Cunningham OUT (right knee tendinopathy), Jalen Duren OUT (right hamstring injury management), Taurean Prince OUT (knee), Isaac Jones OUT, Ugonna Onyenso OUT. Zero Questionable players. Active core: Ausar Thompson, John Collins, Daniss Jenkins (23p @ BOS), Duncan Robinson, Isaiah Joe, Ronald Holland II, Paul Reed.",
+     "injury_flags": [
+      "DET:",
+      "Cade Cunningham OUT",
+      "Jalen Duren OUT",
+      "Zero Questionable players."
+     ],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (unconditional, 0.5u). All stars and starters are officially resolved, season ratings match the market, and OKC ML ask is 54¢ (mid 53.5¢). Pistons vs. Thunder — Thunder — buy at ≤54¢ (10 shares ≈ $5.40; max 56¢ w/ 2¢ allowance), plus resting take-profit limit sell 10 shares at entry + 10¢ (64¢).",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (unconditional, 0.5u).",
+      "Pistons vs. Thunder — Thunder — buy at ≤54¢"
+     ],
+     "form": "Both teams have 1 day of rest (last played Dec 20 ET). DET (9-5 road; ORtg 114.6 / DRtg 110.8 / Net +3.8 / Pace 96.1; L10 4-6, −0.5) has played tough shorthanded ball, beating CLE 118-109 Dec 19 and pushing BOS to the wire (115-118 L) Dec 20. OKC (8-4 home; ORtg 116.2 / DRtg 113.6 / Net +2.6 / Pace 97.5; L10 5-5, +1.5) just beat ATL 120-110 on Dec 20 behind SGA (34p/6r/6a), Jared McCain (25p; 23p vs CHA before that), and Isaiah Hartenstein (10p/16r). H2H: First meeting of 2026-27. Season ratings (+2.6 OKC + HCA vs +3.8 DET → OKC ~54–55%) align closely with the market — not stale.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-23-DAL-GSW",
+     "n": 3,
+     "away": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "home": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-23T11:30:00+08:00",
+     "status_note": "Mavericks 16-11, Warriors 15-13",
+     "pick": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "win_pct": 56.0,
+     "confidence": 5,
+     "dk_ml": "DAL +125 / GSW −149 (open +132/−165) → de-vig GSW 57.4%",
+     "dk_devig": {
+      "abbr": "GSW",
+      "pct": 57.4
+     },
+     "pm_ml": "GSW 57.5¢ / DAL 42.5¢ (GSW 57/58, DAL 42/43)",
+     "spread": {
+      "dk": "GSW −3.5 (open GSW −3.5)",
+      "pm": "Warriors (−3.5): 47.5 / Mavericks 52.5"
+     },
+     "total": {
+      "dk": "227.5 (open 225.5)",
+      "pm": "O/U 228.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": -1.5,
+     "dk_pick_pct": 57.4,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "- DAL: Kyrie Irving OUT (knee), Dereck Lively II OUT (foot), P.J. Washington OUT (finger), Jett Howard OUT (knee), Tarik Biberovic Doubtful (heel), Naji Marshall QUESTIONABLE (right shoulder stinger), Sergio de Larrea Probable, Caleb Martin Available. Active core: Cooper Flagg (48p/7r/8a vs CHI Dec 19; 19p/13r/13a @ PHI Dec 18), Zaccharie Risacher, Santi Aldama, Daniel Gafford, Morez Johnson Jr.",
+     "injury_flags": [
+      "DAL:",
+      "Kyrie Irving OUT",
+      "Dereck Lively II OUT",
+      "P.J. Washington OUT",
+      "Naji Marshall QUESTIONABLE",
+      "Cooper Flagg"
+     ],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (conditional, 0.5u). GSW ML ask is 58¢ (mid 57.5¢), inside 45–59¢, but Stephen Curry + 4 rotation teammates are Questionable. Check ~11:15 MYT (15 min before tip):",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (conditional, 0.5u).",
+      "Stephen Curry + 4 rotation teammates are Questionable",
+      "~11:15 MYT"
+     ],
+     "form": "DAL has 2 days of rest (last played Dec 19 ET, 128-107 W vs CHI; 6-6 road; ORtg 116.1 / DRtg 113.9 / Net +2.2 / Pace 98.0; L10 6-4, +5.7). GSW has 1 day of rest returning home from a 5-game road trip (won 116-101 @ MIL Dec 20 behind Curry 31p & Yaxel Lendeborg 26p; ORtg 115.1 / DRtg 115.1 / Net 0.0 / Pace 98.0; L10 5-5, −0.5) — notably 10-2 at Chase Center vs 5-11 on the road! H2H: DAL leads 1-0, routing GSW 116-94 on Nov 19.",
+     "sentiment": null,
+     "avoid": [
+      "*Mavericks @ Warriors (until 11:15 MYT injury confirmation — 5 GSW players Q including Curry) and Raptors @ Wizards (until 07:45 MYT Poeltl confirmation)."
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [
+     "*Mavericks ML at 42.5¢ (43¢ ask) on Polymarket — only as a live/pre-tip reaction if Stephen Curry is ruled OUT (or if Curry sits and DAL stays ≤59¢); Cooper Flagg just dropped 48/7/8 on 2 days' rest and DAL already beat GSW by 22 on Nov 19. (Note: at 42.5¢ pre-news, DAL is below the 45–59¢ staking band, so do not stake blindly pre-report.)"
+    ],
+    "avoid": [
+     "*Mavericks @ Warriors (until 11:15 MYT injury confirmation — 5 GSW players Q including Curry) and Raptors @ Wizards (until 07:45 MYT Poeltl confirmation)."
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 280–144 (66.0%) · Brier Me 0.213 / DK 0.207 / PM 0.209 · Crisp 20–21 + 1 early exit (≈ −$29.59) · 45–59¢ rule: 1–2 (−$5.79, −36.6% ROI)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "**Mavericks ML at 42.5¢ (43¢ ask)** on Polymarket — *only* as a live/pre-tip reaction if Stephen Curry is ruled OUT (or if Curry sits and DAL stays ≤59¢); Cooper Flagg just dropped 48/7/8 on 2 days' rest and DAL already beat GSW by 22 on Nov 19. (Note: at 42.5¢ pre-news, DAL is below the 45–59¢ staking band, so do not stake blindly pre-report.)",
+    "avoid": "**Mavericks @ Warriors** (until 11:15 MYT injury confirmation — 5 GSW players Q including Curry) and **Raptors @ Wizards** (until 07:45 MYT Poeltl confirmation).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU **280–144 (66.0%)** · Brier **Me 0.213 / DK 0.207 / PM 0.209** · Crisp **20–21 + 1 early exit (≈ −$29.59)** · **45–59¢ rule: 1–2 (−$5.79, −36.6% ROI)**."
+   },
+   "buys": [
+    {
+     "game_id": "2026-12-23-DAL-GSW",
+     "team": "DAL",
+     "kind": "ml",
+     "line": null,
+     "side": null,
+     "selection": "DAL ML",
+     "price": 42.5,
+     "units": null,
+     "tier": null,
+     "condition": "if Stephen Curry is ruled OUT (or if Curry sits and DAL stays",
+     "context": "*Mavericks ML at 42.5¢ (43¢ ask) on Polymarket — only as a live/pre-tip reaction if Stephen Curry is ruled OUT (",
+     "sources": [
+      "summary: underdogs"
+     ],
+     "matchup": "DAL @ GSW",
+     "polymarket": {
+      "event": "Mavericks vs. Warriors",
+      "market": "Mavericks vs. Warriors",
+      "outcome": "Mavericks",
+      "price_raw": 42.5
+     },
+     "my_pct": null
+    }
+   ],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1223/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -39606,7 +39863,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-22T14:27:23+08:00",
+  "fetched_at": "2026-12-22T23:40:40+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
