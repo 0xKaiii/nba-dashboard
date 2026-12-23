@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T23:40:40+08:00",
+ "generated_at": "2026-12-23T14:20:36+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-23",
- "latest_review_date": "2026-12-22",
+ "latest_review_date": "2026-12-23",
  "days": [
   {
    "date": "2026-10-21",
@@ -36179,7 +36179,21 @@
      "avoid": [
       "*Mavericks @ Warriors (until 11:15 MYT injury confirmation — 5 GSW players Q including Curry) and Raptors @ Wizards (until 07:45 MYT Poeltl confirmation)."
      ],
-     "result": null
+     "result": {
+      "winner": "WSH",
+      "final_text": "WSH 109, TOR 102",
+      "scores": {
+       "WSH": 109,
+       "TOR": 102
+      },
+      "hit": true,
+      "reason": "Wizards 54%, conf 5: HIT (reasoning right). Evaluating Washington's healthy active core (AD/Trae/Sarr/Dybantsa/George) instead of stale season Net (−6.5) paid off, and Poeltl being ruled out left TOR with zero NBA centers (56-38 paint…",
+      "grades": [
+       "Wizards 54%, conf 5: HIT (reasoning right). Evaluating Washington's healthy active core (AD/Trae/Sarr/Dybantsa/George) instead of stale season Net (−6.5) paid off, and Poeltl being ruled out left TOR with zero NBA centers (56-38 paint gap). Beat the closing market by +6.5% (WSH closed 47.5% de-vig / 48¢ Crisp ask)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-23-DET-OKC",
@@ -36240,7 +36254,21 @@
      "form": "Both teams have 1 day of rest (last played Dec 20 ET). DET (9-5 road; ORtg 114.6 / DRtg 110.8 / Net +3.8 / Pace 96.1; L10 4-6, −0.5) has played tough shorthanded ball, beating CLE 118-109 Dec 19 and pushing BOS to the wire (115-118 L) Dec 20. OKC (8-4 home; ORtg 116.2 / DRtg 113.6 / Net +2.6 / Pace 97.5; L10 5-5, +1.5) just beat ATL 120-110 on Dec 20 behind SGA (34p/6r/6a), Jared McCain (25p; 23p vs CHA before that), and Isaiah Hartenstein (10p/16r). H2H: First meeting of 2026-27. Season ratings (+2.6 OKC + HCA vs +3.8 DET → OKC ~54–55%) align closely with the market — not stale.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "DET",
+      "final_text": "DET 127, OKC 117",
+      "scores": {
+       "DET": 127,
+       "OKC": 117
+      },
+      "hit": false,
+      "reason": "Thunder 55%, conf 6: MISS (bad read + market knew). Over-weighted SGA's star power and home court while underestimating thin OKC's 3-point volume deficit (22 vs 42 3PA) and turnover bleed (20 TOs) without Holmgren, Jalen Williams, Caruso,…",
+      "grades": [
+       "Thunder 55%, conf 6: MISS (bad read + market knew). Over-weighted SGA's star power and home court while underestimating thin OKC's 3-point volume deficit (22 vs 42 3PA) and turnover bleed (20 TOs) without Holmgren, Jalen Williams, Caruso, Wallace, Mitchell, and Jaylin Williams, plus Detroit's elite spacing/passing (36 AST, 20 3PM) even without Cade and Duren. Closing market steamed to DET −1.5 and was right."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-23-DAL-GSW",
@@ -36306,7 +36334,21 @@
      "avoid": [
       "*Mavericks @ Warriors (until 11:15 MYT injury confirmation — 5 GSW players Q including Curry) and Raptors @ Wizards (until 07:45 MYT Poeltl confirmation)."
      ],
-     "result": null
+     "result": {
+      "winner": "DAL",
+      "final_text": "DAL 128, GSW 118",
+      "scores": {
+       "DAL": 128,
+       "GSW": 118
+      },
+      "hit": false,
+      "reason": "Warriors 56%, conf 5 (pre-news headline): MISS — conditional flip HIT.",
+      "grades": [
+       "Warriors 56%, conf 5 (pre-news headline): MISS — conditional flip HIT. Graded ❌ strictly on the headline pre-news pick, though the preview explicitly marked this game avoid pre-report, flagged Mavericks ML (42.5¢) as the best underdog opportunity if Curry sat, and pre-declared the flip to Mavericks ~60% (closing line: DAL 58.1% de-vig, DAL won by 10)."
+      ],
+      "how": null,
+      "notes": null
+     }
     }
    ],
    "summary": {
@@ -36363,18 +36405,43 @@
    ],
    "lessons_applied": [],
    "pm_raw_file": "raw/d1223/pm-summary.txt",
-   "review": null
+   "review": {
+    "file": "review-2026-12-23.md",
+    "brier": {
+     "me": 0.276,
+     "dk": 0.226,
+     "pm": 0.284
+    },
+    "units": 0.0,
+    "units_text": "",
+    "day_summary": [
+     "Straight-up: 1–2 (2–1 with pre-declared Curry-out flip; season: 281–146, 65.8%, 427 games)",
+     "Spreads (staked): 0–0 (season: 11–21; closing favorites 2–1 ATS)",
+     "Totals (staked): 0–0 (season: 11–9; Overs 2–1 vs close)",
+     "Value picks (staked): 0–0 (season: Core 3–3, Small/secondary 44–49)",
+     "Units: 0.00u (0 bets staked)",
+     "Crisp real money: $0.00 (season: 20–21 + 1 early exit, ≈ −$29.59; @HamChoi cash $30.64)",
+     "45–59¢ rule: 0–0 today (running: 1–2, −$5.79, −36.6% ROI)",
+     "Take-profit vs hold: 0 bets today (running: 3 bets, 0 TP fills; actual −$5.79 vs hold −$5.79)",
+     "Brier: Me 0.276 / DK 0.226 / Polymarket 0.284 (0.225 with Curry-out flip; cumulative 427 games: Me 0.213 / DK 0.207 / Polymarket 0.210)"
+    ],
+    "lessons": [
+     "Fix the @HamChoi Crisp login mismatch before Dec 24 MYT. Three consecutive slates have now logged 0 placed bets while the default Chrome profile stays on @Jamie ($0.01). Also keep conditional check price caps synced exactly with the preview's order sheet (DAL Branch B listed ≤59¢ in the preview vs 45–57¢ in the 11:15 check).",
+     "In depleted-roster matchups, check 3-point volume and ball security — not just the best single star. Thin OKC had SGA (31p on 10-27 FG) but took only 22 threes vs Detroit's 42 (20-42, −27 pts from deep) and committed 20 turnovers; don't back a short-handed favorite on one star when the opponent brings elite shooting + playmaking depth (36 AST).",
+     "Keep trusting active-core evaluations over stale season Net ratings. Ignoring WSH's stale −6.5 season Net and backing healthy AD/Trae/Sarr/Dybantsa/George against center-less TOR beat the closing line by 6.5% (48¢ ask → 109-102 W)."
+    ]
+   }
   }
  ],
  "season": {
   "record_table": [
    {
     "category": "Straight-up winners",
-    "record": "280-144",
-    "w": 280,
-    "l": 144,
+    "record": "281-146",
+    "w": 281,
+    "l": 146,
     "units": null,
-    "notes": "Sum of the daily log (66.0%, 424 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1 + 12-21 7-3 + 12-22 7-3"
+    "notes": "Sum of the daily log (65.8%, 427 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1 + 12-21 7-3 + 12-22 7-3 + 12-23 1-2"
    },
    {
     "category": "Spread picks",
@@ -36382,7 +36449,7 @@
     "w": 11,
     "l": 21,
     "units": null,
-    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..22: 0 ATS stakes)"
+    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..23: 0 ATS stakes)"
    },
    {
     "category": "Totals",
@@ -36390,7 +36457,7 @@
     "w": 11,
     "l": 9,
     "units": null,
-    "notes": "Staked/explicit totals only (last staked 11-09; 12-22 all passed, Unders 7-3 vs close)"
+    "notes": "Staked/explicit totals only (last staked 11-09; 12-23 all passed, Overs 2-1 vs close)"
    },
    {
     "category": "Core value picks",
@@ -36406,7 +36473,7 @@
     "w": 44,
     "l": 49,
     "units": -1.81,
-    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..22 0.00u, 0 bets)"
+    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..23 0.00u, 0 bets)"
    },
    {
     "category": "Crisp real money",
@@ -36414,7 +36481,7 @@
     "w": 20,
     "l": 21,
     "units": null,
-    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38, day −$0.65; 12-20 $0.00; 12-21 $0.00; 12-22 $0.00, 0 bets — 76ers blocked by @Jamie login, Cavaliers skipped on price 57¢ > 56¢ max + @Jamie login)"
+    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20 $0.00; 12-21..23 $0.00, 0 bets — @Jamie $0.01 login blocker on default Chrome profile)"
    },
    {
     "category": "45–59¢ rule",
@@ -36422,7 +36489,7 @@
     "w": 1,
     "l": 2,
     "units": null,
-    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21 & 12-22: 0 bets — @Jamie login blocker on both slates + 12-22 CLE 57¢ price skip)"
+    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21..23: 0 bets — @Jamie login blocker + price skips)"
    },
    {
     "category": "Take-profit vs hold",
@@ -36430,15 +36497,15 @@
     "w": null,
     "l": null,
     "units": null,
-    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed on Crisp; 12-22: 0 bets; counterfactual PHI 54¢ peaked 83.7% WP in Q1 so 64¢ TP proxy would have hit ~+$1.00 vs −$5.40 hold L)"
+    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed; 12-21..23: 0 bets placed)"
    }
   ],
   "brier": {
    "me": 0.213,
    "dk": 0.207,
-   "pm": 0.209,
-   "games": 424,
-   "notes": "Cumulative, 424 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-22: me 0.194 / DK 0.198 / PM 0.195, 10 games — beat both DK close and PM, led by POR@BKN 68% vs 75.0% close and MEM@NO 64% vs 60.3%)"
+   "pm": 0.21,
+   "games": 427,
+   "notes": "Cumulative, 427 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-23: Me 0.276 / DK 0.226 / PM 0.284; Me 0.225 w/ pre-declared Curry-out flip)"
   }
  },
  "lessons": [
@@ -37656,6 +37723,24 @@
    ],
    "ats": null,
    "totals": null,
+   "core_value": null,
+   "small_value": null
+  },
+  {
+   "date": "2026-12-23",
+   "text": "SU 1-2 (WSH ✅ 109-102 over TOR, Dybantsa/George 23p each, AD 15p/16r, 56-38 paint vs Poeltl-less TOR, overcame Quickley 40p w/ 16-2 Q4 run; OKC ❌ 117-127 vs DET, Robinson 22p/Jenkins 21p/Ausar 13a, DET 20-42 3P + 36 AST vs OKC 20 TOs & SGA 10-27 FG; GSW ❌ 118-128 vs DAL headline pre-news, though pre-declared Curry-out flip to DAL ~60% HIT after Curry/Green/Horford/Melton all sat — Flagg 29p/8r/7a, Christie 22p 6-11 3P, Podziemski 29p/11a). ATS 0-0, Totals 0-0, Value 0-0, 0.00u. Brier Me 0.276 / DK 0.226 / PM 0.284 (Me 0.225 w/ Curry-out flip). Crisp: $0.00, 0 bets placed — 3rd straight slate blocked by @Jamie ($0.01) login on default Chrome profile (Thunder ML 54¢ uncond. blocked, counterfactual −$5.40 hold; Wizards ML 48¢ cond. trigger met & blocked, counterfactual +$5.20 hold / +$1.00 TP@58¢; Mavericks ML 59¢ Branch B skipped on 57¢ check cap + @Jamie login, counterfactual +$4.10 hold / +$1.00 TP@69¢). Lessons: (1) Fix @HamChoi login mismatch before Dec 24 MYT and keep conditional check price caps synced with the preview order sheet; (2) In depleted matchups, check 3P volume & ball security (OKC 22 3PA & 20 TOs vs DET 42 3PA & 36 AST), not just the best single star; (3) Active-core grading over stale season Net beat the closing line by 6.5% on WSH.",
+   "su": [
+    1,
+    2
+   ],
+   "ats": [
+    0,
+    0
+   ],
+   "totals": [
+    0,
+    0
+   ],
    "core_value": null,
    "small_value": null
   }
@@ -39370,15 +39455,44 @@
      "core_value": null,
      "small_value": null
     }
+   },
+   {
+    "date": "2026-12-23",
+    "su_w": 1,
+    "su_l": 2,
+    "units": 0.0,
+    "brier": {
+     "me": 0.276,
+     "dk": 0.226,
+     "pm": 0.284
+    },
+    "log": {
+     "date": "2026-12-23",
+     "text": "SU 1-2 (WSH ✅ 109-102 over TOR, Dybantsa/George 23p each, AD 15p/16r, 56-38 paint vs Poeltl-less TOR, overcame Quickley 40p w/ 16-2 Q4 run; OKC ❌ 117-127 vs DET, Robinson 22p/Jenkins 21p/Ausar 13a, DET 20-42 3P + 36 AST vs OKC 20 TOs & SGA 10-27 FG; GSW ❌ 118-128 vs DAL headline pre-news, though pre-declared Curry-out flip to DAL ~60% HIT after Curry/Green/Horford/Melton all sat — Flagg 29p/8r/7a, Christie 22p 6-11 3P, Podziemski 29p/11a). ATS 0-0, Totals 0-0, Value 0-0, 0.00u. Brier Me 0.276 / DK 0.226 / PM 0.284 (Me 0.225 w/ Curry-out flip). Crisp: $0.00, 0 bets placed — 3rd straight slate blocked by @Jamie ($0.01) login on default Chrome profile (Thunder ML 54¢ uncond. blocked, counterfactual −$5.40 hold; Wizards ML 48¢ cond. trigger met & blocked, counterfactual +$5.20 hold / +$1.00 TP@58¢; Mavericks ML 59¢ Branch B skipped on 57¢ check cap + @Jamie login, counterfactual +$4.10 hold / +$1.00 TP@69¢). Lessons: (1) Fix @HamChoi login mismatch before Dec 24 MYT and keep conditional check price caps synced with the preview order sheet; (2) In depleted matchups, check 3P volume & ball security (OKC 22 3PA & 20 TOs vs DET 42 3PA & 36 AST), not just the best single star; (3) Active-core grading over stale season Net beat the closing line by 6.5% on WSH.",
+     "su": [
+      1,
+      2
+     ],
+     "ats": [
+      0,
+      0
+     ],
+     "totals": [
+      0,
+      0
+     ],
+     "core_value": null,
+     "small_value": null
+    }
    }
   ],
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 145,
-    "hits": 86,
+    "n": 148,
+    "hits": 87,
     "avg_pred": 54.6,
-    "actual": 59.3
+    "actual": 58.8
    },
    {
     "bucket": "60–69%",
@@ -39408,8 +39522,8 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 251,
-      "l": 115
+      "w": 252,
+      "l": 117
      },
      {
       "label": "Picked underdog",
@@ -39423,8 +39537,8 @@
     "groups": [
      {
       "label": "Home pick",
-      "w": 152,
-      "l": 82
+      "w": 153,
+      "l": 84
      },
      {
       "label": "Road pick",
@@ -39438,13 +39552,13 @@
     "groups": [
      {
       "label": "I was above market",
-      "w": 78,
-      "l": 60
+      "w": 79,
+      "l": 61
      },
      {
       "label": "At/below market",
       "w": 184,
-      "l": 70
+      "l": 71
      }
     ]
    },
@@ -39453,32 +39567,32 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 168,
-      "l": 104
+      "w": 169,
+      "l": 105
      },
      {
       "label": "Conf 6-10",
       "w": 94,
-      "l": 26
+      "l": 27
      }
     ]
    }
   ],
-  "graded_games": 392,
+  "graded_games": 395,
   "glance": {
    "record": {
-    "w": 262,
-    "l": 130,
-    "n": 392,
+    "w": 263,
+    "l": 132,
+    "n": 395,
     "pct": 67
    },
    "streak": {
-    "type": "W",
-    "len": 4
+    "type": "L",
+    "len": 2
    },
    "units_total": -1.91,
-   "units_days_stated": 54,
-   "units_days_total": 55,
+   "units_days_stated": 55,
+   "units_days_total": 56,
    "units_series": [
     {
      "date": "2026-10-21",
@@ -39754,16 +39868,21 @@
      "date": "2026-12-22",
      "units": 0.0,
      "cum": -1.91
+    },
+    {
+     "date": "2026-12-23",
+     "units": 0.0,
+     "cum": -1.91
     }
    ],
    "last7": {
-    "w": 16,
-    "l": 6,
-    "n": 22,
-    "pct": 73,
+    "w": 15,
+    "l": 8,
+    "n": 23,
+    "pct": 65,
     "units": 0.0,
-    "start": "2026-12-16",
-    "end": "2026-12-22",
+    "start": "2026-12-17",
+    "end": "2026-12-23",
     "days": 3,
     "units_days": 3
    },
@@ -39777,9 +39896,9 @@
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 86,
-     "l": 59,
-     "n": 145,
+     "w": 87,
+     "l": 61,
+     "n": 148,
      "pct": 59,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
@@ -39793,9 +39912,9 @@
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 129,
-     "l": 63,
-     "n": 192,
+     "w": 130,
+     "l": 65,
+     "n": 195,
      "pct": 67,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
@@ -39810,8 +39929,8 @@
     },
     {
      "w": 94,
-     "l": 26,
-     "n": 120,
+     "l": 27,
+     "n": 121,
      "pct": 78,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
@@ -39848,22 +39967,22 @@
      "w": 44,
      "l": 49,
      "units": -1.81,
-     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..22 0.00u, 0 bets)"
+     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..23 0.00u, 0 bets)"
     }
    ],
    "brier": {
     "me": 0.213,
     "dk": 0.207,
-    "pm": 0.209,
-    "games": 424,
-    "notes": "Cumulative, 424 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-22: me 0.194 / DK 0.198 / PM 0.195, 10 games — beat both DK close and PM, led by POR@BKN 68% vs 75.0% close and MEM@NO 64% vs 60.3%)"
+    "pm": 0.21,
+    "games": 427,
+    "notes": "Cumulative, 427 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-23: Me 0.276 / DK 0.226 / PM 0.284; Me 0.225 w/ pre-declared Curry-out flip)"
    }
   }
  },
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-22T23:40:40+08:00",
+  "fetched_at": "2026-12-23T14:20:36+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
