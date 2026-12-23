@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T14:20:36+08:00",
+ "generated_at": "2026-12-23T23:36:18+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-23",
+ "latest_preview_date": "2026-12-24",
  "latest_review_date": "2026-12-23",
  "days": [
   {
@@ -36431,6 +36431,829 @@
      "Keep trusting active-core evaluations over stale season Net ratings. Ignoring WSH's stale −6.5 season Net and backing healthy AD/Trae/Sarr/Dybantsa/George against center-less TOR beat the closing line by 6.5% (48¢ ask → 109-102 W)."
     ]
    }
+  },
+  {
+   "date": "2026-12-24",
+   "file": "preview-2026-12-24.md",
+   "written": null,
+   "games": [
+    {
+     "id": "2026-12-24-DET-ATL",
+     "n": 1,
+     "away": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-24T08:00:00+08:00",
+     "status_note": "Pistons 17-12, Hawks 17-11",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "DET +110 / ATL −130 → de-vig ATL 54.3%",
+     "dk_devig": {
+      "abbr": "ATL",
+      "pct": 54.3
+     },
+     "pm_ml": "ATL 55.5¢ / DET 44.5¢ (ATL 55/56, DET 44/45; vol $33.6k)",
+     "spread": {
+      "dk": "ATL −2.5",
+      "pm": "Hawks (−1.5): 52.5 / Pistons 47.5"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 217.5: Over 53.5 / Under 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (conditional, 0.5u). Hawks ML ask is 56¢ (mid 55.5¢), inside 45–59¢, with balanced money (no hard pass). Because Detroit's B2B report is unsubmitted, check ~07:45 MYT: if Cade Cunningham is OUT (and Duren OUT/limited), buy Pistons vs. Hawks — Hawks at ≤56¢ (max 58¢ w/ +2¢), 10 shares (~$5.60), TP sell at entry + 10¢ (66¢). Skip if Cunningham plays.",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (conditional, 0.5u).",
+      "Cade Cunningham is OUT",
+      "Pistons vs. Hawks — Hawks",
+      "≤56¢",
+      "10 shares (~$5.60)",
+      "entry + 10¢ (66¢)"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "DET @ ATL & OKC @ NOP until B2B injury reports are posted"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-CHA-ORL",
+     "n": 2,
+     "away": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "home": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-24T08:00:00+08:00",
+     "status_note": "Hornets 10-18, Magic 15-13",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "CHA +135 / ORL −161 → de-vig ORL 59.2%",
+     "dk_devig": {
+      "abbr": "ORL",
+      "pct": 59.2
+     },
+     "pm_ml": "ORL 60.5¢ / CHA 39.5¢ (ORL 60/61, CHA 39/40; vol $55.0k)",
+     "spread": {
+      "dk": "ORL −3.5",
+      "pm": "Magic (−3.5): 50.5 / Hornets 49.5"
+     },
+     "total": {
+      "dk": "207.5",
+      "pm": "O/U 207.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Magic ML is 60.5¢ (61¢ ask), just above the 59¢ ceiling under the 45–59¢ rule.",
+     "bet_bold": [
+      "PASS",
+      "60.5¢"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-CLE-WSH",
+     "n": 3,
+     "away": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "home": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-24T08:00:00+08:00",
+     "status_note": "Cavaliers 13-17, Wizards 11-19",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "CLE −297 / WSH +241 → de-vig CLE 71.8%",
+     "dk_devig": {
+      "abbr": "CLE",
+      "pct": 71.8
+     },
+     "pm_ml": "CLE 72.5¢ / WSH 27.5¢ (vol $42.7k)",
+     "spread": {
+      "dk": "CLE −7.5",
+      "pm": "Wizards (−6.5) alt / CLE −7.5 N/A"
+     },
+     "total": {
+      "dk": "227.5",
+      "pm": "O/U 227.5: Over 50.5 / Under 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Cavaliers ML is 72.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-POR-BOS",
+     "n": 4,
+     "away": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "home": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-24T08:30:00+08:00",
+     "status_note": "Trail Blazers 17-12, Celtics 21-8",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "POR +339 / BOS −434 → de-vig BOS 78.1%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 78.1
+     },
+     "pm_ml": "BOS 79.5¢ / POR 20.5¢ (vol $18.4k)",
+     "spread": {
+      "dk": "BOS −10.5",
+      "pm": "Celtics (−10.5): 47.5 / Trail Blazers 52.5"
+     },
+     "total": {
+      "dk": "215.5",
+      "pm": "O/U 218.5: Over 46.5 / Under 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Celtics ML is 79.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-SAS-BKN",
+     "n": 5,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-24T08:30:00+08:00",
+     "status_note": "Spurs 25-6, Nets 11-18",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "SA −515 / BKN +392 → de-vig SA 80.5%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 80.5
+     },
+     "pm_ml": "SA 82.5¢ / BKN 17.5¢ (vol $37.9k)",
+     "spread": {
+      "dk": "SA −11.5",
+      "pm": "Spurs (−11.5): 49.5 / Nets 50.5"
+     },
+     "total": {
+      "dk": "215.5",
+      "pm": "O/U 216.5: Over 47.5 / Under 52.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Spurs ML is 82.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-CHI-MIA",
+     "n": 6,
+     "away": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "home": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-24T08:30:00+08:00",
+     "status_note": "Bulls 12-17, Heat 20-9",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "CHI +276 / MIA −345 → de-vig MIA 74.5%",
+     "dk_devig": {
+      "abbr": "MIA",
+      "pct": 74.5
+     },
+     "pm_ml": "MIA 75.5¢ / CHI 24.5¢ (vol $20.3k)",
+     "spread": {
+      "dk": "MIA −8.5",
+      "pm": "Heat (−7.5): 55.5 / Bulls 44.5"
+     },
+     "total": {
+      "dk": "237.5",
+      "pm": "O/U 236.5: Over 53.5 / Under 46.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Heat ML is 75.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-UTA-NYK",
+     "n": 7,
+     "away": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "home": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-24T08:30:00+08:00",
+     "status_note": "Jazz 7-23, Knicks 15-14",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "UTAH +206 / NY −250 → de-vig NY 68.6%",
+     "dk_devig": {
+      "abbr": "NYK",
+      "pct": 68.6
+     },
+     "pm_ml": "NY 68.5¢ / UTAH 31.5¢ (vol $45.6k)",
+     "spread": {
+      "dk": "NY −6.5",
+      "pm": "Knicks (−7.5): 47.5 / Jazz 52.5"
+     },
+     "total": {
+      "dk": "223.5",
+      "pm": "O/U 225.5: Over 46.5 / Under 53.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS / AVOID — Knicks ML is 68.5¢ (above 59¢) with major Brunson uncertainty.",
+     "bet_bold": [
+      "PASS / AVOID"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "*UTA @ NYK (Brunson Q + 4 NY guards out)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-HOU-PHI",
+     "n": 8,
+     "away": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "home": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-24T08:30:00+08:00",
+     "status_note": "Rockets 21-8, 76ers 19-10",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "HOU −218 / PHI +181 → de-vig HOU 65.8%",
+     "dk_devig": {
+      "abbr": "HOU",
+      "pct": 65.8
+     },
+     "pm_ml": "HOU 66.5¢ / PHI 33.5¢ (vol $33.6k)",
+     "spread": {
+      "dk": "HOU −5.5",
+      "pm": "Rockets (−6.5): 46.5 / 76ers 53.5"
+     },
+     "total": {
+      "dk": "223.5",
+      "pm": "O/U 223.5: Over 50.5 / Under 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Rockets ML is 66.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-TOR-MEM",
+     "n": 9,
+     "away": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "home": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-24T09:00:00+08:00",
+     "status_note": "Raptors 12-17, Grizzlies 20-11",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "TOR +217 / MEM −264 → de-vig MEM 69.7%",
+     "dk_devig": {
+      "abbr": "MEM",
+      "pct": 69.7
+     },
+     "pm_ml": "MEM 70.5¢ / TOR 29.5¢ (vol $17.0k)",
+     "spread": {
+      "dk": "MEM −6.5",
+      "pm": "Grizzlies (−6.5): 51.5 / Raptors 48.5"
+     },
+     "total": {
+      "dk": "216.5",
+      "pm": "O/U 217.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Grizzlies ML is 70.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-MIN-MIL",
+     "n": 10,
+     "away": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "home": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-24T09:00:00+08:00",
+     "status_note": "Timberwolves 20-10, Bucks 5-26",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "MIN −404 / MIL +318 → de-vig MIN 77.0%",
+     "dk_devig": {
+      "abbr": "MIN",
+      "pct": 77.0
+     },
+     "pm_ml": "MIN 78.5¢ / MIL 21.5¢ (vol $30.6k)",
+     "spread": {
+      "dk": "MIN −9.5",
+      "pm": "Timberwolves (−10.5): 48.5 / Bucks 51.5"
+     },
+     "total": {
+      "dk": "228.5",
+      "pm": "O/U 229.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Timberwolves ML is 78.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-OKC-NOP",
+     "n": 11,
+     "away": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "home": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-24T09:00:00+08:00",
+     "status_note": "Thunder 15-14, Pelicans 8-23",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "OKC −105 / NO −113 → de-vig NO 50.9%",
+     "dk_devig": {
+      "abbr": "NOP",
+      "pct": 50.9
+     },
+     "pm_ml": "NO 50.5¢ / OKC 49.5¢ (NO 50/51, OKC 49/50; vol $23.5k)",
+     "spread": {
+      "dk": "NO −1.5",
+      "pm": "Thunder (−2.5): 43.5 / Pelicans 56.5"
+     },
+     "total": {
+      "dk": "227.5",
+      "pm": "O/U 225.5: Over 55.5 / Under 44.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (conditional, 0.5u). Thunder ML ask is 50¢ (mid 49.5¢), inside 45–59¢, with sharp money backing OKC. Check ~08:45 MYT once OKC submits its B2B injury report:",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (conditional, 0.5u)."
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "DET @ ATL & OKC @ NOP until B2B injury reports are posted"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-IND-PHX",
+     "n": 12,
+     "away": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "home": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-24T10:00:00+08:00",
+     "status_note": "Pacers 12-17, Suns 15-14",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "IND +124 / PHX −148 → de-vig PHX 57.2%",
+     "dk_devig": {
+      "abbr": "PHX",
+      "pct": 57.2
+     },
+     "pm_ml": "PHX 56.5¢ / IND 43.5¢ (PHX 56/57, IND 43/44; vol $19.4k)",
+     "spread": {
+      "dk": "PHX −3.5",
+      "pm": "Suns (−3.5): 46.5 / Pacers 53.5"
+     },
+     "total": {
+      "dk": "225.5",
+      "pm": "O/U 226.5: Over 46.0 / Under 54.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (conditional, 0.5u). Suns ML ask is 57¢ (mid 56.5¢), inside 45–59¢, with sharp money confirming. Because Bridges (PHX) and Zubac/McConnell (IND) are Questionable, check ~09:45 MYT: if Miles Bridges is IN (or if Bridges is OUT AND Ivica Zubac is also OUT), buy Pacers vs. Suns — Suns at ≤57¢ (max 59¢ w/ +2¢), 10 shares (~$5.70), TP sell at entry + 10¢ (67¢).",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (conditional, 0.5u).",
+      "Miles Bridges is IN",
+      "Ivica Zubac is also OUT",
+      "Pacers vs. Suns — Suns",
+      "≤57¢",
+      "10 shares (~$5.70)",
+      "entry + 10¢ (67¢)"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-DEN-LAL",
+     "n": 13,
+     "away": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "home": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-24T11:00:00+08:00",
+     "status_note": "Nuggets 15-12, Lakers 23-6",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "DEN +145 / LAL −173 → de-vig LAL 60.8%",
+     "dk_devig": {
+      "abbr": "LAL",
+      "pct": 60.8
+     },
+     "pm_ml": "LAL 60.5¢ / DEN 39.5¢ (LAL 60/61, DEN 39/40; vol $22.5k)",
+     "spread": {
+      "dk": "LAL −4.5",
+      "pm": "Lakers (−4.5): 46.5 / Nuggets 53.5"
+     },
+     "total": {
+      "dk": "232.5",
+      "pm": "O/U 233.5: Over 49.0 / Under 51.0"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Lakers ML is 60.5¢ (61¢ ask), just above the 59¢ ceiling under the 45–59¢ rule.",
+     "bet_bold": [
+      "PASS",
+      "60.5¢"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-DAL-SAC",
+     "n": 14,
+     "away": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "home": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-24T11:00:00+08:00",
+     "status_note": "Mavericks 17-11, Kings 4-24",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "DAL −270 / SAC +222 → de-vig DAL 70.1%",
+     "dk_devig": {
+      "abbr": "DAL",
+      "pct": 70.1
+     },
+     "pm_ml": "DAL 71.5¢ / SAC 28.5¢ (vol $10.1k)",
+     "spread": {
+      "dk": "DAL −7.5",
+      "pm": "Mavericks (−6.5): 54.5 / Kings 45.5"
+     },
+     "total": {
+      "dk": "227.5",
+      "pm": "O/U 225.5: Over 54.5 / Under 45.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Mavericks ML is 71.5¢ (above 59¢).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-24-GSW-LAC",
+     "n": 15,
+     "away": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "home": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-24T11:30:00+08:00",
+     "status_note": "Warriors 15-14, Clippers 5-23",
+     "pick": null,
+     "win_pct": null,
+     "confidence": null,
+     "dk_ml": "GS −187 / LAC +156 → de-vig GS 62.5%",
+     "dk_devig": {
+      "abbr": "GSW",
+      "pct": 62.5
+     },
+     "pm_ml": "GS 63.5¢ / LAC 36.5¢ (vol $36.3k)",
+     "spread": {
+      "dk": "GS −5.5",
+      "pm": "Warriors (−4.5): 52.5 / Clippers 47.5"
+     },
+     "total": {
+      "dk": "227.5",
+      "pm": "O/U 225.5: Over 54.5 / Under 45.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": null,
+     "edge": null,
+     "dk_pick_pct": null,
+     "pick_is_favorite": null,
+     "pick_is_home": null,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS / AVOID — Warriors ML is 63.5¢ (above 59¢) and B2B status is unsubmitted.",
+     "bet_bold": [
+      "PASS / AVOID"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "GSW @ LAC (GSW B2B unsubmitted after sitting Curry/Green/Horford)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [],
+    "avoid": [
+     "*UTA @ NYK (Brunson Q + 4 NY guards out)",
+     "GSW @ LAC (GSW B2B unsubmitted after sitting Curry/Green/Horford)",
+     "DET @ ATL & OKC @ NOP until B2B injury reports are posted"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 281–146 (65.8%) · Brier Me 0.213 / DK 0.207 / PM 0.210 · Crisp 20–21 + 1 early exit (≈ −$29.59) · 45–59¢ rule: 1–2 (−$5.79, −36.6% ROI on $15.80 staked)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "",
+    "avoid": "**UTA @ NYK** (Brunson Q + 4 NY guards out), **GSW @ LAC** (GSW B2B unsubmitted after sitting Curry/Green/Horford), **DET @ ATL** & **OKC @ NOP** until B2B injury reports are posted.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU **281–146 (65.8%)** · Brier **Me 0.213 / DK 0.207 / PM 0.210** · Crisp **20–21 + 1 early exit (≈ −$29.59)** · **45–59¢ rule: 1–2 (−$5.79, −36.6% ROI on $15.80 staked)**."
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1224/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -39982,7 +40805,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-23T14:20:36+08:00",
+  "fetched_at": "2026-12-23T23:36:18+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
@@ -42353,5 +43176,36 @@
   ],
   "notes": "W/L = sign of realizedPnl for closed positions (positions sold early count by their realized P&L); resolved-but-unredeemed positions count as won/lost by their final price. Combos (multi-leg) count as one bet each: P&L = payout - fee-inclusive cost; a combo is in the NBA view if at least one leg is NBA; open combo value is estimated as shares x the product of the leg prices."
  },
- "parse_warnings": []
+ "parse_warnings": [
+  "preview-2026-12-24.md game 1: pick line not parsed",
+  "preview-2026-12-24.md game 1: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 2: pick line not parsed",
+  "preview-2026-12-24.md game 2: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 3: pick line not parsed",
+  "preview-2026-12-24.md game 3: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 4: pick line not parsed",
+  "preview-2026-12-24.md game 4: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 5: pick line not parsed",
+  "preview-2026-12-24.md game 5: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 6: pick line not parsed",
+  "preview-2026-12-24.md game 6: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 7: pick line not parsed",
+  "preview-2026-12-24.md game 7: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 8: pick line not parsed",
+  "preview-2026-12-24.md game 8: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 9: pick line not parsed",
+  "preview-2026-12-24.md game 9: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 10: pick line not parsed",
+  "preview-2026-12-24.md game 10: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 11: pick line not parsed",
+  "preview-2026-12-24.md game 11: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 12: pick line not parsed",
+  "preview-2026-12-24.md game 12: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 13: pick line not parsed",
+  "preview-2026-12-24.md game 13: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 14: pick line not parsed",
+  "preview-2026-12-24.md game 14: Polymarket winner price not parsed",
+  "preview-2026-12-24.md game 15: pick line not parsed",
+  "preview-2026-12-24.md game 15: Polymarket winner price not parsed"
+ ]
 }
