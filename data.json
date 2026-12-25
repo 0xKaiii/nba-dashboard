@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T14:27:50+08:00",
+ "generated_at": "2026-12-25T23:35:15+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-24",
+ "latest_preview_date": "2026-12-26",
  "latest_review_date": "2026-12-24",
  "days": [
   {
@@ -37549,6 +37549,325 @@
      "Don't over-weight early road/home splits when recent form flips. Charlotte's 2-9 road record masked a 6-of-7 surge (and Orlando's 3-8 home mark), while late line movement toward Denver (LAL −4.5 → −2.5) was a clean warning sign on Lakers 63%."
     ]
    }
+  },
+  {
+   "date": "2026-12-26",
+   "file": "preview-2026-12-26.md",
+   "written": null,
+   "games": [
+    {
+     "id": "2026-12-26-SAS-NYK",
+     "n": 1,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "tip_myt": "01:00",
+     "tip_iso": "2026-12-26T01:00:00+08:00",
+     "status_note": "Spurs 26-6, Knicks 15-15",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 65.0,
+     "confidence": 7,
+     "dk_ml": "SA −197 / NY +164 → de-vig SA 63.7%",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 63.7
+     },
+     "pm_ml": "SA 63.5¢ / NY 36.5¢ (SA 63/64, NY 36/37; vol $283.7k)",
+     "spread": {
+      "dk": "SA −4.5",
+      "pm": "Spurs (−4.5): 51.5 / Knicks 48.5"
+     },
+     "total": {
+      "dk": "212.5",
+      "pm": "O/U 212.5: Over 50.5 / Under 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 63.5,
+     "edge": 1.5,
+     "dk_pick_pct": 63.7,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Spurs ML is 63.5¢ (above the 59¢ ceiling of the 45–59¢ rule; also closely aligned with DK 63.7%).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-26-MIA-BOS",
+     "n": 2,
+     "away": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "home": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "tip_myt": "03:30",
+     "tip_iso": "2026-12-26T03:30:00+08:00",
+     "status_note": "Heat 20-10, Celtics 22-8",
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 71.0,
+     "confidence": 8,
+     "dk_ml": "MIA +191 / BOS −230 → de-vig BOS 67.0%",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 67.0
+     },
+     "pm_ml": "BOS 67.5¢ / MIA 32.5¢ (BOS 67/68, MIA 32/33; vol $80.6k)",
+     "spread": {
+      "dk": "BOS −6.5",
+      "pm": "Celtics (−6.5): 49.5 / Heat 50.5"
+     },
+     "total": {
+      "dk": "226.5",
+      "pm": "O/U 226.5: Over 51.5 / Under 48.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 67.5,
+     "edge": 3.5,
+     "dk_pick_pct": 67.0,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Celtics ML is 67.5¢ (above the 59¢ ceiling of the 45–59¢ rule, despite slight ~3.5¢ fair-value lean).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-26-PHI-LAL",
+     "n": 3,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "tip_myt": "06:00",
+     "tip_iso": "2026-12-26T06:00:00+08:00",
+     "status_note": "76ers 19-11, Lakers 23-7",
+     "pick": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "win_pct": 53.0,
+     "confidence": 6,
+     "dk_ml": "PHI −114 / LAL −104 → de-vig PHI 51.1%",
+     "dk_devig": {
+      "abbr": "PHI",
+      "pct": 51.1
+     },
+     "pm_ml": "PHI 50.5¢ / LAL 49.5¢ (PHI 50/51, LAL 49/50; vol $185.8k)",
+     "spread": {
+      "dk": "PHI −1.5",
+      "pm": "76ers (−1.5): 47.5 / Lakers 52.5"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 220.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 50.5,
+     "edge": 2.5,
+     "dk_pick_pct": 51.1,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "QUALIFIES — 45–59¢ rule (unconditional, 0.5u). 76ers ML mid is 50.5¢ (ask 51¢), squarely inside 45–59¢ with sharp ML money confirming. Buy 76ers vs. Lakers — 76ers at ≤51¢ (up to 53¢ with +2¢ allowance), 10 shares (~$5.10), resting TP limit sell 10 shares at entry + 10¢ (61¢). (Note: LeBron James is Probable — if unexpectedly downgraded before 06:00 MYT tip, skip or exit early.)",
+     "bet_bold": [
+      "QUALIFIES — 45–59¢ rule (unconditional, 0.5u).",
+      "50.5¢ (ask 51¢)",
+      "76ers vs. Lakers — 76ers",
+      "≤51¢",
+      "10 shares (~$5.10)",
+      "10 shares at entry + 10¢ (61¢)"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-26-OKC-MIN",
+     "n": 4,
+     "away": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "home": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-26T09:00:00+08:00",
+     "status_note": "Thunder 16-14, Timberwolves 21-10",
+     "pick": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "win_pct": 64.0,
+     "confidence": 6,
+     "dk_ml": "OKC +155 / MIN −185 → de-vig MIN 62.3%",
+     "dk_devig": {
+      "abbr": "MIN",
+      "pct": 62.3
+     },
+     "pm_ml": "MIN 63.5¢ / OKC 36.5¢ (MIN 63/64, OKC 36/37; vol $109.1k)",
+     "spread": {
+      "dk": "MIN −4.5",
+      "pm": "Timberwolves (−4.5): 50.5 / Thunder 49.5"
+     },
+     "total": {
+      "dk": "223.5",
+      "pm": "O/U 221.5: Over 54.5 / Under 45.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 63.5,
+     "edge": 0.5,
+     "dk_pick_pct": 62.3,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Timberwolves ML is 63.5¢ (above the 59¢ ceiling of the 45–59¢ rule).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "*DEN @ GSW (Stephen Curry Questionable + GSW 4 rotation players Out + 2-0 H2H tension) and OKC @ MIN (Ant Out, DiVincenzo/Kuminga Q, 6 Thunder players Out)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-26-DEN-GSW",
+     "n": 5,
+     "away": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "home": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-26T11:30:00+08:00",
+     "status_note": "Nuggets 16-12, Warriors 15-15",
+     "pick": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "win_pct": 61.0,
+     "confidence": 5,
+     "dk_ml": "DEN −191 / GS +160 → de-vig DEN 63.1%",
+     "dk_devig": {
+      "abbr": "DEN",
+      "pct": 63.1
+     },
+     "pm_ml": "DEN 63.5¢ / GS 36.5¢ (DEN 63/64, GS 36/37; vol $97.8k)",
+     "spread": {
+      "dk": "DEN −4.5",
+      "pm": "Nuggets (−4.5): 51.5 / Warriors 48.5"
+     },
+     "total": {
+      "dk": "234.5",
+      "pm": "O/U 235.5: Over 47.5 / Under 52.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 63.5,
+     "edge": -2.5,
+     "dk_pick_pct": 63.1,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS / AVOID — Nuggets ML is 63.5¢ (above 59¢) and Curry's status creates a wide swing.",
+     "bet_bold": [
+      "PASS / AVOID"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "*DEN @ GSW (Stephen Curry Questionable + GSW 4 rotation players Out + 2-0 H2H tension) and OKC @ MIN (Ant Out, DiVincenzo/Kuminga Q, 6 Thunder players Out)"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [],
+    "avoid": [
+     "*DEN @ GSW (Stephen Curry Questionable + GSW 4 rotation players Out + 2-0 H2H tension) and OKC @ MIN (Ant Out, DiVincenzo/Kuminga Q, 6 Thunder players Out)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 290–152 (65.6%, 442 games) · Brier Me 0.213 / DK 0.208 / PM 0.211 · Crisp 20–21 + 1 early exit (≈ −$29.59) · 45–59¢ rule: 1–2 (−$5.79, −36.6% ROI on $15.80 staked) · Take-profit vs hold: 3 bets (−$5.79 vs −$5.79, 0/3 TP fills)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "",
+    "avoid": "**DEN @ GSW** (Stephen Curry Questionable + GSW 4 rotation players Out + 2-0 H2H tension) and **OKC @ MIN** (Ant Out, DiVincenzo/Kuminga Q, 6 Thunder players Out).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU **290–152 (65.6%, 442 games)** · Brier **Me 0.213 / DK 0.208 / PM 0.211** · Crisp **20–21 + 1 early exit (≈ −$29.59)** · **45–59¢ rule: 1–2 (−$5.79, −36.6% ROI on $15.80 staked)** · Take-profit vs hold: 3 bets (−$5.79 vs −$5.79, 0/3 TP fills)."
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": null,
+   "review": null
   }
  ],
  "season": {
@@ -41117,7 +41436,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-24T14:27:50+08:00",
+  "fetched_at": "2026-12-25T23:35:15+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
