@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T14:22:35+08:00",
+ "generated_at": "2026-12-26T23:33:37+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-26",
+ "latest_preview_date": "2026-12-27",
  "latest_review_date": "2026-12-26",
  "days": [
   {
@@ -37963,6 +37963,497 @@
      "Trust active-roster talent over stale season NetRtg when stars flip in/out. PHI (−2.1 season NetRtg) with LeBron + Maxey + Edgecombe crushed Luka-less LAL (+4.8 season NetRtg) by 22 even after closing DK flipped back to LAL −2.5."
     ]
    }
+  },
+  {
+   "date": "2026-12-27",
+   "file": "preview-2026-12-27.md",
+   "written": null,
+   "games": [
+    {
+     "id": "2026-12-27-POR-WSH",
+     "n": 1,
+     "away": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "home": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "tip_myt": "02:00",
+     "tip_iso": "2026-12-27T02:00:00+08:00",
+     "status_note": "Trail Blazers 17-13, Wizards 11-20",
+     "pick": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "win_pct": 69.0,
+     "confidence": 7,
+     "dk_ml": "POR −237 / WSH +196 → de-vig POR 67.5%",
+     "dk_devig": {
+      "abbr": "POR",
+      "pct": 67.5
+     },
+     "pm_ml": "POR 68.5¢ / WSH 31.5¢ (POR 68/69, WSH 31/32; vol $41.0k)",
+     "spread": {
+      "dk": "POR −6.5",
+      "pm": "Trail Blazers (−6.5): 48.5 / Wizards 51.5"
+     },
+     "total": {
+      "dk": "222.5",
+      "pm": "O/U 222.5: Over 50.5 / Under 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 68.5,
+     "edge": 0.5,
+     "dk_pick_pct": 67.5,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Trail Blazers ML is 68.5¢ (above the 59¢ ceiling of the 45–59¢ rule).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-CHA-ATL",
+     "n": 2,
+     "away": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "04:30",
+     "tip_iso": "2026-12-27T04:30:00+08:00",
+     "status_note": "Hornets 11-18, Hawks 18-11",
+     "pick": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "win_pct": 65.0,
+     "confidence": 6,
+     "dk_ml": "CHA +179 / ATL −216 → de-vig ATL 65.6%",
+     "dk_devig": {
+      "abbr": "ATL",
+      "pct": 65.6
+     },
+     "pm_ml": "ATL 66.5¢ / CHA 33.5¢ (ATL 66/67, CHA 33/34; vol $32.0k)",
+     "spread": {
+      "dk": "ATL −5.5",
+      "pm": "Hawks (−5.5): 50.5 / Hornets 49.5"
+     },
+     "total": {
+      "dk": "214.5",
+      "pm": "O/U 214.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 66.5,
+     "edge": -1.5,
+     "dk_pick_pct": 65.6,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Hawks ML is 66.5¢ (above the 59¢ ceiling of the 45–59¢ rule).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-IND-UTA",
+     "n": 3,
+     "away": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "home": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "tip_myt": "06:00",
+     "tip_iso": "2026-12-27T06:00:00+08:00",
+     "status_note": "Pacers 13-17, Jazz 8-23",
+     "pick": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "win_pct": 60.0,
+     "confidence": 7,
+     "dk_ml": "IND −148 / UTAH +125 → de-vig IND 57.3%",
+     "dk_devig": {
+      "abbr": "IND",
+      "pct": 57.3
+     },
+     "pm_ml": "IND 57.5¢ / UTAH 42.5¢ (IND 57/58, UTAH 42/43; vol $40.8k)",
+     "spread": {
+      "dk": "IND −2.5",
+      "pm": "Pacers (−2.5): 50.5 / Jazz 49.5"
+     },
+     "total": {
+      "dk": "233.5",
+      "pm": "O/U 233.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": 2.5,
+     "dk_pick_pct": 57.3,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "Pacers vs. Jazz — buy Pacers at ≤58¢ (max 60¢ w/ +2¢ allowance), 0.5u (10 shares, ~$5.80) · TP sell 10 shares at 68¢ · 45–59 rule · TP +10¢ / hold.",
+     "bet_bold": [
+      "Pacers vs. Jazz",
+      "Pacers",
+      "≤58¢",
+      "0.5u (10 shares, ~$5.80)",
+      "TP sell 10 shares at 68¢"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-NOP-BKN",
+     "n": 4,
+     "away": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "home": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-27T07:00:00+08:00",
+     "status_note": "Pelicans 8-24, Nets 11-19",
+     "pick": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "win_pct": 58.0,
+     "confidence": 6,
+     "dk_ml": "NO +114 / BKN −135 → de-vig BKN 55.1%",
+     "dk_devig": {
+      "abbr": "BKN",
+      "pct": 55.1
+     },
+     "pm_ml": "BKN 56.5¢ / NO 43.5¢ (BKN 56/57, NO 43/44; vol $108.8k)",
+     "spread": {
+      "dk": "BKN −2.5",
+      "pm": "Nets (−2.5): 48.5 / Pelicans 51.5"
+     },
+     "total": {
+      "dk": "225.5",
+      "pm": "O/U 225.5: Over 49.5 / Under 50.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 56.5,
+     "edge": 1.5,
+     "dk_pick_pct": 55.1,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "Pelicans vs. Nets — buy Nets at ≤57¢ (max 59¢ w/ +2¢ allowance), 0.5u (10 shares, ~$5.70) · TP sell 10 shares at 67¢ · 45–59 rule · TP +10¢ / hold.",
+     "bet_bold": [
+      "Pelicans vs. Nets",
+      "Nets",
+      "≤57¢",
+      "0.5u (10 shares, ~$5.70)",
+      "TP sell 10 shares at 67¢"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-TOR-ORL",
+     "n": 5,
+     "away": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "home": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-27T08:00:00+08:00",
+     "status_note": "Raptors 12-18, Magic 15-14",
+     "pick": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "win_pct": 59.0,
+     "confidence": 5,
+     "dk_ml": "TOR +140 / ORL −167 → de-vig ORL 60.0%",
+     "dk_devig": {
+      "abbr": "ORL",
+      "pct": 60.0
+     },
+     "pm_ml": "ORL 60.5¢ / TOR 39.5¢ (ORL 60/61, TOR 39/40; vol $7.9k)",
+     "spread": {
+      "dk": "ORL −3.5",
+      "pm": "Magic (−3.5): 51.5 / Raptors 48.5"
+     },
+     "total": {
+      "dk": "216.5",
+      "pm": "O/U 215.5: Over 50.5 / Under 49.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 60.5,
+     "edge": -1.5,
+     "dk_pick_pct": 60.0,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS / AVOID — Magic ML is 60.5¢ (above the 59¢ ceiling) in a low-liquidity hospital game.",
+     "bet_bold": [
+      "PASS / AVOID"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "*DET @ CHI (Cade + Duren Out makes DET −4.5 / 61.5¢ look inflated against a hot Bulls offense) and TOR @ ORL (both teams missing their top two stars, ORL 3-9 at home, low liquidity)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-DET-CHI",
+     "n": 6,
+     "away": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "home": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-27T09:00:00+08:00",
+     "status_note": "Pistons 17-13, Bulls 13-17",
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 55.0,
+     "confidence": 4,
+     "dk_ml": "DET −173 / CHI +146 → de-vig DET 60.9%",
+     "dk_devig": {
+      "abbr": "DET",
+      "pct": 60.9
+     },
+     "pm_ml": "DET 61.5¢ / CHI 38.5¢ (DET 61/62, CHI 38/39; vol $24.0k)",
+     "spread": {
+      "dk": "DET −4.5",
+      "pm": "Pistons (−4.5): 49.5 / Bulls 50.5"
+     },
+     "total": {
+      "dk": "224.5",
+      "pm": "O/U 224.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 61.5,
+     "edge": -6.5,
+     "dk_pick_pct": 60.9,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS / AVOID — Pistons ML is 61.5¢ (above 59¢ ceiling and ~6.5¢ overpriced). Chicago ML at 38.5¢ is the slate's best live-dog look (informational only; not staked under 45–59¢ rule).",
+     "bet_bold": [
+      "PASS / AVOID"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [
+      "*DET @ CHI (Cade + Duren Out makes DET −4.5 / 61.5¢ look inflated against a hot Bulls offense) and TOR @ ORL (both teams missing their top two stars, ORL 3-9 at home, low liquidity)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-PHX-DAL",
+     "n": 7,
+     "away": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "home": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-27T09:00:00+08:00",
+     "status_note": "Suns 15-15, Mavericks 18-11",
+     "pick": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "win_pct": 61.0,
+     "confidence": 7,
+     "dk_ml": "PHX +131 / DAL −155 → de-vig DAL 58.4%",
+     "dk_devig": {
+      "abbr": "DAL",
+      "pct": 58.4
+     },
+     "pm_ml": "DAL 57.5¢ / PHX 42.5¢ (DAL 57/58, PHX 42/43; vol $21.3k)",
+     "spread": {
+      "dk": "DAL −3.5",
+      "pm": "Mavericks (−2.5): 51.5 / Suns 48.5"
+     },
+     "total": {
+      "dk": "221.5",
+      "pm": "O/U 220.5: Over 52.5 / Under 47.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": 3.5,
+     "dk_pick_pct": 58.4,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "Suns vs. Mavericks — buy Mavericks at ≤58¢ (max 60¢ w/ +2¢ allowance), 0.5u (10 shares, ~$5.80) · TP sell 10 shares at 68¢ · 45–59 rule · TP +10¢ / hold.",
+     "bet_bold": [
+      "Suns vs. Mavericks",
+      "Mavericks",
+      "≤58¢",
+      "0.5u (10 shares, ~$5.80)",
+      "TP sell 10 shares at 68¢"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-27-MEM-LAC",
+     "n": 8,
+     "away": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "home": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-27T11:30:00+08:00",
+     "status_note": "Grizzlies 21-11, Clippers 6-23",
+     "pick": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "win_pct": 77.0,
+     "confidence": 8,
+     "dk_ml": "MEM −359 / LAC +286 → de-vig MEM 75.1%",
+     "dk_devig": {
+      "abbr": "MEM",
+      "pct": 75.1
+     },
+     "pm_ml": "MEM 75.5¢ / LAC 24.5¢ (MEM 75/76, LAC 24/25; vol $12.7k)",
+     "spread": {
+      "dk": "MEM −8.5",
+      "pm": "Grizzlies (−8.5): 52.5 / Clippers 47.5"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 220.5: Over 48.5 / Under 51.5"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 75.5,
+     "edge": 1.5,
+     "dk_pick_pct": 75.1,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": null,
+     "injury_flags": [],
+     "view": null,
+     "bet": "PASS — Grizzlies ML is 75.5¢ (above the 59¢ ceiling of the 45–59¢ rule).",
+     "bet_bold": [
+      "PASS"
+     ],
+     "form": null,
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [],
+    "underdogs": [],
+    "avoid": [
+     "*DET @ CHI (Cade + Duren Out makes DET −4.5 / 61.5¢ look inflated against a hot Bulls offense) and TOR @ ORL (both teams missing their top two stars, ORL 3-9 at home, low liquidity)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "Straight-up 294-153 (65.8%, 447 games) · Brier 0.213 (vs DK 0.208 / PM 0.211) · Crisp real money 20-21 + 1 early exit (≈ −$29.59) · 45–59¢ rule: 1-2 (−$5.79, −36.6% ROI across 3 bets; TP −$5.79 vs hold −$5.79)."
+    ]
+   },
+   "summary_raw": {
+    "top3": "",
+    "underdogs": "",
+    "avoid": "**DET @ CHI** (Cade + Duren Out makes DET −4.5 / 61.5¢ look inflated against a hot Bulls offense) and **TOR @ ORL** (both teams missing their top two stars, ORL 3-9 at home, low liquidity).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "Straight-up **294-153 (65.8%, 447 games)** · Brier **0.213** (vs DK 0.208 / PM 0.211) · Crisp real money **20-21 + 1 early exit (≈ −$29.59)** · **45–59¢ rule: 1-2 (−$5.79, −36.6% ROI across 3 bets; TP −$5.79 vs hold −$5.79)**."
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1227/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -41548,7 +42039,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-26T14:22:35+08:00",
+  "fetched_at": "2026-12-26T23:33:37+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
