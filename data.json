@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T14:22:59+08:00",
+ "generated_at": "2026-12-27T23:33:57+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-27",
+ "latest_preview_date": "2026-12-28",
  "latest_review_date": "2026-12-27",
  "days": [
   {
@@ -38592,6 +38592,48 @@
      "Not verified: exact Polymarket last pre-tip prices (preview mids used); the live Crisp ask for Pacers and Nets at order time (only the DAL 57% screen was captured); actual Crisp fills for the +10¢ TP (ESPN win probability is a proxy only)."
     ]
    }
+  },
+  {
+   "date": "2026-12-28",
+   "file": "preview-2026-12-28.md",
+   "written": null,
+   "games": [],
+   "summary": {
+    "top3": [
+     "1) HOU over OKC (92%, conf 9) · 2) CLE over WSH (76%, conf 7) · 3) NYK over BKN (77%, conf 6) / MIA over CHA (73%, conf 6)"
+    ],
+    "underdogs": [
+     "MEM at LAL (45.5¢, worth it only if Dončić is ruled out) · GSW vs MIN (47.5¢, Curry probable, Edwards out). Long shots I'd avoid: OKC 9.5¢, IND 22.5¢ (stale gap)."
+    ],
+    "avoid": [
+     "POR-DET (hard pass: money vs tickets)",
+     "ATL-SAS (Wembanyama doubtful)",
+     "MIL-ORL (fairly priced)",
+     "PHI-LAC (97% public, no edge)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 300-155 (65.9%) · 45–59 rule 1-2 (−$5.79) · Crisp ≈ −$29.59 (20-21 + 1 early exit) · no Crisp bets placed Dec 21–27 because of the @Jamie login blocker.",
+     "Facts are sourced above. Win probabilities are my estimates, not guarantees.*"
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) HOU over OKC (92%, conf 9) · 2) CLE over WSH (76%, conf 7) · 3) NYK over BKN (77%, conf 6) / MIA over CHA (73%, conf 6)",
+    "underdogs": "MEM at LAL (**45.5¢**, worth it only if Dončić is ruled out) · GSW vs MIN (**47.5¢**, Curry probable, Edwards out). Long shots I'd avoid: OKC 9.5¢, IND 22.5¢ (stale gap).",
+    "avoid": "POR-DET (hard pass: money vs tickets), ATL-SAS (Wembanyama doubtful), MIL-ORL (fairly priced), PHI-LAC (97% public, no edge).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 300-155 (65.9%) · 45–59 rule 1-2 (−$5.79) · Crisp ≈ −$29.59 (20-21 + 1 early exit) · no Crisp bets placed Dec 21–27 because of the @Jamie login blocker.\n*Facts are sourced above. Win probabilities are my estimates, not guarantees.*"
+   },
+   "buys": [],
+   "lessons_applied": [],
+   "pm_raw_file": "raw/d1228/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -42194,7 +42236,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-27T14:22:59+08:00",
+  "fetched_at": "2026-12-27T23:33:57+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
