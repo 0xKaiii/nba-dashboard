@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T23:33:37+08:00",
+ "generated_at": "2026-12-27T14:22:59+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-27",
- "latest_review_date": "2026-12-26",
+ "latest_review_date": "2026-12-27",
  "days": [
   {
    "date": "2026-10-21",
@@ -38022,7 +38022,21 @@
      "form": null,
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "WSH",
+      "final_text": "WSH 123, POR 113",
+      "scores": {
+       "WSH": 123,
+       "POR": 113
+      },
+      "hit": false,
+      "reason": "Trail Blazers 69%, conf 7/10: MISS (bad read, and the injury news went my way).",
+      "grades": [
+       "Trail Blazers 69%, conf 7/10: MISS (bad read, and the injury news went my way). I wrote that Portland would \"clear Washington even if AD plays; if AD sits, this widens further.\" AD sat, the close moved to POR −7.5 (71.8%), and Portland still lost by 10. The miss was the read: I leaned on season NetRtg (+8.8 gap) and ignored that this was Portland's 5th of six straight road games (AP called them sluggish in a matinee), while Washington's young scorers (Dybantsa, Sarr, Riley) carried the offense without AD. The market was just as wrong. Pass (68.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-CHA-ATL",
@@ -38077,7 +38091,21 @@
      "form": null,
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "CHA",
+      "final_text": "CHA 111, ATL 107",
+      "scores": {
+       "CHA": 111,
+       "ATL": 107
+      },
+      "hit": false,
+      "reason": "Hawks 65%, conf 6/10: MISS (under-weighted Charlotte's form; variance in a 4-point finish).",
+      "grades": [
+       "Hawks 65%, conf 6/10: MISS (under-weighted Charlotte's form; variance in a 4-point finish). I cited CHA's 3-9 road record and the 2-0 H2H blowouts, but Charlotte came in 4-1 in its last five and is now 7-1 in its last eight, the same \"recent form flips\" miss as CHA over ORL on Dec 24. Atlanta's cold three-point shooting and a missed tying three decided a close game. Pass (66.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-IND-UTA",
@@ -38136,7 +38164,21 @@
      "form": null,
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "IND",
+      "final_text": "IND 118, UTA 114",
+      "scores": {
+       "IND": 118,
+       "UTA": 114
+      },
+      "hit": true,
+      "reason": "Pacers 60%, conf 7/10: HIT (reasoning right, but shakier than the lead suggested). The NetRtg/SRS edge and Utah's missing center showed up for three quarters; the blown 20-point lead made it a 4-point game.",
+      "grades": [
+       "Pacers 60%, conf 7/10: HIT (reasoning right, but shakier than the lead suggested). The NetRtg/SRS edge and Utah's missing center showed up for three quarters; the blown 20-point lead made it a 4-point game. The +5.7 pt disagreement vs the close (60% vs 54.3%) went my way. 45–59¢ bet NOT PLACED because of the @Jamie login: hypothetical WIN, +$4.20 held (10 sh @58¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-NOP-BKN",
@@ -38195,7 +38237,21 @@
      "form": null,
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "BKN",
+      "final_text": "BKN 113, NOP 110",
+      "scores": {
+       "BKN": 113,
+       "NOP": 110
+      },
+      "hit": true,
+      "reason": "Nets 58%, conf 6/10: HIT (reasoning right, close finish). Health, the 2-0 H2H edge and New Orleans' skid held, but it came down to the last possession.",
+      "grades": [
+       "Nets 58%, conf 6/10: HIT (reasoning right, close finish). Health, the 2-0 H2H edge and New Orleans' skid held, but it came down to the last possession. 45–59¢ bet NOT PLACED because of the @Jamie login: hypothetical WIN, +$4.30 held (10 sh @57¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-TOR-ORL",
@@ -38252,7 +38308,21 @@
      "avoid": [
       "*DET @ CHI (Cade + Duren Out makes DET −4.5 / 61.5¢ look inflated against a hot Bulls offense) and TOR @ ORL (both teams missing their top two stars, ORL 3-9 at home, low liquidity)"
      ],
-     "result": null
+     "result": {
+      "winner": "ORL",
+      "final_text": "ORL 94, TOR 84",
+      "scores": {
+       "ORL": 94,
+       "TOR": 84
+      },
+      "hit": true,
+      "reason": "Magic 59%, conf 5/10: HIT (right side, partly against my own spread lean). The defensive-spine read held in the second half, when Toronto shot 13% from deep, even though Poeltl played. Low confidence was appropriate for a hospital game.",
+      "grades": [
+       "Magic 59%, conf 5/10: HIT (right side, partly against my own spread lean). The defensive-spine read held in the second half, when Toronto shot 13% from deep, even though Poeltl played. Low confidence was appropriate for a hospital game. Avoid/Pass (60.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-DET-CHI",
@@ -38309,7 +38379,21 @@
      "avoid": [
       "*DET @ CHI (Cade + Duren Out makes DET −4.5 / 61.5¢ look inflated against a hot Bulls offense) and TOR @ ORL (both teams missing their top two stars, ORL 3-9 at home, low liquidity)"
      ],
-     "result": null
+     "result": {
+      "winner": "DET",
+      "final_text": "DET 115, CHI 106",
+      "scores": {
+       "DET": 115,
+       "CHI": 106
+      },
+      "hit": true,
+      "reason": "Pistons 55%, conf 4/10: HIT (right side, but my price read was wrong).",
+      "grades": [
+       "Pistons 55%, conf 4/10: HIT (right side, but my price read was wrong). I called DET 61.5¢ \"~6.5¢ overpriced\" and named Bulls ML at 38.5¢ the slate's best live-dog look; the close rose to DET 62.4%, and Detroit won by 9 without Cade, Duren or Collins. Discounting Detroit for missing creators was reasonable, but the market had Detroit right. The informational Bulls dog missed. Avoid/Pass (61.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-PHX-DAL",
@@ -38368,7 +38452,21 @@
      "form": null,
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "DAL",
+      "final_text": "DAL 117, PHX 109",
+      "scores": {
+       "DAL": 117,
+       "PHX": 109
+      },
+      "hit": true,
+      "reason": "Mavericks 61%, conf 7/10: HIT (right winner, partly lucky on the comeback). The Flagg/home-form case was right, but Dallas trailed by 14 late in Q3 and won on a late run, so the result leaned on clutch shot-making.",
+      "grades": [
+       "Mavericks 61%, conf 7/10: HIT (right winner, partly lucky on the comeback). The Flagg/home-form case was right, but Dallas trailed by 14 late in Q3 and won on a late run, so the result leaned on clutch shot-making. The +4.0 pt disagreement vs the close (61% vs 57.0%) went my way. 45–59¢ bet NOT PLACED because of the @Jamie login: hypothetical WIN, +$4.20 held (10 sh @58¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-27-MEM-LAC",
@@ -38423,7 +38521,21 @@
      "form": null,
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "MEM",
+      "final_text": "MEM 122, LAC 100",
+      "scores": {
+       "MEM": 122,
+       "LAC": 100
+      },
+      "hit": true,
+      "reason": "Grizzlies 77%, conf 8/10: HIT (reasoning right). Top pick, in line with the close (77.1%). Pass (75.5¢ > 59¢).",
+      "grades": [
+       "Grizzlies 77%, conf 8/10: HIT (reasoning right). Top pick, in line with the close (77.1%). Pass (75.5¢ > 59¢)."
+      ],
+      "how": "---",
+      "notes": null
+     }
     }
    ],
    "summary": {
@@ -38453,18 +38565,44 @@
    "buys": [],
    "lessons_applied": [],
    "pm_raw_file": "raw/d1227/pm-summary.txt",
-   "review": null
+   "review": {
+    "file": "review-2026-12-27.md",
+    "brier": {
+     "me": 0.226,
+     "dk": 0.234,
+     "pm": 0.228
+    },
+    "units": 0.0,
+    "units_text": "",
+    "day_summary": [
+     "Straight-up: 6–2 (75.0%) (season: 300–155, 65.9%, 455 games)",
+     "Spreads (staked): 0–0 (season: 11–21; closing favorites 6–2 ATS; unstaked spread leans 4–3)",
+     "Totals (staked): 0–0 (season: 11–9; Overs 4–4 vs close; unstaked total leans 4–4)",
+     "Value picks (staked): 0–0 (season: Core 3–3, Small/secondary 44–49). Informational Bulls ML 38.5¢ dog missed; Jazz ML 42.5¢ dog was conditional on Markkanen and Nurkić both playing, Nurkić sat, and Utah lost.",
+     "Units: 0.00u (0 bets staked)",
+     "Crisp real money: $0.00 (season: 20–21 + 1 early exit, ≈ −$29.59; @HamChoi cash $30.64)",
+     "45–59¢ rule: 0–0 today (running: 1–2, −$5.79, −36.6% ROI); hypothetical skipped bets today 3–0, +$12.70 hold / +$3.00 TP proxy",
+     "Take-profit vs hold: no bets today (running: 3 bets, 0 TP fills; actual −$5.79 vs hold −$5.79)",
+     "Brier: Me 0.226 / DK 0.234 / Polymarket 0.228 (cumulative 455 games: Me 0.213 / DK 0.208 / Polymarket 0.211)"
+    ],
+    "lessons": [
+     "Fix the Crisp @Jamie ($0.01) login blocker. Six straight slates (Dec 21–27) have logged 0 real bets. Today's three blocked 45–59¢ bets all won: +$12.70 hypothetical hold, +$3.00 on the +10¢ TP proxy. Across Dec 21–27 the blocked qualifying bets are 6–4 hold.",
+     "A star sitting doesn't rescue a tired road team. Portland lost 123-113 at Washington even though Anthony Davis and Kyshawn George both sat, on the 5th of six straight road games, shooting 10-39 from three. Check schedule fatigue and recent shooting before treating an opponent's absence as extra edge.",
+     "Respect a hot team's recent form over season road/H2H records. Charlotte (7-1 in its last eight) beat Atlanta by 4 after I leaned on CHA's 3-9 road mark, the second time in four days a Charlotte heater beat my season-split read. And don't call a depleted favorite overpriced on missing stars alone: Cade-less, Duren-less Detroit won by 9, and the Bulls 38.5¢ dog lost.",
+     "Not verified: exact Polymarket last pre-tip prices (preview mids used); the live Crisp ask for Pacers and Nets at order time (only the DAL 57% screen was captured); actual Crisp fills for the +10¢ TP (ESPN win probability is a proxy only)."
+    ]
+   }
   }
  ],
  "season": {
   "record_table": [
    {
     "category": "Straight-up winners",
-    "record": "294-153",
-    "w": 294,
-    "l": 153,
+    "record": "300-155",
+    "w": 300,
+    "l": 155,
     "units": null,
-    "notes": "Sum of the daily log (65.8%, 447 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1, 12-21 7-3, 12-22 7-3, 12-23 1-2, 12-24 9-6, 12-26 4-1"
+    "notes": "Sum of the daily log (65.9%, 455 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1, 12-21 7-3, 12-22 7-3, 12-23 1-2, 12-24 9-6, 12-26 4-1, 12-27 6-2"
    },
    {
     "category": "Spread picks",
@@ -38472,7 +38610,7 @@
     "w": 11,
     "l": 21,
     "units": null,
-    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..26: 0 ATS stakes)"
+    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..27: 0 ATS stakes)"
    },
    {
     "category": "Totals",
@@ -38480,7 +38618,7 @@
     "w": 11,
     "l": 9,
     "units": null,
-    "notes": "Staked/explicit totals only (last staked 11-09; 12-26 all passed, Overs 1-4 vs close)"
+    "notes": "Staked/explicit totals only (last staked 11-09; 12-27 all passed, Overs 4-4 vs close)"
    },
    {
     "category": "Core value picks",
@@ -38496,7 +38634,7 @@
     "w": 44,
     "l": 49,
     "units": -1.81,
-    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..26 0.00u, 0 bets)"
+    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets)"
    },
    {
     "category": "Crisp real money",
@@ -38504,7 +38642,7 @@
     "w": 20,
     "l": 21,
     "units": null,
-    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20..26 $0.00, 0 bets — @Jamie $0.01 login blocker on default Chrome profile)"
+    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20..27 $0.00, 0 bets — @Jamie $0.01 login blocker on default Chrome profile)"
    },
    {
     "category": "45–59¢ rule",
@@ -38512,7 +38650,7 @@
     "w": 1,
     "l": 2,
     "units": null,
-    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21..26: 0 bets — @Jamie login blocker + price skips)"
+    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21..27: 0 bets — @Jamie login blocker + price skips)"
    },
    {
     "category": "Take-profit vs hold",
@@ -38520,15 +38658,15 @@
     "w": null,
     "l": null,
     "units": null,
-    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed; 12-21..26: 0 bets placed)"
+    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed; 12-21..27: 0 bets placed)"
    }
   ],
   "brier": {
    "me": 0.213,
    "dk": 0.208,
    "pm": 0.211,
-   "games": 447,
-   "notes": "Cumulative, 447 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-26: Me 0.198 / DK 0.218 / PM 0.204 across 5 games)"
+   "games": 455,
+   "notes": "Cumulative, 455 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-27: Me 0.226 / DK 0.234 / PM 0.228 across 8 games)"
   }
  },
  "lessons": [
@@ -41531,29 +41669,41 @@
      "pm": 0.204
     },
     "log": null
+   },
+   {
+    "date": "2026-12-27",
+    "su_w": 6,
+    "su_l": 2,
+    "units": 0.0,
+    "brier": {
+     "me": 0.226,
+     "dk": 0.234,
+     "pm": 0.228
+    },
+    "log": null
    }
   ],
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 152,
-    "hits": 90,
-    "avg_pred": 54.6,
-    "actual": 59.2
+    "n": 155,
+    "hits": 93,
+    "avg_pred": 54.7,
+    "actual": 60.0
    },
    {
     "bucket": "60–69%",
-    "n": 116,
-    "hits": 67,
-    "avg_pred": 64.8,
-    "actual": 57.8
+    "n": 120,
+    "hits": 69,
+    "avg_pred": 64.7,
+    "actual": 57.5
    },
    {
     "bucket": "70–79%",
-    "n": 101,
-    "hits": 78,
+    "n": 102,
+    "hits": 79,
     "avg_pred": 73.8,
-    "actual": 77.2
+    "actual": 77.5
    },
    {
     "bucket": "80%+",
@@ -41569,8 +41719,8 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 264,
-      "l": 124
+      "w": 270,
+      "l": 126
      },
      {
       "label": "Picked underdog",
@@ -41584,13 +41734,13 @@
     "groups": [
      {
       "label": "Home pick",
-      "w": 157,
-      "l": 90
+      "w": 160,
+      "l": 91
      },
      {
       "label": "Road pick",
-      "w": 119,
-      "l": 49
+      "w": 122,
+      "l": 50
      }
     ]
    },
@@ -41599,13 +41749,13 @@
     "groups": [
      {
       "label": "I was above market",
-      "w": 87,
-      "l": 64
+      "w": 91,
+      "l": 65
      },
      {
       "label": "At/below market",
-      "w": 189,
-      "l": 75
+      "w": 191,
+      "l": 76
      }
     ]
    },
@@ -41614,32 +41764,32 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 172,
+      "w": 174,
       "l": 105
      },
      {
       "label": "Conf 6-10",
-      "w": 104,
-      "l": 34
+      "w": 108,
+      "l": 36
      }
     ]
    }
   ],
-  "graded_games": 415,
+  "graded_games": 423,
   "glance": {
    "record": {
-    "w": 276,
-    "l": 139,
-    "n": 415,
+    "w": 282,
+    "l": 141,
+    "n": 423,
     "pct": 67
    },
    "streak": {
     "type": "W",
-    "len": 1
+    "len": 6
    },
    "units_total": -1.91,
-   "units_days_stated": 57,
-   "units_days_total": 58,
+   "units_days_stated": 58,
+   "units_days_total": 59,
    "units_series": [
     {
      "date": "2026-10-21",
@@ -41930,64 +42080,69 @@
      "date": "2026-12-26",
      "units": 0.0,
      "cum": -1.91
+    },
+    {
+     "date": "2026-12-27",
+     "units": 0.0,
+     "cum": -1.91
     }
    ],
    "last7": {
-    "w": 28,
-    "l": 15,
-    "n": 43,
-    "pct": 65,
+    "w": 34,
+    "l": 17,
+    "n": 51,
+    "pct": 67,
     "units": 0.0,
-    "start": "2026-12-20",
-    "end": "2026-12-26",
-    "days": 5,
-    "units_days": 5
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "days": 6,
+    "units_days": 6
    },
    "insights": [
     {
-     "w": 119,
+     "w": 120,
      "l": 28,
-     "n": 147,
+     "n": 148,
      "pct": 81,
      "key": "big_fav",
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 90,
+     "w": 93,
      "l": 62,
-     "n": 152,
-     "pct": 59,
+     "n": 155,
+     "pct": 60,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
     },
     {
-     "w": 32,
+     "w": 33,
      "l": 29,
-     "n": 61,
-     "pct": 52,
+     "n": 62,
+     "pct": 53,
      "key": "disagree_up",
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 141,
-     "l": 72,
-     "n": 213,
+     "w": 145,
+     "l": 74,
+     "n": 219,
      "pct": 66,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
     },
     {
-     "w": 103,
+     "w": 104,
      "l": 38,
-     "n": 141,
+     "n": 142,
      "pct": 73,
      "key": "disagree_down",
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 104,
-     "l": 34,
-     "n": 138,
+     "w": 108,
+     "l": 36,
+     "n": 144,
      "pct": 75,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
@@ -42001,9 +42156,9 @@
      "text": "Picking the underdog"
     },
     {
-     "w": 119,
-     "l": 49,
-     "n": 168,
+     "w": 122,
+     "l": 50,
+     "n": 172,
      "pct": 71,
      "key": "road",
      "text": "Picking the road team"
@@ -42024,22 +42179,22 @@
      "w": 44,
      "l": 49,
      "units": -1.81,
-     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..26 0.00u, 0 bets)"
+     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets)"
     }
    ],
    "brier": {
     "me": 0.213,
     "dk": 0.208,
     "pm": 0.211,
-    "games": 447,
-    "notes": "Cumulative, 447 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-26: Me 0.198 / DK 0.218 / PM 0.204 across 5 games)"
+    "games": 455,
+    "notes": "Cumulative, 455 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-27: Me 0.226 / DK 0.234 / PM 0.228 across 8 games)"
    }
   }
  },
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-26T23:33:37+08:00",
+  "fetched_at": "2026-12-27T14:22:59+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
