@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:22:37+08:00",
+ "generated_at": "2026-12-28T14:22:53+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-28",
  "latest_review_date": "2026-12-28",
@@ -40759,24 +40759,6 @@
    ],
    "core_value": null,
    "small_value": null
-  },
-  {
-   "date": "2026-12-28",
-   "text": "SU 9-3 (Hits: CLE 123-104 ✅, Mitchell 34/Harden 29, 39-20 Q3; NYK 115-106 ✅, Brunson/Bridges 27 each, 21-2 Q4 run; ORL 113-92 ✅, K. Porter Jr. 27; UTA 122-117 ✅, Markkanen 25, blew 19-pt lead; SAS 132-96 ✅ without Wemby, Harper 26/Castle 24; DET 104-97 ✅, led 65-40 at half, POR 22 TO; DEN 125-102 ✅, Murray 38; GSW 105-104 ✅, Lendeborg go-ahead FTs at 0:26; PHI 119-117 ✅, Maxey 39, no LeBron. Misses: HOU ❌ lost 102-119 to depleted OKC, McCain 29, OKC 18-36 3P vs HOU 5-26; MIA ❌ lost 123-129 to CHA, CHA rallied from 22 down on a 70-29 run, Miller 33; MEM ❌ lost 98-110 at no-Luka LAL, Reaves 40, MEM 9-35 3P). ATS 0-0 (unstaked spread leans 2-2). Totals 0-0 (no leans; Overs 6-6 vs close). Value 0-1, −0.54u. Closing favorites 7-5 ATS; 2 dogs won outright. Big disagreements 2-3 (running 47-82). Brier me 0.226 vs DK 0.221 / PM 0.219; cumulative me 0.213 / DK 0.208 / PM 0.211 (467). Crisp (Agent API, @HamChoi): 0-1, −$5.42 — Grizzlies ML 45–59 rule, conditional Luka OUT (met), 11 sh @48¢ ($5.41728 incl. fees), lost; 58¢ TP placed, not filled (no sell trade, 11 sh still held). Not placed: Jazz ML skipped on price (58¢ > 57¢ max; check also cited Nurkić OUT, not a preview condition), Warriors ML conditional Curry available but 52¢ > 51¢ max, Pistons ML skipped by hard pass; all three won (hypothetical +$13.83 hold). Cash $25.17. Running ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: don't assume a depleted team collapses or give it top confidence (OKC won by 17); a star sitting isn't an edge when the close still favors the other side (Luka out, LAL won); hot form keeps beating my reads (CHA) and the hard pass skipped a DET winner. Full review: review-2026-12-28.md.",
-   "su": [
-    9,
-    3
-   ],
-   "ats": [
-    0,
-    0
-   ],
-   "totals": [
-    0,
-    0
-   ],
-   "core_value": null,
-   "small_value": null
   }
  ],
  "track": {
@@ -42565,24 +42547,7 @@
      "dk": 0.221,
      "pm": 0.219
     },
-    "log": {
-     "date": "2026-12-28",
-     "text": "SU 9-3 (Hits: CLE 123-104 ✅, Mitchell 34/Harden 29, 39-20 Q3; NYK 115-106 ✅, Brunson/Bridges 27 each, 21-2 Q4 run; ORL 113-92 ✅, K. Porter Jr. 27; UTA 122-117 ✅, Markkanen 25, blew 19-pt lead; SAS 132-96 ✅ without Wemby, Harper 26/Castle 24; DET 104-97 ✅, led 65-40 at half, POR 22 TO; DEN 125-102 ✅, Murray 38; GSW 105-104 ✅, Lendeborg go-ahead FTs at 0:26; PHI 119-117 ✅, Maxey 39, no LeBron. Misses: HOU ❌ lost 102-119 to depleted OKC, McCain 29, OKC 18-36 3P vs HOU 5-26; MIA ❌ lost 123-129 to CHA, CHA rallied from 22 down on a 70-29 run, Miller 33; MEM ❌ lost 98-110 at no-Luka LAL, Reaves 40, MEM 9-35 3P). ATS 0-0 (unstaked spread leans 2-2). Totals 0-0 (no leans; Overs 6-6 vs close). Value 0-1, −0.54u. Closing favorites 7-5 ATS; 2 dogs won outright. Big disagreements 2-3 (running 47-82). Brier me 0.226 vs DK 0.221 / PM 0.219; cumulative me 0.213 / DK 0.208 / PM 0.211 (467). Crisp (Agent API, @HamChoi): 0-1, −$5.42 — Grizzlies ML 45–59 rule, conditional Luka OUT (met), 11 sh @48¢ ($5.41728 incl. fees), lost; 58¢ TP placed, not filled (no sell trade, 11 sh still held). Not placed: Jazz ML skipped on price (58¢ > 57¢ max; check also cited Nurkić OUT, not a preview condition), Warriors ML conditional Curry available but 52¢ > 51¢ max, Pistons ML skipped by hard pass; all three won (hypothetical +$13.83 hold). Cash $25.17. Running ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: don't assume a depleted team collapses or give it top confidence (OKC won by 17); a star sitting isn't an edge when the close still favors the other side (Luka out, LAL won); hot form keeps beating my reads (CHA) and the hard pass skipped a DET winner. Full review: review-2026-12-28.md.",
-     "su": [
-      9,
-      3
-     ],
-     "ats": [
-      0,
-      0
-     ],
-     "totals": [
-      0,
-      0
-     ],
-     "core_value": null,
-     "small_value": null
-    }
+    "log": null
    }
   ],
   "calibration": [
@@ -43101,7 +43066,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-28T14:22:37+08:00",
+  "fetched_at": "2026-12-28T14:22:53+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
