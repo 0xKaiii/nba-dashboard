@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T23:33:57+08:00",
+ "generated_at": "2026-12-28T14:22:37+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-28",
- "latest_review_date": "2026-12-27",
+ "latest_review_date": "2026-12-28",
  "days": [
   {
    "date": "2026-10-21",
@@ -38597,7 +38597,794 @@
    "date": "2026-12-28",
    "file": "preview-2026-12-28.md",
    "written": null,
-   "games": [],
+   "games": [
+    {
+     "id": "2026-12-28-OKC-HOU",
+     "n": 1,
+     "away": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "home": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "tip_myt": "04:30",
+     "tip_iso": "2026-12-28T04:30:00+08:00",
+     "status_note": "OKC 17-14, HOU 22-8",
+     "pick": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "win_pct": 92.0,
+     "confidence": 9,
+     "dk_ml": "OKC +740 / HOU -1180 (≈92% HOU no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Thunder 9.5¢ / Rockets 90.5¢ (bid/ask 0.09/0.1, 428,707 vol)",
+     "spread": {
+      "dk": "HOU -16.5 (-111)",
+      "pm": "Rockets (-17.5) — Rockets 48.5¢ / Thunder 51.5¢"
+     },
+     "total": {
+      "dk": "220.5",
+      "pm": "O/U 218.5 — Over 53.5¢ / Under 46.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 90.5,
+     "edge": 1.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "OKC OUT: Gilgeous-Alexander (ankle), Caruso, Hartenstein, Holmgren, J. Williams, Jaylin Williams, Mitchell (ACL), Wallace, Sorber. HOU: Jabari Smith Jr. probable.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "HOU NetRtg +9.5 (ORtg 121.8, 2nd-best offense), 3-2 L5; won the first meeting 119-98. OKC +2.6 season, but tonight's group is basically the bench (Mara is the last healthy big).",
+     "sentiment": "Everyone is on HOU; the only debate is the -16.5. Money is on HOU -16.5.",
+     "avoid": [],
+     "result": {
+      "winner": "OKC",
+      "final_text": "OKC 119, HOU 102",
+      "scores": {
+       "OKC": 119,
+       "HOU": 102
+      },
+      "hit": false,
+      "reason": "Rockets 92%, conf 9/10: MISS (bad read). My top pick and highest confidence of the night.",
+      "grades": [
+       "Rockets 92%, conf 9/10: MISS (bad read). My top pick and highest confidence of the night. The lesson I cited (\"thin teams missing several starters collapse\") did not hold: this OKC group shot the ball well from deep and its bench outplayed Houston's, while Houston went cold from three. The market was just as wrong (close 89.8%). Lean HOU −16.5 missed by 34.5. Pass (90.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-WSH-CLE",
+     "n": 2,
+     "away": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "home": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-28T07:00:00+08:00",
+     "status_note": "WSH 12-20, CLE 14-17",
+     "pick": {
+      "abbr": "CLE",
+      "city": "Cleveland",
+      "name": "Cavaliers"
+     },
+     "win_pct": 76.0,
+     "confidence": 7,
+     "dk_ml": "WSH +389 / CLE -511 (≈80% CLE)",
+     "dk_devig": null,
+     "pm_ml": "Wizards 19.5¢ / Cavaliers 80.5¢ (bid/ask 0.19/0.2, 25,676 vol)",
+     "spread": {
+      "dk": "CLE -11.5 (-115)",
+      "pm": "Cavaliers (-11.5) — Cavaliers 50¢ / Wizards 50¢"
+     },
+     "total": {
+      "dk": "228.5",
+      "pm": "O/U 227.5 — Over 51.5¢ / Under 48.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 80.5,
+     "edge": -4.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "WSH on a back-to-back. Anthony Davis (back) and Kyshawn George (groin) day-to-day after missing last night's 123-113 win over POR (Dybantsa 25, Riley/Sarr 24). WSH hasn't filed yet. CLE OUT: Tyson, Tomlin.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "CLE −1.5 net (28th-ranked defense per bettors on X), 4-1 L5, and won both meetings by 10 and 13. WSH −5.7, but 3-2 L5 and playing better lately.",
+     "sentiment": null,
+     "avoid": [],
+     "result": {
+      "winner": "CLE",
+      "final_text": "CLE 123, WSH 104",
+      "scores": {
+       "CLE": 123,
+       "WSH": 104
+      },
+      "hit": true,
+      "reason": "Cavaliers 76%, conf 7/10: HIT (reasoning right). Cleveland's talent and Washington's back-to-back showed after halftime. My lean WSH +11.5 missed: Cleveland won by 19. Pass (80.5¢ > 59¢).",
+      "grades": [
+       "Cavaliers 76%, conf 7/10: HIT (reasoning right). Cleveland's talent and Washington's back-to-back showed after halftime. My lean WSH +11.5 missed: Cleveland won by 19. Pass (80.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-CHA-MIA",
+     "n": 3,
+     "away": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "home": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-28T07:00:00+08:00",
+     "status_note": "CHA 12-18, MIA 20-11",
+     "pick": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "win_pct": 73.0,
+     "confidence": 6,
+     "dk_ml": "CHA +310 / MIA -393 (≈77% MIA)",
+     "dk_devig": null,
+     "pm_ml": "Hornets 23.5¢ / Heat 76.5¢ (bid/ask 0.23/0.24, 54,435 vol)",
+     "spread": {
+      "dk": "MIA -9.5 (-110)",
+      "pm": "Heat (-9.5) — Heat 50.5¢ / Hornets 49.5¢"
+     },
+     "total": {
+      "dk": "218.5",
+      "pm": "O/U 220.5 — Over 46¢ / Under 54¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 76.5,
+     "edge": -3.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "CHA on a back-to-back (won 111-107 at ATL last night). CHA OUT: Kon Knueppel, Coby White. Diabate and Grayson Allen day-to-day. CHA hasn't filed. MIA: none listed by ESPN.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "CHA is 4-1 L5 (beat OKC, PHI, ORL, ATL) and won the first meeting 115-110. MIA +0.2 net, 3-2 L5 but lost 143-110 to CHI and 131-85 at BOS within the week.",
+     "sentiment": null,
+     "avoid": [],
+     "result": {
+      "winner": "CHA",
+      "final_text": "CHA 129, MIA 123",
+      "scores": {
+       "CHA": 129,
+       "MIA": 123
+      },
+      "hit": false,
+      "reason": "Heat 73%, conf 6/10: MISS (recent form again, plus variance in a 22-point comeback).",
+      "grades": [
+       "Heat 73%, conf 6/10: MISS (recent form again, plus variance in a 22-point comeback). I said I was applying \"respect hot recent form,\" but I still had Miami 73%, and Charlotte's heater (now 8-1 in nine) beat a Miami team that has now collapsed for long stretches in three straight games. The spread lean CHA +9.5 hit because Charlotte won outright. The close (78.3%) was more wrong than I was. Pass (76.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-BKN-NYK",
+     "n": 4,
+     "away": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "home": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-28T07:00:00+08:00",
+     "status_note": "BKN 12-19, NYK 15-16",
+     "pick": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "win_pct": 77.0,
+     "confidence": 6,
+     "dk_ml": "BKN +396 / NYK -522 (≈81% NYK)",
+     "dk_devig": null,
+     "pm_ml": "Nets 18.5¢ / Knicks 81.5¢ (bid/ask 0.18/0.19, 61,482 vol)",
+     "spread": {
+      "dk": "NYK -11.5 (-112)",
+      "pm": "Knicks (-11.5) — Knicks 50.5¢ / Nets 49.5¢"
+     },
+     "total": {
+      "dk": "212.5",
+      "pm": "O/U 230.5 — Over 17¢ / Under 83¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 81.5,
+     "edge": -4.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "BKN on a back-to-back (113-110 over NOP last night). BKN hasn't filed; ESPN has Traore OUT. NYK OUT: McBride, Diawara. Shamet questionable (calf).",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "NYK +1.9 net but 1-4 L5, including home losses to UTA (by 13) and SA. BKN 3-2 L5. NYK won the first meeting 103-90.",
+     "sentiment": null,
+     "avoid": [],
+     "result": {
+      "winner": "NYK",
+      "final_text": "NYK 115, BKN 106",
+      "scores": {
+       "NYK": 115,
+       "BKN": 106
+      },
+      "hit": true,
+      "reason": "Knicks 77%, conf 6/10: HIT (reasoning right, slow start). Talent and rest won out despite New York's poor form, but Brooklyn led at half. Lean BKN +11.5 hit: New York won by 9. Pass (81.5¢ > 59¢).",
+      "grades": [
+       "Knicks 77%, conf 6/10: HIT (reasoning right, slow start). Talent and rest won out despite New York's poor form, but Brooklyn led at half. Lean BKN +11.5 hit: New York won by 9. Pass (81.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-MIL-ORL",
+     "n": 5,
+     "away": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "home": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-28T07:00:00+08:00",
+     "status_note": "MIL 5-27, ORL 16-14",
+     "pick": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "win_pct": 74.0,
+     "confidence": 5,
+     "dk_ml": "MIL +276 / ORL -344 (≈75% ORL)",
+     "dk_devig": null,
+     "pm_ml": "Bucks 25.5¢ / Magic 74.5¢ (bid/ask 0.25/0.26, 24,420 vol)",
+     "spread": {
+      "dk": "ORL -8.5 (-114)",
+      "pm": "Magic (-8.5) — Magic 51.5¢ / Bucks 48.5¢"
+     },
+     "total": {
+      "dk": "220.5",
+      "pm": "O/U 218.5 — Over 55.5¢ / Under 44.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 74.5,
+     "edge": -0.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ORL on a back-to-back (94-84 over TOR last night). ORL OUT: Banchero, F. Wagner, Bitadze. Porter Jr. and Richardson day-to-day. MIL OUT: Kuzma, Turner, Jaquez, Dieng. LeVert probable officially (ESPN: out). Ware questionable.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "MIL −10.8 net, 0-5 L5. ORL +0.7 net, 3-2 L5, won the first meeting 107-99.",
+     "sentiment": null,
+     "avoid": [
+      "MIL-ORL (fairly priced)"
+     ],
+     "result": {
+      "winner": "ORL",
+      "final_text": "ORL 113, MIL 92",
+      "scores": {
+       "ORL": 113,
+       "MIL": 92
+      },
+      "hit": true,
+      "reason": "Magic 74%, conf 5/10: HIT (reasoning right). Fairly priced (close 74.0%) and it played out that way. Avoid/Pass.",
+      "grades": [
+       "Magic 74%, conf 5/10: HIT (reasoning right). Fairly priced (close 74.0%) and it played out that way. Avoid/Pass."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-UTA-SAC",
+     "n": 6,
+     "away": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "home": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "tip_myt": "07:00",
+     "tip_iso": "2026-12-28T07:00:00+08:00",
+     "status_note": "UTA 8-24, SAC 4-25",
+     "pick": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "win_pct": 57.0,
+     "confidence": 5,
+     "dk_ml": "UTA -142 / SAC +120 (≈56% UTA)",
+     "dk_devig": null,
+     "pm_ml": "Jazz 55.5¢ / Kings 44.5¢ (bid/ask 0.55/0.56, 31,784 vol)",
+     "spread": {
+      "dk": "UTA -2.5 (-112)",
+      "pm": "Jazz (-2.5) — Jazz 50.5¢ / Kings 49.5¢"
+     },
+     "total": {
+      "dk": "235.5",
+      "pm": "O/U 233.5 — Over 53.5¢ / Under 46.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 55.5,
+     "edge": 1.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "UTA on a back-to-back (lost 118-114 to IND at home, then flew to SAC). UTA OUT (ESPN): Darryn Peterson, Josh Green. Nurkic day-to-day. UTA hasn't filed. SAC OUT: Murray, Simmons, Black.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "SAC has the league's worst net rating (−12.0: 107.7 ORtg) and has lost 3 straight. UTA is −5.9 and 1-4 L5. A 6-point net-rating gap minus home court and the back-to-back makes UTA about a 2-point favorite.",
+     "sentiment": "Split. Handicappers on X have both \"Jazz -1.5 play of the day\" and \"Kings +2.5.\" Public is heavily on UTA.",
+     "avoid": [],
+     "result": {
+      "winner": "UTA",
+      "final_text": "UTA 122, SAC 117",
+      "scores": {
+       "UTA": 122,
+       "SAC": 117
+      },
+      "hit": true,
+      "reason": "Jazz 57%, conf 5/10: HIT (reasoning right, but Utah blew a 19-point lead). The net-rating gap held up despite the back-to-back and Nurkić sitting.",
+      "grades": [
+       "Jazz 57%, conf 5/10: HIT (reasoning right, but Utah blew a 19-point lead). The net-rating gap held up despite the back-to-back and Nurkić sitting. 45–59¢ bet NOT PLACED: at the 06:49 MYT check the Jazz ask was 58¢, above the 57¢ maximum (preview limit 56¢ + 2¢), so the price skip was correct under the 2¢ rule. The check log also cited Nurkić being ruled out as a failed \"pre-tip injury condition,\" but the preview listed this bet as unconditional, so that was not a preview condition. Hypothetical: WIN, +$4.20 held on 10 sh @58¢ (or +$1.00 if a 68¢ TP filled)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-ATL-SAS",
+     "n": 7,
+     "away": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "home": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-28T08:00:00+08:00",
+     "status_note": "ATL 18-12, SAS 27-6",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 66.0,
+     "confidence": 4,
+     "dk_ml": "ATL +188 / SAS -227 (≈67% SAS)",
+     "dk_devig": null,
+     "pm_ml": "Hawks 33.5¢ / Spurs 66.5¢ (bid/ask 0.33/0.34, 33,704 vol)",
+     "spread": {
+      "dk": "SAS -5.5 (-110)",
+      "pm": "Spurs (-5.5) — Spurs 50.5¢ / Hawks 49.5¢"
+     },
+     "total": {
+      "dk": "221.5",
+      "pm": "O/U 220.5 — Over 52.5¢ / Under 47.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 66.5,
+     "edge": -0.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "SAS: Wembanyama DOUBTFUL (left ankle, hurt in Friday's 41-pt game at NYK). Fox and K. Johnson OUT (hamstrings). ATL on a back-to-back (lost 111-107 to CHA). ESPN has ATL OUT: Jalen Johnson, McCollum, Wiggins, Gueye, Newell. ATL hasn't filed.",
+     "injury_flags": [
+      "Wembanyama DOUBTFUL"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "SAS +9.8 net, 4-1 L5. ATL +2.5, 2-3 L5. Both teams are badly depleted. If Wemby plays, SAS is about 78%.",
+     "sentiment": null,
+     "avoid": [
+      "ATL-SAS (Wembanyama doubtful)"
+     ],
+     "result": {
+      "winner": "SAS",
+      "final_text": "SAS 132, ATL 96",
+      "scores": {
+       "SAS": 132,
+       "ATL": 96
+      },
+      "hit": true,
+      "reason": "Spurs 66%, conf 4/10: HIT (reasoning right; Wemby's absence mattered far less than the status risk implied).",
+      "grades": [
+       "Spurs 66%, conf 4/10: HIT (reasoning right; Wemby's absence mattered far less than the status risk implied). I had written that San Antonio would be about 78% if Wemby played; without him it still won by 36, because Harper, Castle and Bryant carried the scoring. Low confidence was fair given both teams were depleted, but Atlanta's depleted group shot terribly. Avoid/Pass."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-POR-DET",
+     "n": 8,
+     "away": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-28T08:00:00+08:00",
+     "status_note": "POR 17-14, DET 18-13",
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 59.0,
+     "confidence": 4,
+     "dk_ml": "POR +123 / DET -146 (≈57% DET)",
+     "dk_devig": null,
+     "pm_ml": "Trail Blazers 43.5¢ / Pistons 56.5¢ (bid/ask 0.43/0.44, 23,430 vol)",
+     "spread": {
+      "dk": "DET -2.5 (-114)",
+      "pm": "Pistons (-3.5) — Pistons 46.5¢ / Trail Blazers 53.5¢"
+     },
+     "total": {
+      "dk": "218.5",
+      "pm": "O/U 211.5 — Over 66¢ / Under 34¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 56.5,
+     "edge": 2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "Both teams on a back-to-back. DET OUT: Cunningham (2+ more weeks), Duren, Prince. John Collins (left ankle) hurt 33 seconds into last night's game, no timeline. POR OUT: Lillard, Sharpe, Krejci, Yang Hansen. Neither team has filed.",
+     "injury_flags": [
+      "John Collins (left ankle) hurt 33 seconds into last night's game, no timeline."
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "DET +3.3 net. The no-Cade group won at OKC and CHI and beat CLE. POR +2.1, 3 straight losses, and this is the end of a 6-game road trip.",
+     "sentiment": null,
+     "avoid": [
+      "POR-DET (hard pass: money vs tickets)"
+     ],
+     "result": {
+      "winner": "DET",
+      "final_text": "DET 104, POR 97",
+      "scores": {
+       "DET": 104,
+       "POR": 97
+      },
+      "hit": true,
+      "reason": "Pistons 59%, conf 4/10: HIT (reasoning right). The lessons I applied held: the depleted favorite won, and the tired road team at the end of a six-game trip turned it over 22 times.",
+      "grades": [
+       "Pistons 59%, conf 4/10: HIT (reasoning right). The lessons I applied held: the depleted favorite won, and the tired road team at the end of a six-game trip turned it over 22 times. The close moved toward Portland (53.2%), so the market leaned the other way. 45–59¢ qualifier SKIPPED by the hard-pass rule (70% of ML money on POR vs 29% of tickets): the money side lost, so the skip cost a winner. Hypothetical: WIN, +$4.35 held on 10 sh @56.5¢ preview price (or +$1.00 if a 66.5¢ TP filled). Avoid game, but the pick itself hit."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-IND-DEN",
+     "n": 9,
+     "away": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "home": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-28T09:00:00+08:00",
+     "status_note": "IND 14-17, DEN 17-12",
+     "pick": {
+      "abbr": "DEN",
+      "city": "Denver",
+      "name": "Nuggets"
+     },
+     "win_pct": 72.0,
+     "confidence": 5,
+     "dk_ml": "IND +330 / DEN -422 (≈78% DEN)",
+     "dk_devig": null,
+     "pm_ml": "Pacers 22.5¢ / Nuggets 77.5¢ (bid/ask 0.22/0.23, 83,379 vol)",
+     "spread": {
+      "dk": "DEN -10.5 (-106)",
+      "pm": "Nuggets (-9.5) — Nuggets 52.5¢ / Pacers 47.5¢"
+     },
+     "total": {
+      "dk": "232.5",
+      "pm": "O/U 233.5 — Over 46¢ / Under 54¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -5.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "IND on a back-to-back (won at UTA) at altitude. IND OUT: Haliburton, Q. Jackson, Sheppard. DEN OUT: DeRozan (personal), Brazile, S. Jones. Hachimura doubtful.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "DEN only +1.5 net and lost its last two at home (ATL, LAL). It won the first meeting 114-102. IND +1.1, 3-2 L5.",
+     "sentiment": null,
+     "avoid": [],
+     "result": {
+      "winner": "DEN",
+      "final_text": "DEN 125, IND 102",
+      "scores": {
+       "DEN": 125,
+       "IND": 102
+      },
+      "hit": true,
+      "reason": "Nuggets 72%, conf 5/10: HIT (right side, but under-confident). My raw 67% was trimmed toward the market only halfway to 72%; the close was 81.1%, and Denver won by 23. The halfway trim moved me the wrong way here. Pass (77.5¢ > 59¢).",
+      "grades": [
+       "Nuggets 72%, conf 5/10: HIT (right side, but under-confident). My raw 67% was trimmed toward the market only halfway to 72%; the close was 81.1%, and Denver won by 23. The halfway trim moved me the wrong way here. Pass (77.5¢ > 59¢)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-MIN-GSW",
+     "n": 10,
+     "away": {
+      "abbr": "MIN",
+      "city": "Minnesota",
+      "name": "Timberwolves"
+     },
+     "home": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "tip_myt": "09:30",
+     "tip_iso": "2026-12-28T09:30:00+08:00",
+     "status_note": "MIN 21-11, GSW 15-16",
+     "pick": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "win_pct": 52.0,
+     "confidence": 4,
+     "dk_ml": "MIN -119 / GSW +100 (≈52% MIN)",
+     "dk_devig": null,
+     "pm_ml": "Timberwolves 52.5¢ / Warriors 47.5¢ (bid/ask 0.52/0.53, 51,266 vol)",
+     "spread": {
+      "dk": "MIN -1.5 (-108)",
+      "pm": "Timberwolves (-1.5) — Timberwolves 50.5¢ / Warriors 49.5¢"
+     },
+     "total": {
+      "dk": "228.5",
+      "pm": "O/U 225.5 — Over 56.5¢ / Under 43.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 47.5,
+     "edge": 4.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": false,
+     "pick_is_home": true,
+     "injuries": "MIN OUT: Anthony Edwards (knee scope), DiVincenzo, Hyland, Shannon, Clark, Beringer. Kuminga questionable (heel). GSW: Curry probable (elbow). OUT: Butler, Porzingis (not with team), Melton, Moody.",
+     "injury_flags": [
+      "Anthony Edwards",
+      "Kuminga questionable",
+      "Curry probable"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "MIN's +6.7 season net rating came mostly with Edwards. The current group is 1-4 L5, losing at home to LAL twice, PHX and OKC. GSW −0.7, won the first meeting 119-114.",
+     "sentiment": null,
+     "avoid": [],
+     "result": {
+      "winner": "GSW",
+      "final_text": "GSW 105, MIN 104",
+      "scores": {
+       "GSW": 105,
+       "MIN": 104
+      },
+      "hit": true,
+      "reason": "Warriors 52%, conf 4/10: HIT (right side, lucky finish). A one-point game decided in the last 30 seconds; Golden State won despite shooting 36%. The close flipped to GS −1.5 (51.0%), in line with my lean.",
+      "grades": [
+       "Warriors 52%, conf 4/10: HIT (right side, lucky finish). A one-point game decided in the last 30 seconds; Golden State won despite shooting 36%. The close flipped to GS −1.5 (51.0%), in line with my lean. 45–59¢ conditional NOT PLACED: Curry was Available (condition met), but at the 09:23 MYT check the Warriors ask was 52¢, above the 51¢ maximum (preview limit 49¢ + 2¢). Correct skip on price. Hypothetical: WIN, +$5.28 held on 11 sh @52¢ (or +$1.10 if a 62¢ TP filled)."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-MEM-LAL",
+     "n": 11,
+     "away": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "home": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-28T10:00:00+08:00",
+     "status_note": "MEM 22-11, LAL 23-8",
+     "pick": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "win_pct": 54.0,
+     "confidence": 5,
+     "dk_ml": "MEM +111 / LAL -131 (≈55% LAL)",
+     "dk_devig": null,
+     "pm_ml": "Grizzlies 45.5¢ / Lakers 54.5¢ (bid/ask 0.45/0.46, 31,675 vol)",
+     "spread": {
+      "dk": "LAL -2.5 (-109)",
+      "pm": "Lakers (-2.5) — Lakers 50.5¢ / Grizzlies 49.5¢"
+     },
+     "total": {
+      "dk": "221.5",
+      "pm": "O/U 220.5 — Over 52.5¢ / Under 47.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 45.5,
+     "edge": 8.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": false,
+     "pick_is_home": false,
+     "injuries": "LAL: Dončić DOUBTFUL (right quad contusion). Carr questionable. MEM on a back-to-back (won 122-100 at LAC last night, so no travel). MEM OUT: Jerome, Post, Lopez, GG Jackson. Lovering day-to-day.",
+     "injury_flags": [
+      "Dončić DOUBTFUL"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "MEM +7.4 net (4th in the West), won 3 straight. LAL +4.0 net (well below its 23-8 record) and lost its last two by 22 each, including Christmas without Luka.",
+     "sentiment": "Bettors on X are leaning Grizzlies +2.5 because of the Luka news, and the spread money agrees.",
+     "avoid": [],
+     "result": {
+      "winner": "LAL",
+      "final_text": "LAL 110, MEM 98",
+      "scores": {
+       "LAL": 110,
+       "MEM": 98
+      },
+      "hit": false,
+      "reason": "Grizzlies 54% (Luka out), conf 5/10: MISS (bad read; the condition went my way). Luka sat, which was the branch I picked, and the close still had the Lakers at 53.2%.",
+      "grades": [
+       "Grizzlies 54% (Luka out), conf 5/10: MISS (bad read; the condition went my way). Luka sat, which was the branch I picked, and the close still had the Lakers at 53.2%. Memphis led by 8 at half and collapsed in Q3, shooting 26% from three, while Reaves scored 40 through illness. I overrated Memphis's recent form and the Luka absence, and I moved only halfway from a raw ~60%. Real bet: Grizzlies ML, 45–59 rule, 11 sh @48¢ = $5.42 incl. fees, LOST, −$5.42."
+      ],
+      "how": null,
+      "notes": null
+     }
+    },
+    {
+     "id": "2026-12-28-PHI-LAC",
+     "n": 12,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-28T10:00:00+08:00",
+     "status_note": "PHI 20-11, LAC 6-24",
+     "pick": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "win_pct": 71.0,
+     "confidence": 6,
+     "dk_ml": "PHI -380 / LAC +301 (≈76% PHI)",
+     "dk_devig": null,
+     "pm_ml": "76ers 76.5¢ / Clippers 23.5¢ (bid/ask 0.76/0.77, 35,268 vol)",
+     "spread": {
+      "dk": "PHI -9.5 (-107)",
+      "pm": "76ers (-8.5) — 76ers 54.5¢ / Clippers 45.5¢"
+     },
+     "total": {
+      "dk": "220.5",
+      "pm": "O/U 220.5 — Over 53.5¢ / Under 46.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 76.5,
+     "edge": -5.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "PHI: Embiid DOUBTFUL/OUT (ankle; ESPN says out). Hukporti OUT. PHI rested (won 126-104 at LAL on Christmas, then stayed in LA). LAC on a back-to-back (lost 122-100 to MEM). LAC OUT: Beal, I. Jackson, J. Miller. Garland day-to-day.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "LAC −8.0 net, 1-4 L5, rookie Wagler shot 1-17 last night. PHI −1.4 net with LeBron and Maxey.",
+     "sentiment": null,
+     "avoid": [
+      "PHI-LAC (97% public, no edge)"
+     ],
+     "result": {
+      "winner": "PHI",
+      "final_text": "PHI 119, LAC 117",
+      "scores": {
+       "PHI": 119,
+       "LAC": 117
+      },
+      "hit": true,
+      "reason": "76ers 71%, conf 6/10: HIT (right side, but closer than expected and partly lucky). Philadelphia won by only 2 as a double-digit favorite, without LeBron.",
+      "grades": [
+       "76ers 71%, conf 6/10: HIT (right side, but closer than expected and partly lucky). Philadelphia won by only 2 as a double-digit favorite, without LeBron. My halfway trim to 71% (close 80.0%) was the better number on margin, though not on win probability by much. Avoid/Pass."
+      ],
+      "how": "---",
+      "notes": null
+     }
+    }
+   ],
    "summary": {
     "top3": [
      "1) HOU over OKC (92%, conf 9) · 2) CLE over WSH (76%, conf 7) · 3) NYK over BKN (77%, conf 6) / MIA over CHA (73%, conf 6)"
@@ -38633,18 +39420,44 @@
    "buys": [],
    "lessons_applied": [],
    "pm_raw_file": "raw/d1228/pm-summary.txt",
-   "review": null
+   "review": {
+    "file": "review-2026-12-28.md",
+    "brier": {
+     "me": 0.226,
+     "dk": 0.221,
+     "pm": 0.219
+    },
+    "units": -0.54,
+    "units_text": "- Units: −0.54u (1 bet staked, −$5.42)",
+    "day_summary": [
+     "Straight-up: 9–3 (75.0%) (season: 309–158, 66.2%, 467 games)",
+     "Spreads (staked): 0–0 (season: 11–21; closing favorites 7–5 ATS; unstaked spread leans 2–2)",
+     "Totals (staked): 0–0 (season: 11–9; Overs 6–6 vs close; no total leans)",
+     "Value picks (staked): 0–1 (Grizzlies ML 45–59 rule, −$5.42; season: Core 3–3, Small/secondary 44–50)",
+     "Units: −0.54u (1 bet staked, −$5.42)",
+     "Crisp real money: −$5.42 (season: 20–22 + 1 early exit, ≈ −$35.01; @HamChoi cash $25.17)",
+     "45–59¢ rule: 0–1 today (running: 1–3, −$11.21, −52.8% ROI); qualifying bets not placed today 3–0 hypothetical, +$13.83 hold",
+     "Take-profit vs hold: 1 bet, TP not filled; actual −$5.42 vs hold −$5.42 (running: 4 bets, 0 TP fills; actual −$11.21 vs hold −$11.21)",
+     "Brier: Me 0.226 / DK 0.221 / Polymarket 0.219 (cumulative 467 games: Me 0.213 / DK 0.208 / Polymarket 0.211)"
+    ],
+    "lessons": [
+     "Don't assume a depleted team collapses, and don't give top confidence to it. My 92% HOU pick (conf 9) lost 119-102 to an OKC group missing SGA, Hartenstein, Caruso and others; OKC shot 18-36 from three and its bench won 48-15. Grade the players who actually suit up by their recent shooting, not by who is missing.",
+     "A star sitting is not enough to back the other side when the market disagrees. Luka was ruled out, yet the close still had LAL 53.2%; I had MEM 54% and lost 110-98 after Memphis blew an 8-point halftime lead and shot 9-35 from three, while Reaves scored 40. Check who replaces the star's scoring (Reaves in Luka's absence) before treating the absence as an edge.",
+     "Hot recent form keeps beating my reads, and the hard-pass rule missed a winner. Charlotte (8-1 in nine) came back from 22 down to beat Miami, the third recent Charlotte game where form beat my read. The POR-DET hard pass skipped a Pistons 45–59 qualifier that won by 7, and the two price skips (Jazz, Warriors) also won: all three unplaced qualifiers won (+$13.83 hypothetical). Price discipline was still correct under the 2¢ rule.",
+     "Not verified: exact Polymarket last pre-tip prices (preview mids used); whether the 58¢ Grizzlies TP was ever marketable on Crisp's book (only the absence of a sell fill is verified); the $0.05 gap between the cash change (−$5.47) and the trade cost ($5.41728); the parent chat transcript (no transcript tool in this run)."
+    ]
+   }
   }
  ],
  "season": {
   "record_table": [
    {
     "category": "Straight-up winners",
-    "record": "300-155",
-    "w": 300,
-    "l": 155,
+    "record": "309-158",
+    "w": 309,
+    "l": 158,
     "units": null,
-    "notes": "Sum of the daily log (65.9%, 455 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1, 12-21 7-3, 12-22 7-3, 12-23 1-2, 12-24 9-6, 12-26 4-1, 12-27 6-2"
+    "notes": "Sum of the daily log (66.2%, 467 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1, 12-21 7-3, 12-22 7-3, 12-23 1-2, 12-24 9-6, 12-26 4-1, 12-27 6-2, 12-28 9-3"
    },
    {
     "category": "Spread picks",
@@ -38652,7 +39465,7 @@
     "w": 11,
     "l": 21,
     "units": null,
-    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..27: 0 ATS stakes)"
+    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..28: 0 ATS stakes)"
    },
    {
     "category": "Totals",
@@ -38660,7 +39473,7 @@
     "w": 11,
     "l": 9,
     "units": null,
-    "notes": "Staked/explicit totals only (last staked 11-09; 12-27 all passed, Overs 4-4 vs close)"
+    "notes": "Staked/explicit totals only (last staked 11-09; 12-28 no total leans, Overs 6-6 vs close)"
    },
    {
     "category": "Core value picks",
@@ -38672,43 +39485,43 @@
    },
    {
     "category": "Small/secondary value",
-    "record": "44-49",
+    "record": "44-50",
     "w": 44,
-    "l": 49,
-    "units": -1.81,
-    "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets)"
+    "l": 50,
+    "units": -2.35,
+    "notes": "≈ −2.35u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets; 12-28 Grizzlies ML 45–59 rule 0-1 −0.54u)"
    },
    {
     "category": "Crisp real money",
-    "record": "20-21 + 1 early exit, ≈ −$29.59",
+    "record": "20-22 + 1 early exit, ≈ −$35.01",
     "w": 20,
-    "l": 21,
+    "l": 22,
     "units": null,
-    "notes": "Hold/actual basis; cash $30.64 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20..27 $0.00, 0 bets — @Jamie $0.01 login blocker on default Chrome profile)"
+    "notes": "Hold/actual basis; cash $25.17 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20..27 $0.00, 0 bets — @Jamie $0.01 login blocker; 12-28 Grizzlies ML L −$5.42, placed via Crisp Agent API)"
    },
    {
     "category": "45–59¢ rule",
-    "record": "1-2",
+    "record": "1-3",
     "w": 1,
-    "l": 2,
+    "l": 3,
     "units": null,
-    "notes": "−$5.79 actual P&L (−36.6% ROI on $15.80 staked across 3 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38; 12-21..27: 0 bets — @Jamie login blocker + price skips)"
+    "notes": "−$11.21 actual P&L (−52.8% ROI on $21.22 staked across 4 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38, 12-28 MEM L −$5.42; 12-21..27: 0 bets — @Jamie login blocker + price skips; 12-28 Jazz & GSW skipped on price, DET skipped by hard pass, all 3 won)"
    },
    {
     "category": "Take-profit vs hold",
-    "record": "3 bets",
+    "record": "4 bets",
     "w": null,
     "l": null,
     "units": null,
-    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$5.79 vs hold −$5.79 (0 of 3 TP fills confirmed; 12-21..27: 0 bets placed)"
+    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$11.21 vs hold −$11.21 (0 of 4 TP fills confirmed; 12-28 Grizzlies 58¢ TP unfilled, verified on Crisp API)"
    }
   ],
   "brier": {
    "me": 0.213,
    "dk": 0.208,
    "pm": 0.211,
-   "games": 455,
-   "notes": "Cumulative, 455 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-27: Me 0.226 / DK 0.234 / PM 0.228 across 8 games)"
+   "games": 467,
+   "notes": "Cumulative, 467 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-28: Me 0.226 / DK 0.221 / PM 0.219 across 12 games)"
   }
  },
  "lessons": [
@@ -39935,6 +40748,24 @@
    "su": [
     1,
     2
+   ],
+   "ats": [
+    0,
+    0
+   ],
+   "totals": [
+    0,
+    0
+   ],
+   "core_value": null,
+   "small_value": null
+  },
+  {
+   "date": "2026-12-28",
+   "text": "SU 9-3 (Hits: CLE 123-104 ✅, Mitchell 34/Harden 29, 39-20 Q3; NYK 115-106 ✅, Brunson/Bridges 27 each, 21-2 Q4 run; ORL 113-92 ✅, K. Porter Jr. 27; UTA 122-117 ✅, Markkanen 25, blew 19-pt lead; SAS 132-96 ✅ without Wemby, Harper 26/Castle 24; DET 104-97 ✅, led 65-40 at half, POR 22 TO; DEN 125-102 ✅, Murray 38; GSW 105-104 ✅, Lendeborg go-ahead FTs at 0:26; PHI 119-117 ✅, Maxey 39, no LeBron. Misses: HOU ❌ lost 102-119 to depleted OKC, McCain 29, OKC 18-36 3P vs HOU 5-26; MIA ❌ lost 123-129 to CHA, CHA rallied from 22 down on a 70-29 run, Miller 33; MEM ❌ lost 98-110 at no-Luka LAL, Reaves 40, MEM 9-35 3P). ATS 0-0 (unstaked spread leans 2-2). Totals 0-0 (no leans; Overs 6-6 vs close). Value 0-1, −0.54u. Closing favorites 7-5 ATS; 2 dogs won outright. Big disagreements 2-3 (running 47-82). Brier me 0.226 vs DK 0.221 / PM 0.219; cumulative me 0.213 / DK 0.208 / PM 0.211 (467). Crisp (Agent API, @HamChoi): 0-1, −$5.42 — Grizzlies ML 45–59 rule, conditional Luka OUT (met), 11 sh @48¢ ($5.41728 incl. fees), lost; 58¢ TP placed, not filled (no sell trade, 11 sh still held). Not placed: Jazz ML skipped on price (58¢ > 57¢ max; check also cited Nurkić OUT, not a preview condition), Warriors ML conditional Curry available but 52¢ > 51¢ max, Pistons ML skipped by hard pass; all three won (hypothetical +$13.83 hold). Cash $25.17. Running ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: don't assume a depleted team collapses or give it top confidence (OKC won by 17); a star sitting isn't an edge when the close still favors the other side (Luka out, LAL won); hot form keeps beating my reads (CHA) and the hard pass skipped a DET winner. Full review: review-2026-12-28.md.",
+   "su": [
+    9,
+    3
    ],
    "ats": [
     0,
@@ -41723,36 +42554,65 @@
      "pm": 0.228
     },
     "log": null
+   },
+   {
+    "date": "2026-12-28",
+    "su_w": 9,
+    "su_l": 3,
+    "units": -0.54,
+    "brier": {
+     "me": 0.226,
+     "dk": 0.221,
+     "pm": 0.219
+    },
+    "log": {
+     "date": "2026-12-28",
+     "text": "SU 9-3 (Hits: CLE 123-104 ✅, Mitchell 34/Harden 29, 39-20 Q3; NYK 115-106 ✅, Brunson/Bridges 27 each, 21-2 Q4 run; ORL 113-92 ✅, K. Porter Jr. 27; UTA 122-117 ✅, Markkanen 25, blew 19-pt lead; SAS 132-96 ✅ without Wemby, Harper 26/Castle 24; DET 104-97 ✅, led 65-40 at half, POR 22 TO; DEN 125-102 ✅, Murray 38; GSW 105-104 ✅, Lendeborg go-ahead FTs at 0:26; PHI 119-117 ✅, Maxey 39, no LeBron. Misses: HOU ❌ lost 102-119 to depleted OKC, McCain 29, OKC 18-36 3P vs HOU 5-26; MIA ❌ lost 123-129 to CHA, CHA rallied from 22 down on a 70-29 run, Miller 33; MEM ❌ lost 98-110 at no-Luka LAL, Reaves 40, MEM 9-35 3P). ATS 0-0 (unstaked spread leans 2-2). Totals 0-0 (no leans; Overs 6-6 vs close). Value 0-1, −0.54u. Closing favorites 7-5 ATS; 2 dogs won outright. Big disagreements 2-3 (running 47-82). Brier me 0.226 vs DK 0.221 / PM 0.219; cumulative me 0.213 / DK 0.208 / PM 0.211 (467). Crisp (Agent API, @HamChoi): 0-1, −$5.42 — Grizzlies ML 45–59 rule, conditional Luka OUT (met), 11 sh @48¢ ($5.41728 incl. fees), lost; 58¢ TP placed, not filled (no sell trade, 11 sh still held). Not placed: Jazz ML skipped on price (58¢ > 57¢ max; check also cited Nurkić OUT, not a preview condition), Warriors ML conditional Curry available but 52¢ > 51¢ max, Pistons ML skipped by hard pass; all three won (hypothetical +$13.83 hold). Cash $25.17. Running ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: don't assume a depleted team collapses or give it top confidence (OKC won by 17); a star sitting isn't an edge when the close still favors the other side (Luka out, LAL won); hot form keeps beating my reads (CHA) and the hard pass skipped a DET winner. Full review: review-2026-12-28.md.",
+     "su": [
+      9,
+      3
+     ],
+     "ats": [
+      0,
+      0
+     ],
+     "totals": [
+      0,
+      0
+     ],
+     "core_value": null,
+     "small_value": null
+    }
    }
   ],
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 155,
-    "hits": 93,
+    "n": 159,
+    "hits": 96,
     "avg_pred": 54.7,
-    "actual": 60.0
+    "actual": 60.4
    },
    {
     "bucket": "60–69%",
-    "n": 120,
-    "hits": 69,
-    "avg_pred": 64.7,
-    "actual": 57.5
+    "n": 121,
+    "hits": 70,
+    "avg_pred": 64.8,
+    "actual": 57.9
    },
    {
     "bucket": "70–79%",
-    "n": 102,
-    "hits": 79,
+    "n": 108,
+    "hits": 84,
     "avg_pred": 73.8,
-    "actual": 77.5
+    "actual": 77.8
    },
    {
     "bucket": "80%+",
-    "n": 46,
+    "n": 47,
     "hits": 41,
-    "avg_pred": 84.0,
-    "actual": 89.1
+    "avg_pred": 84.1,
+    "actual": 87.2
    }
   ],
   "splits": [
@@ -41761,13 +42621,13 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 270,
-      "l": 126
+      "w": 278,
+      "l": 128
      },
      {
       "label": "Picked underdog",
-      "w": 12,
-      "l": 15
+      "w": 13,
+      "l": 16
      }
     ]
    },
@@ -41776,13 +42636,13 @@
     "groups": [
      {
       "label": "Home pick",
-      "w": 160,
-      "l": 91
+      "w": 167,
+      "l": 93
      },
      {
       "label": "Road pick",
-      "w": 122,
-      "l": 50
+      "w": 124,
+      "l": 51
      }
     ]
    },
@@ -41791,13 +42651,13 @@
     "groups": [
      {
       "label": "I was above market",
-      "w": 91,
-      "l": 65
+      "w": 94,
+      "l": 67
      },
      {
       "label": "At/below market",
-      "w": 191,
-      "l": 76
+      "w": 197,
+      "l": 77
      }
     ]
    },
@@ -41806,32 +42666,32 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 174,
-      "l": 105
+      "w": 180,
+      "l": 106
      },
      {
       "label": "Conf 6-10",
-      "w": 108,
-      "l": 36
+      "w": 111,
+      "l": 38
      }
     ]
    }
   ],
-  "graded_games": 423,
+  "graded_games": 435,
   "glance": {
    "record": {
-    "w": 282,
-    "l": 141,
-    "n": 423,
+    "w": 291,
+    "l": 144,
+    "n": 435,
     "pct": 67
    },
    "streak": {
     "type": "W",
-    "len": 6
+    "len": 1
    },
-   "units_total": -1.91,
-   "units_days_stated": 58,
-   "units_days_total": 59,
+   "units_total": -2.45,
+   "units_days_stated": 59,
+   "units_days_total": 60,
    "units_series": [
     {
      "date": "2026-10-21",
@@ -42127,80 +42987,85 @@
      "date": "2026-12-27",
      "units": 0.0,
      "cum": -1.91
+    },
+    {
+     "date": "2026-12-28",
+     "units": -0.54,
+     "cum": -2.45
     }
    ],
    "last7": {
-    "w": 34,
+    "w": 36,
     "l": 17,
-    "n": 51,
-    "pct": 67,
-    "units": 0.0,
-    "start": "2026-12-21",
-    "end": "2026-12-27",
+    "n": 53,
+    "pct": 68,
+    "units": -0.54,
+    "start": "2026-12-22",
+    "end": "2026-12-28",
     "days": 6,
     "units_days": 6
    },
    "insights": [
     {
-     "w": 120,
-     "l": 28,
-     "n": 148,
+     "w": 125,
+     "l": 30,
+     "n": 155,
      "pct": 81,
      "key": "big_fav",
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 93,
-     "l": 62,
-     "n": 155,
+     "w": 96,
+     "l": 63,
+     "n": 159,
      "pct": 60,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
     },
     {
-     "w": 33,
-     "l": 29,
-     "n": 62,
+     "w": 34,
+     "l": 30,
+     "n": 64,
      "pct": 53,
      "key": "disagree_up",
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 145,
-     "l": 74,
-     "n": 219,
-     "pct": 66,
+     "w": 149,
+     "l": 75,
+     "n": 224,
+     "pct": 67,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
     },
     {
-     "w": 104,
-     "l": 38,
-     "n": 142,
+     "w": 108,
+     "l": 39,
+     "n": 147,
      "pct": 73,
      "key": "disagree_down",
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 108,
-     "l": 36,
-     "n": 144,
-     "pct": 75,
+     "w": 111,
+     "l": 38,
+     "n": 149,
+     "pct": 74,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
     },
     {
-     "w": 12,
-     "l": 15,
-     "n": 27,
-     "pct": 44,
+     "w": 13,
+     "l": 16,
+     "n": 29,
+     "pct": 45,
      "key": "dogs",
      "text": "Picking the underdog"
     },
     {
-     "w": 122,
-     "l": 50,
-     "n": 172,
+     "w": 124,
+     "l": 51,
+     "n": 175,
      "pct": 71,
      "key": "road",
      "text": "Picking the road team"
@@ -42217,26 +43082,26 @@
     },
     {
      "category": "Small/secondary value",
-     "record": "44-49",
+     "record": "44-50",
      "w": 44,
-     "l": 49,
-     "units": -1.81,
-     "notes": "≈ −1.81u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets)"
+     "l": 50,
+     "units": -2.35,
+     "notes": "≈ −2.35u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets; 12-28 Grizzlies ML 45–59 rule 0-1 −0.54u)"
     }
    ],
    "brier": {
     "me": 0.213,
     "dk": 0.208,
     "pm": 0.211,
-    "games": 455,
-    "notes": "Cumulative, 455 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-27: Me 0.226 / DK 0.234 / PM 0.228 across 8 games)"
+    "games": 467,
+    "notes": "Cumulative, 467 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-28: Me 0.226 / DK 0.221 / PM 0.219 across 12 games)"
    }
   }
  },
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-27T23:33:57+08:00",
+  "fetched_at": "2026-12-28T14:22:37+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
