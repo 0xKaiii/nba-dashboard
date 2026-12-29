@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T14:28:14+08:00",
+ "generated_at": "2026-12-29T23:39:45+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-29",
+ "latest_preview_date": "2026-12-30",
  "latest_review_date": "2026-12-29",
  "days": [
   {
@@ -39778,6 +39778,520 @@
      "Not verified: exact Polymarket last pre-tip prices (the history request returned HTTP 410; preview mids used); the parent Grok Bot chat transcript (no transcript tool in this run). The AP recap and ESPN box score disagree on a few minor stats (Quickley's assists, Bridges' rebounds, Boston's field-goal percentage and win-streak count); ESPN box scores are used."
     ]
    }
+  },
+  {
+   "date": "2026-12-30",
+   "file": "preview-2026-12-30.md",
+   "written": "~23:50 MYT Dec 29",
+   "games": [
+    {
+     "id": "2026-12-30-CHI-ATL",
+     "n": 1,
+     "away": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "home": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-30T08:00:00+08:00",
+     "status_note": "CHI 13-18, ATL 18-13",
+     "pick": {
+      "abbr": "ATL",
+      "city": "Atlanta",
+      "name": "Hawks"
+     },
+     "win_pct": 61.0,
+     "confidence": 3,
+     "dk_ml": "CHI +180 / ATL -216 (≈66% ATL no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Bulls 34.5¢ / Hawks 65.5¢ (bid/ask 0.34/0.35, 48,368 vol)",
+     "spread": {
+      "dk": "ATL -5.5 (-110)",
+      "pm": "Hawks (-5.5) — Hawks 50.5¢ / Bulls 49.5¢"
+     },
+     "total": {
+      "dk": "233.5",
+      "pm": "O/U 232.5 — Over 52.5¢ / Under 47.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 65.5,
+     "edge": -4.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ATL OUT: Jalen Johnson (ankle; 8th straight game, re-evaluated in 7–10 days), Wiggins, Gueye, Newell. Questionable: McCollum (calf), Kispert (personal). CHI: Claxton Q (foot), J. Smith OUT.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "ATL NetRtg +1.3 (pace 99.6). ATL has lost its last 2 (lost to CHA, then lost by 36 at SA). CHI NetRtg −3.1 (pace 100.4) and lost to DET last time out. CHI won the first meeting 125-117 at ATL.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-ORL-CHA",
+     "n": 2,
+     "away": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "home": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-30T08:00:00+08:00",
+     "status_note": "ORL 17-14, CHA 13-18",
+     "pick": {
+      "abbr": "CHA",
+      "city": "Charlotte",
+      "name": "Hornets"
+     },
+     "win_pct": 53.0,
+     "confidence": 3,
+     "dk_ml": "ORL -103 / CHA -115 (≈51% CHA no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Magic 48.5¢ / Hornets 51.5¢ (bid/ask 0.51/0.52 CHA, 73,855 vol)",
+     "spread": {
+      "dk": "CHA -1.5 (-107)",
+      "pm": "Hornets (-1.5) — Hornets 48.5¢ / Magic 51.5¢"
+     },
+     "total": {
+      "dk": "203.5",
+      "pm": "O/U 203.5 — Over 50.5¢ / Under 49.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 51.5,
+     "edge": 1.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "ORL OUT: Banchero (high ankle; out since October, now doing light court work), F. Wagner (ankle, about 12 days), Isaac, Bitadze, Nelson, Penda. J. Richardson Q. CHA OUT: Knueppel (hamstring; 21+ games, CHA 9-12 without him), C. White (groin, 3rd straight game). Diabate and Reid probable.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "CHA has won 4 straight (W at MIA 129-123 most recently). ORL went 3-2 in its last 5 (W vs MIL 113-92). On season ratings ORL is +1.4 and CHA −3.5, but CHA's group has been better lately. CHA plays the slowest pace in the league (93.1).",
+     "sentiment": null,
+     "avoid": [
+      "ORL-CHA total (85% of tickets on the Over at a 203.5 number; I have no edge)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-LAC-IND",
+     "n": 3,
+     "away": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "home": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-30T08:00:00+08:00",
+     "status_note": "LAC 6-25, IND 14-18",
+     "pick": {
+      "abbr": "IND",
+      "city": "Indiana",
+      "name": "Pacers"
+     },
+     "win_pct": 74.0,
+     "confidence": 5,
+     "dk_ml": "LAC +226 / IND -277 (≈71% IND no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Clippers 28.5¢ / Pacers 71.5¢ (bid/ask 0.28/0.29 LAC, 35,932 vol)",
+     "spread": {
+      "dk": "IND -7.5 (-105)",
+      "pm": "Pacers (-7.5) — Pacers 49.5¢ / Clippers 50.5¢"
+     },
+     "total": {
+      "dk": "224.5",
+      "pm": "O/U 224.5 — Over 49.5¢ / Under 50.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 71.5,
+     "edge": 2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "IND OUT: Haliburton, Q. Jackson, Sheppard. Questionable: Siakam (personal), J. Walker (illness). LAC OUT: Beal, Jordan Miller. Questionable: Garland (ankle), I. Jackson, Baba Miller.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "IND NetRtg +0.4. IND won 132-124 at LAC on 12/20 but lost 125-102 at DEN last time out. LAC NetRtg −7.8, is 1-14 on the road (sic, per ESPN) and has lost 4 of 5, including a 38-point loss to DEN.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-MIA-DAL",
+     "n": 4,
+     "away": {
+      "abbr": "MIA",
+      "city": "Miami",
+      "name": "Heat"
+     },
+     "home": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-30T09:00:00+08:00",
+     "status_note": "MIA 20-12, DAL 19-11",
+     "pick": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "win_pct": 52.0,
+     "confidence": 3,
+     "dk_ml": "MIA -122 / DAL +103 (≈53% MIA no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Heat 53.5¢ / Mavericks 46.5¢ (bid/ask 0.53/0.54 MIA, 95,340 vol)",
+     "spread": {
+      "dk": "MIA -1.5 (-113)",
+      "pm": "Heat (-1.5) — Heat 50.5¢ / Mavericks 49.5¢"
+     },
+     "total": {
+      "dk": "232.5",
+      "pm": "O/U 232.5 — Over 48.5¢ / Under 51.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 46.5,
+     "edge": 5.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": false,
+     "pick_is_home": true,
+     "injuries": "DAL OUT: Kyrie Irving (knee management), P.J. Washington (finger), Lively (foot surgery; out since 10/21), J. Howard, Lawal. MIA: no one listed. Giannis and Bam are available.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "DAL has won 4 straight, 4 straight at home, and is 11-5 at home (NetRtg +2.7). MIA has lost 3 straight by an average of 28.3 (lost by 33 to CHI, by 46 at BOS, by 6 to CHA) and has given up 129+ in each (NetRtg 0.0, pace 100.8). DAL won the first meeting 113-109.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-SAS-MEM",
+     "n": 5,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "MEM",
+      "city": "Memphis",
+      "name": "Grizzlies"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-30T09:00:00+08:00",
+     "status_note": "SA 28-6, MEM 22-12",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 62.0,
+     "confidence": 4,
+     "dk_ml": "SA -185 / MEM +155 (≈62% SA no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Spurs 63.5¢ / Grizzlies 36.5¢ (bid/ask 0.63/0.64 SA, 92,915 vol)",
+     "spread": {
+      "dk": "SA -4.5 (-110)",
+      "pm": "Spurs (-4.5) — Spurs 49.5¢ / Grizzlies 50.5¢"
+     },
+     "total": {
+      "dk": "217.5",
+      "pm": "O/U 217.5 — Over 49.5¢ / Under 50.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 63.5,
+     "edge": -1.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "SA: Wembanyama Q (left ankle sprain from Christmas; missed Sunday), McLaughlin Q. OUT: Fox (hamstring), K. Johnson, Quaintance. MEM OUT: Jerome (21.9 ppg), GG Jackson, Post, Lopez, Saunders. K. Murray Q.",
+     "injury_flags": [
+      "Q"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "SA has won 5 straight (beat ATL by 36 without Wemby), is 15-2 on the road and has a NetRtg of +10.6. MEM (+6.8) lost 110-98 at LAL on Sunday and is 9-8 at home. SA won the first meeting 109-91.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-MIL-OKC",
+     "n": 6,
+     "away": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "home": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-30T09:00:00+08:00",
+     "status_note": "MIL 5-28, OKC 18-14",
+     "pick": {
+      "abbr": "OKC",
+      "city": "Oklahoma City",
+      "name": "Thunder"
+     },
+     "win_pct": 82.0,
+     "confidence": 6,
+     "dk_ml": "MIL +466 / OKC -640 (≈83% OKC no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Bucks 15.5¢ / Thunder 84.5¢ (bid/ask 0.15/0.16 MIL, 88,248 vol)",
+     "spread": {
+      "dk": "OKC -12.5 (-112)",
+      "pm": "Thunder (-12.5) — Thunder 50.5¢ / Bucks 49.5¢"
+     },
+     "total": {
+      "dk": "226.5",
+      "pm": "O/U 226.5 — Over 50¢ / Under 50¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 84.5,
+     "edge": -2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "OKC OUT: Holmgren, Jalen Williams, Ajay Mitchell (season-ending per Covers), Wallace, Sorber, Jaylin Williams (illness). MIL OUT: Turner, Kuzma, Jaquez Jr.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "Thin OKC is 4-1 in its last 5, including a 119-102 win at HOU on Sunday (NetRtg +3.1). MIL has lost 5 straight and has a NetRtg of −11.1, but beat OKC 119-111 on 11/28.",
+     "sentiment": null,
+     "avoid": [
+      "MIL-OKC spread (−12.5 with a thin OKC)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-BKN-POR",
+     "n": 7,
+     "away": {
+      "abbr": "BKN",
+      "city": "Brooklyn",
+      "name": "Nets"
+     },
+     "home": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-30T11:00:00+08:00",
+     "status_note": "BKN 12-20, POR 17-15",
+     "pick": {
+      "abbr": "POR",
+      "city": "Portland",
+      "name": "Trail Blazers"
+     },
+     "win_pct": 69.0,
+     "confidence": 4,
+     "dk_ml": "BKN +262 / POR -325 (≈73% POR no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Nets 26.5¢ / Trail Blazers 73.5¢ (bid/ask 0.26/0.27 BKN, 49,442 vol)",
+     "spread": {
+      "dk": "POR -8.5 (-108)",
+      "pm": "Trail Blazers (-8.5) — Trail Blazers 49.5¢ / Nets 50.5¢"
+     },
+     "total": {
+      "dk": "221.5",
+      "pm": "O/U 221.5 — Over 50.5¢ / Under 49.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 73.5,
+     "edge": -4.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "POR: Lillard Q (calf management; upgraded, would be his return after missing several weeks), Clingan Q (ankle; left Sunday's game after 18 minutes). OUT: Sharpe, Krejci. BKN OUT: Traore.",
+     "injury_flags": [
+      "Q",
+      "Q"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "POR has lost 4 of 5 (NetRtg +1.8). BKN beat POR 112-95 in Brooklyn on 12/22 and is 3-2 in its last 5 (NetRtg −4.3).",
+     "sentiment": null,
+     "avoid": [
+      "BKN-POR (Lillard and Clingan both questionable)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-PHI-SAC",
+     "n": 8,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "SAC",
+      "city": "Sacramento",
+      "name": "Kings"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-30T11:00:00+08:00",
+     "status_note": "PHI 21-11, SAC 4-26",
+     "pick": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "win_pct": 76.0,
+     "confidence": 5,
+     "dk_ml": "PHI -397 / SAC +313 (≈77% PHI no-vig)",
+     "dk_devig": null,
+     "pm_ml": "76ers 77.5¢ / Kings 22.5¢ (bid/ask 0.77/0.78 PHI, 50,109 vol)",
+     "spread": {
+      "dk": "PHI -9.5 (-114)",
+      "pm": "76ers (-9.5) — 76ers 50.5¢ / Kings 49.5¢"
+     },
+     "total": {
+      "dk": "228.5",
+      "pm": "O/U 228.5 — Over 50.5¢ / Under 49.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -1.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "PHI: Embiid Q (ankle), LeBron Q (back/sciatica). Hukporti OUT. SAC OUT: Keegan Murray, Simmons, L. Black.",
+     "injury_flags": [
+      "Q",
+      "Q"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "PHI has won 3 of its last 4, including a 126-104 win at LAL on Christmas (NetRtg −1.3 despite the 21-11 record). SAC (−11.9) has lost 4 of 5. PHI plays at PHX tomorrow, so both stars are rest candidates.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-30-HOU-LAL",
+     "n": 9,
+     "away": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "home": {
+      "abbr": "LAL",
+      "city": "Los Angeles",
+      "name": "Lakers"
+     },
+     "tip_myt": "11:30",
+     "tip_iso": "2026-12-30T11:30:00+08:00",
+     "status_note": "HOU 22-9, LAL 24-8",
+     "pick": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "win_pct": 60.0,
+     "confidence": 4,
+     "dk_ml": "HOU -147 / LAL +124 (≈57% HOU no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Rockets 57.5¢ / Lakers 42.5¢ (bid/ask 0.57/0.58 HOU, 35,505 vol)",
+     "spread": {
+      "dk": "HOU -3.5 (-103)",
+      "pm": "Rockets (-3.5) — Rockets 47.5¢ / Lakers 52.5¢"
+     },
+     "total": {
+      "dk": "226.5",
+      "pm": "O/U 225.5 — Over 52.5¢ / Under 47.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": 2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "LAL: Doncic Q (right quad contusion; missed 2 straight, upgraded from doubtful, \"making progress\" per Redick). C. Carr OUT. HOU: no one listed.",
+     "injury_flags": [
+      "Q"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "HOU NetRtg +8.6 (best ORtg 121.3) vs LAL +4.2. HOU lost 119-102 at home to OKC on Sunday despite Sengun's 36/18. LAL is 5-2 without Doncic this season and beat MEM 110-98 Sunday (Reaves 40). HOU won the first meeting 110-105. HOU plays at GSW tomorrow.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "1) OKC over MIL (82%, conf 6) · 2) IND over LAC (74%, conf 5) · 3) PHI over SAC (76%, conf 5; depends on Embiid/LeBron)"
+    ],
+    "underdogs": [
+     "DAL vs MIA (46.5¢ vs my 52%; staked under the 45–59 rule) · MEM vs SA (36.5¢ now; worth it only if Wembanyama is OUT, conditional ≤52¢) · CHI at ATL (34.5¢ vs my 39%; value watch, not staked because it's below 45¢) · BKN at POR (26.5¢; Covers likes it, but I'd pass)."
+    ],
+    "avoid": [
+     "MIL-OKC spread (−12.5 with a thin OKC)",
+     "SA-MEM until Wemby's status is known",
+     "BKN-POR (Lillard and Clingan both questionable)",
+     "ORL-CHA total (85% of tickets on the Over at a 203.5 number; I have no edge)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 312-159 (66.2%) · 45–59 rule 1-3 (−$11.21; the backtest's +$45 over 106 bets is promising, not proven) · Crisp ≈ −$35.01 (20-22 + 1 early exit).",
+     "Written ~23:50 MYT Dec 29. Facts are sourced above. Win probabilities are my estimates, not guarantees.*"
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) OKC over MIL (82%, conf 6) · 2) IND over LAC (74%, conf 5) · 3) PHI over SAC (76%, conf 5; depends on Embiid/LeBron)",
+    "underdogs": "DAL vs MIA (**46.5¢** vs my 52%; staked under the 45–59 rule) · MEM vs SA (**36.5¢** now; worth it only if Wembanyama is OUT, conditional ≤52¢) · CHI at ATL (**34.5¢** vs my 39%; value watch, not staked because it's below 45¢) · BKN at POR (26.5¢; Covers likes it, but I'd pass).",
+    "avoid": "MIL-OKC spread (−12.5 with a thin OKC), SA-MEM until Wemby's status is known, BKN-POR (Lillard and Clingan both questionable), ORL-CHA total (85% of tickets on the Over at a 203.5 number; I have no edge).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 312-159 (66.2%) · 45–59 rule 1-3 (−$11.21; the backtest's +$45 over 106 bets is promising, not proven) · Crisp ≈ −$35.01 (20-22 + 1 early exit).\n*Written ~23:50 MYT Dec 29. Facts are sourced above. Win probabilities are my estimates, not guarantees.*"
+   },
+   "buys": [],
+   "lessons_applied": [
+    "Lesson 1 (5+ pts below a favourite with no new roster fact → move halfway) changed ATL from 57% to 61%, POR from 64% to 69%, and DAL from 56% to 52%.",
+    "Lesson 6 (by game three it's a trend): MIA's three straight blowout losses and CHA's 7-1 run both count.",
+    "Lesson 2 (no extra trim once the current group has played through an absence): LAL without Doncic (5-2), CHA without White and Knueppel, ORL without Wagner, DAL without Kyrie.",
+    "Lesson 7 (conditional fair must be at least the post-news price + 3¢): HOU's Luka-active limit is 55¢ and MEM's Wemby-out limit is 52¢."
+   ],
+   "pm_raw_file": "raw/d1230/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -43589,7 +44103,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-29T14:28:14+08:00",
+  "fetched_at": "2026-12-29T23:39:45+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
