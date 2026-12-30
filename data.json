@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T14:24:51+08:00",
+ "generated_at": "2026-12-30T23:39:40+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2026-12-30",
+ "latest_preview_date": "2026-12-31",
  "latest_review_date": "2026-12-30",
  "days": [
   {
@@ -40444,6 +40444,361 @@
      "Not verified: exact Polymarket last pre-tip prices (Polymarket returned HTTP 410; preview mids used); why the conditional Rockets bet had no pre-tip check (Hornets/Mavericks skips explained by the expired approval prompt, per the parent chat). ESPN had no recap article for Rockets-Lakers, so that game relies on the ESPN box score and play-by-play plus a third-party recap. The AP recap and ESPN play-by-play describe Indiana's closing run slightly differently; ESPN data is used."
     ]
    }
+  },
+  {
+   "date": "2026-12-31",
+   "file": "preview-2026-12-31.md",
+   "written": "~00:15 MYT Dec 31",
+   "games": [
+    {
+     "id": "2026-12-31-NOP-DET",
+     "n": 1,
+     "away": {
+      "abbr": "NOP",
+      "city": "New Orleans",
+      "name": "Pelicans"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:00",
+     "tip_iso": "2026-12-31T08:00:00+08:00",
+     "status_note": "NOP 8-26, DET 19-13",
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 76.0,
+     "confidence": 5,
+     "dk_ml": "NOP +295 / DET -371 (≈76% DET no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Pelicans 24.5¢ / Pistons 75.5¢ (bid/ask 0.24/0.25 NOP, 41,028 vol)",
+     "spread": {
+      "dk": "DET -9.5 (-103)",
+      "pm": "Pistons (-9.5): Pistons 48.5¢ / Pelicans 51.5¢"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 219.5: Over 49.5¢ / Under 50.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 75.5,
+     "edge": 0.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DET OUT: Cade Cunningham (right knee; re-evaluated in 2 weeks), John Collins (ankle), Taurean Prince. Questionable: Jalen Duren (hamstring; ESPN lists him out, 3 games played this season), Tolu Smith. NOP: Saddiq Bey Q (illness); the rest are two-way/G League.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "DET NetRtg +3.4 (pace 96.1) and went 3-2 in its last 5 (beat POR 104-97 last time out). NOP NetRtg −6.3 and has lost 8 straight (5 shown: by 13 at TOR most recently). DET won the first meeting 122-109.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-31-WSH-TOR",
+     "n": 2,
+     "away": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "home": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2026-12-31T08:30:00+08:00",
+     "status_note": "WAS 12-21, TOR 13-19",
+     "pick": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "win_pct": 70.0,
+     "confidence": 4,
+     "dk_ml": "WAS +238 / TOR -293 (≈72% TOR no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Wizards 27.5¢ / Raptors 72.5¢ (bid/ask 0.27/0.28 WAS, 105,285 vol)",
+     "spread": {
+      "dk": "TOR -7.5 (-112)",
+      "pm": "Raptors (-7.5): Raptors 51.5¢ / Wizards 48.5¢"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 219.5: Over 50.5¢ / Under 49.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 72.5,
+     "edge": -2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "TOR OUT: Scottie Barnes (knee hyperextension; update due in about a week), Kawhi Leonard (knee surgery), Jackson-Davis. Questionable: Quickley (finger), Bittle (lower leg). WAS OUT: Anthony Davis (traded, not with team), Champagnie, Vukcevic, Watkins. Questionable: Kyshawn George (groin), Will Riley (migraine). Green, Porzingis and Moody are not with the team yet.",
+     "injury_flags": [
+      "Anthony Davis (traded, not with team)"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "TOR NetRtg −1.0 and is 2-3 in its last 5 (beat NOP 108-95 on Monday). Before that win, TOR was 3-8 without Barnes (Hoops Rumors via PredictEm). WAS NetRtg −6.1 and lost 123-104 at CLE last time out. WAS leads the season series 2-1, with a 109-102 win over TOR on 12/23, when it had Davis.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-31-BOS-CHI",
+     "n": 3,
+     "away": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "home": {
+      "abbr": "CHI",
+      "city": "Chicago",
+      "name": "Bulls"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2026-12-31T09:00:00+08:00",
+     "status_note": "BOS 24-8, CHI 13-19",
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 84.0,
+     "confidence": 6,
+     "dk_ml": "BOS -565 / CHI +423 (≈82% BOS no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Celtics 83.5¢ / Bulls 16.5¢ (bid/ask 0.83/0.84 BOS, 81,354 vol)",
+     "spread": {
+      "dk": "BOS -12.5 (-104)",
+      "pm": "Celtics (-11.5) 52.5¢ / (-13.5) 44.5¢ (no -12.5 line)"
+     },
+     "total": {
+      "dk": "226.5",
+      "pm": "O/U 226.5: Over 49.5¢ / Under 50.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 83.5,
+     "edge": 0.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "BOS: Devin Carter Q (wrist), and that's the only listing. CHI: report NOT YET SUBMITTED; ESPN has Jalen Smith OUT (calf). CHI is on a B2B.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "BOS NetRtg +10.7 (#2 in the league; DRtg 107.8) and has won 10 straight, most recently 134-120 over CLE. CHI NetRtg −3.1 (pace 100.6), has lost 4 of 5, and lost 112-111 at ATL last night. BOS won both meetings (134-99, 125-111).",
+     "sentiment": null,
+     "avoid": [
+      "BOS -12.5 (CHI is 8-2 ATS in its last 10; 12-30 lesson 3)"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-31-PHI-PHX",
+     "n": 4,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-31T10:00:00+08:00",
+     "status_note": "PHI 22-11, PHX 16-16",
+     "pick": {
+      "abbr": "PHX",
+      "city": "Phoenix",
+      "name": "Suns"
+     },
+     "win_pct": 55.0,
+     "confidence": 2,
+     "dk_ml": "PHI +125 / PHX -149 (≈57% PHX no-vig)",
+     "dk_devig": null,
+     "pm_ml": "76ers 42.5¢ / Suns 57.5¢ (bid/ask 0.42/0.43 PHI, 219,231 vol)",
+     "spread": {
+      "dk": "PHX -3.5 (-107)",
+      "pm": "Suns (-3.5): Suns 49.5¢ / 76ers 50.5¢"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 219.5: Over 50.5¢ / Under 49.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 57.5,
+     "edge": -2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "PHI's official report was NOT YET SUBMITTED. Embiid (ankle management) and LeBron (back management) are on the second night of a B2B, and their status is \"not confirmed\". Jaylen Brown is Q (left hamstring management; out last night). Hukporti is OUT (Achilles). PHX OUT: Dillon Brooks (knee), Mark Williams (shoulder surgery), Koa Peat (ankle).",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "PHI NetRtg only +0.2 despite its 22-11 record. It won its last 2 on the trip (by 2 at LAC, by 43 at SAC). PHX NetRtg −1.7, is 3-2 in its last 5 and beat GSW 110-107 last time out. Booker is averaging 28 ppg over his last 20 games. PHX ranks 29th in rebounding. This is the first meeting of the season.",
+     "sentiment": null,
+     "avoid": [
+      "PHI-PHX until the Embiid/LeBron statuses are known"
+     ],
+     "result": null
+    },
+    {
+     "id": "2026-12-31-NYK-UTA",
+     "n": 5,
+     "away": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "home": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "tip_myt": "10:00",
+     "tip_iso": "2026-12-31T10:00:00+08:00",
+     "status_note": "NYK 16-16, UTA 9-24",
+     "pick": {
+      "abbr": "NYK",
+      "city": "New York",
+      "name": "Knicks"
+     },
+     "win_pct": 67.0,
+     "confidence": 4,
+     "dk_ml": "NYK -203 / UTA +169 (≈64% NYK no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Knicks 65.5¢ / Jazz 34.5¢ (bid/ask 0.65/0.66 NYK, 76,750 vol)",
+     "spread": {
+      "dk": "NYK -4.5 (-118)",
+      "pm": "Knicks (-4.5): Knicks 51.5¢ / Jazz 48.5¢"
+     },
+     "total": {
+      "dk": "226.5",
+      "pm": "O/U 226.5: Over 48.5¢ / Under 51.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 65.5,
+     "edge": 1.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "NYK OUT: McBride (athletic pubalgia), Diawara (calf). Shamet probable. UTA OUT: Darryn Peterson (adductor), Nurkic, Josh Green, plus two-way players.",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "NYK NetRtg +2.1 (pace 95.3). It snapped a 4-game skid by beating BKN 115-106 and is 8-8 on the road. UTA NetRtg −5.5 and is 3-13 at home, but it won 127-114 at MSG on 12/23 and beat SAC last time out.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2026-12-31-HOU-GSW",
+     "n": 6,
+     "away": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "home": {
+      "abbr": "GSW",
+      "city": "Golden State",
+      "name": "Warriors"
+     },
+     "tip_myt": "11:00",
+     "tip_iso": "2026-12-31T11:00:00+08:00",
+     "status_note": "HOU 22-10, GSW 16-17",
+     "pick": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "win_pct": 74.0,
+     "confidence": 4,
+     "dk_ml": "HOU -287 / GSW +234 (≈71% HOU no-vig)",
+     "dk_devig": null,
+     "pm_ml": "Rockets 71.5¢ / Warriors 28.5¢ (bid/ask 0.71/0.72 HOU, 65,096 vol)",
+     "spread": {
+      "dk": "HOU -7.5 (-108)",
+      "pm": "Rockets (-7.5): Rockets 49.5¢ / Warriors 50.5¢"
+     },
+     "total": {
+      "dk": "221.5",
+      "pm": "O/U 220.5 Over 54.5¢ · O/U 222.5 Over 47.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 71.5,
+     "edge": 2.5,
+     "dk_pick_pct": null,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "HOU's official report was NOT YET SUBMITTED (B2B). Tari Eason is DTD (thigh; out Tuesday). Kevin Durant is expected to play per previews. GSW OUT: Curry (knee), Butler (knee), Melton (knee). Draymond Green, Porzingis and Moody are traded (not with team). Anthony Davis is acquired but won't debut until about Saturday. Will Richard Q (back).",
+     "injury_flags": [],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "HOU NetRtg +7.7 (ORtg 121.1, #1) but is 1-3 in its last 4 and lost 131-113 at LAL last night. GSW NetRtg −0.8 and is 11-4 at home, but it has lost 4 of 5 and now loses three rotation players with no replacement active. HOU won the first meeting 115-108.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "1) BOS over CHI (84%, conf 6) · 2) DET over NOP (76%, conf 5) · 3) HOU over GSW (74%, conf 4)"
+    ],
+    "underdogs": [
+     "PHI at PHX (42.5¢; worth it only if Embiid AND LeBron both play, conditional ≤52¢) · UTA vs NYK (34.5¢; beat NYK last week, but it's 3-13 at home; pass) · WAS at TOR (27.5¢; the money is drifting to WAS, but it's without Davis; pass)."
+    ],
+    "avoid": [
+     "BOS -12.5 (CHI is 8-2 ATS in its last 10; 12-30 lesson 3)",
+     "PHI-PHX until the Embiid/LeBron statuses are known",
+     "HOU -7.5 (B2B, report not filed)",
+     "WAS-TOR spread (two gutted rosters, trade fallout)"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 320-160 (66.7%) · 45–59 rule 1-3 (−$11.21) · Crisp ≈ −$35.01 (20-22 + 1 early exit).",
+     "Written ~00:15 MYT Dec 31. Facts are sourced above. Win probabilities are my estimates, not guarantees.*"
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) BOS over CHI (84%, conf 6) · 2) DET over NOP (76%, conf 5) · 3) HOU over GSW (74%, conf 4)",
+    "underdogs": "PHI at PHX (**42.5¢**; worth it only if Embiid AND LeBron both play, conditional ≤52¢) · UTA vs NYK (**34.5¢**; beat NYK last week, but it's 3-13 at home; pass) · WAS at TOR (**27.5¢**; the money is drifting to WAS, but it's without Davis; pass).",
+    "avoid": "BOS -12.5 (CHI is 8-2 ATS in its last 10; 12-30 lesson 3), PHI-PHX until the Embiid/LeBron statuses are known, HOU -7.5 (B2B, report not filed), WAS-TOR spread (two gutted rosters, trade fallout).",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 320-160 (66.7%) · 45–59 rule 1-3 (−$11.21) · Crisp ≈ −$35.01 (20-22 + 1 early exit).\n*Written ~00:15 MYT Dec 31. Facts are sourced above. Win probabilities are my estimates, not guarantees.*"
+   },
+   "buys": [],
+   "lessons_applied": [
+    "12-30 lesson 1 (every planned bet gets a recorded outcome before tip): the order sheet has an outcome field for the conditional bet. It must be logged as filled (with its TP) or skipped with a reason.",
+    "12-30 lesson 2 (price the matching lineup): PHI-PHX has four branch numbers. The conditional uses the branch number, not the blend.",
+    "12-30 lesson 3 / lesson 4 (no big spreads on record alone): no spread leans at DET -9.5, BOS -12.5 or HOU -7.5.",
+    "Lesson 9 (check trade/travel news): both teams in the Davis trade are short-handed tonight. That keeps me slightly below the market on WAS (30% vs 27.5¢ already moved toward it) and below it on GSW (26% vs 28.5¢).",
+    "Lesson 2 (no extra trim once the current group has played through an absence): DET without Cade."
+   ],
+   "pm_raw_file": "raw/d1231/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -44307,7 +44662,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-30T14:24:51+08:00",
+  "fetched_at": "2026-12-30T23:39:40+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
