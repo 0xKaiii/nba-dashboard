@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:24:07+08:00",
+ "generated_at": "2026-12-30T14:24:51+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-30",
  "latest_review_date": "2026-12-30",
@@ -40441,7 +40441,7 @@
      "Every planned bet needs a recorded outcome before tip. Both unconditional 45–59¢ bets, Hornets and Mavericks, were never ordered, with no recorded reason; both teams won, a missed hypothetical +$10.63 held to the end. The agent log shows only quote requests on the evening before. After the preview and after each pre-tip check, confirm that each planned bet is either filled, with its take-profit order, or logged as skipped with a reason.",
      "Once a star's status is settled, grade and price the matching lineup. Wembanyama, Lillard and Clingan, both 76ers stars and Doncic all played. Using my own Wemby-active, both-76ers-active and Luka-active numbers would have cut the day's Brier from 0.151 to 0.141. Also check for returning or newly absent players outside the main list: Gilgeous-Alexander returned for 40 points, and Jaylen Brown sat out.",
      "A weak team's record is not the same as a safe favorite, especially at large spreads. Indiana trailed the 6-25 Clippers by 23 and won only on a three with 7.7 seconds left, even with Garland out for the Clippers. Houston lost by 18 despite the league's best offense. Keep refusing large spreads unless the current rotation supports the margin.",
-     "Not verified: exact Polymarket last pre-tip prices (Polymarket returned HTTP 410; preview mids used); why the Hornets, Mavericks and conditional Rockets bets were not placed; the parent Grok Bot chat transcript (no transcript tool in this run). ESPN had no recap article for Rockets-Lakers, so that game relies on the ESPN box score and play-by-play plus a third-party recap. The AP recap and ESPN play-by-play describe Indiana's closing run slightly differently; ESPN data is used."
+     "Not verified: exact Polymarket last pre-tip prices (Polymarket returned HTTP 410; preview mids used); why the conditional Rockets bet had no pre-tip check (Hornets/Mavericks skips explained by the expired approval prompt, per the parent chat). ESPN had no recap article for Rockets-Lakers, so that game relies on the ESPN box score and play-by-play plus a third-party recap. The AP recap and ESPN play-by-play describe Indiana's closing run slightly differently; ESPN data is used."
     ]
    }
   }
@@ -44307,7 +44307,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-30T14:24:07+08:00",
+  "fetched_at": "2026-12-30T14:24:51+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
