@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T23:39:40+08:00",
+ "generated_at": "2026-12-31T14:21:18+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
  "latest_preview_date": "2026-12-31",
- "latest_review_date": "2026-12-30",
+ "latest_review_date": "2026-12-31",
  "days": [
   {
    "date": "2026-10-21",
@@ -40498,7 +40498,21 @@
      "form": "DET NetRtg +3.4 (pace 96.1) and went 3-2 in its last 5 (beat POR 104-97 last time out). NOP NetRtg −6.3 and has lost 8 straight (5 shown: by 13 at TOR most recently). DET won the first meeting 122-109.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "DET",
+      "final_text": "DET 115, NOP 97",
+      "scores": {
+       "DET": 115,
+       "NOP": 97
+      },
+      "hit": true,
+      "reason": "*1. Pistons 115, Pelicans 97 (ESPN, box, AP recap). Close DET −10.5 / 217.5 (ML −448/+348; de-vig DET 78.6%). Quarters NOP 23-34-14-26, DET 31-23-34-27.",
+      "grades": [
+       "*1. Pistons 115, Pelicans 97 (ESPN, box, AP recap). Close DET −10.5 / 217.5 (ML −448/+348; de-vig DET 78.6%). Quarters NOP 23-34-14-26, DET 31-23-34-27. New Orleans led by 3 at half, then Detroit opened the third on a 20-5 run and won the quarter 34-14 (88-71 after three). Jalen Duren, listed Q and expected out by ESPN, played in his 4th game (12p/11r in 16 min, limited by caution and fouls). Isaiah Joe 20p (5-11), Daniss Jenkins 15p/7a. NOP: Mathurin 20, Jalen Green 19, Zion 17 (5-15), Queen 15p/10r; NOP missed Michael Porter Jr. (illness), shot 4-15 from three and turned it over 19–20 times. FT 27-42 NOP, 24-28 DET. Ninth straight NOP loss. Call DET 76% ✅ — right reasoning: Detroit's no-Cade group kept winning (now 7-1 in my log) and NOP's skid was real. Covered −10.5 (unstaked). Under 217.5 (212)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-31-WSH-TOR",
@@ -40550,7 +40564,21 @@
      "form": "TOR NetRtg −1.0 and is 2-3 in its last 5 (beat NOP 108-95 on Monday). Before that win, TOR was 3-8 without Barnes (Hoops Rumors via PredictEm). WAS NetRtg −6.1 and lost 123-104 at CLE last time out. WAS leads the season series 2-1, with a 109-102 win over TOR on 12/23, when it had Davis.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "TOR",
+      "final_text": "TOR 113, WSH 100",
+      "scores": {
+       "TOR": 113,
+       "WSH": 100
+      },
+      "hit": true,
+      "reason": "*2. Raptors 113, Wizards 100 (ESPN, box, AP recap). Close TOR −7.5 / 218.5 (−290/+237; de-vig TOR 71.5%). Quarters WAS 26-32-16-26, TOR 36-28-24-25. Toronto won the third 24-16 to break it open.",
+      "grades": [
+       "*2. Raptors 113, Wizards 100 (ESPN, box, AP recap). Close TOR −7.5 / 218.5 (−290/+237; de-vig TOR 71.5%). Quarters WAS 26-32-16-26, TOR 36-28-24-25. Toronto won the third 24-16 to break it open. RJ Barrett season-high 35 (12-20, 9-13 FT), Poeltl 19p/9r, Shead 17p/10a, Murray-Boyles 16. WAS without Davis (trade): Sarr 24 (10-13), Dybantsa 19 (5-14), Trae Young 17p/9a (4-11). TOR won the boards 44-29. Call TOR 70% ✅ — right: the Davis hole outweighed TOR's Barnes/Kawhi absences, and the money drifting to WAS meant nothing. Covered −7.5. Under (213)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-31-BOS-CHI",
@@ -40602,7 +40630,21 @@
      "avoid": [
       "BOS -12.5 (CHI is 8-2 ATS in its last 10; 12-30 lesson 3)"
      ],
-     "result": null
+     "result": {
+      "winner": "BOS",
+      "final_text": "BOS 115, CHI 100",
+      "scores": {
+       "BOS": 115,
+       "CHI": 100
+      },
+      "hit": true,
+      "reason": "*3. Celtics 115, Bulls 100 (ESPN, box, AP recap). Close BOS −12.5 / 225.5 (−600/+445; de-vig BOS 82.4%). Quarters BOS 28-29-38-20, CHI 26-25-32-17.",
+      "grades": [
+       "*3. Celtics 115, Bulls 100 (ESPN, box, AP recap). Close BOS −12.5 / 225.5 (−600/+445; de-vig BOS 82.4%). Quarters BOS 28-29-38-20, CHI 26-25-32-17. Boston blew a 17-point second-quarter lead, Buzelis' threes briefly put Chicago ahead in the third, then a 21-7 BOS run settled it; Tatum scored 18 of his 24 in Q3 (10 ast). Pritchard 27 off the bench, George 25. CHI shot 34.8% (31-89), Powell 17, Buzelis 16. BOS 13th straight regular-season win. Call BOS 84% ✅ — right. Avoid BOS −12.5: wrong in hindsight (covered by 2.5), but CHI led in Q3 and it was within single digits late in the third; no money involved. Under (215)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-31-PHI-PHX",
@@ -40654,7 +40696,21 @@
      "avoid": [
       "PHI-PHX until the Embiid/LeBron statuses are known"
      ],
-     "result": null
+     "result": {
+      "winner": "PHX",
+      "final_text": "PHX 123, PHI 117",
+      "scores": {
+       "PHX": 123,
+       "PHI": 117
+      },
+      "hit": true,
+      "reason": "*4. Suns 123, 76ers 117 (ESPN, box, AP recap). Close PHX −3.5 / 221.5 (−167/+140; de-vig PHX 60.0%). Quarters PHI 33-25-32-27, PHX 26-29-35-33. Embiid and LeBron both sat (LeBron rested his back on his 42nd birthday; Embiid ankle).",
+      "grades": [
+       "*4. Suns 123, 76ers 117 (ESPN, box, AP recap). Close PHX −3.5 / 221.5 (−167/+140; de-vig PHX 60.0%). Quarters PHI 33-25-32-27, PHX 26-29-35-33. Embiid and LeBron both sat (LeBron rested his back on his 42nd birthday; Embiid ankle). Jaylen Brown returned with 36 (14-21) and Maxey 34, and PHI led much of the first half (58-55 at half). Back-and-forth fourth: Gillespie's three with 51 s left put PHX up 118-117, PHI turned it over, Booker's three at 18 s sealed it. Booker 36, Miles Bridges season-high 33 (11-14). PHX hit 21-40 from three vs PHI 12-36. Call PHX 55% (blend) ✅; matching branch (both OUT) was PHX 64%. Reasoning right on lineup, but it was a coin-flip finish (Polymarket Suns dipped to 31.5¢ at ~11:50 MYT); PHI's guards nearly stole it. Covered −3.5 by 2.5. Over 221.5 (240)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-31-NYK-UTA",
@@ -40704,7 +40760,21 @@
      "form": "NYK NetRtg +2.1 (pace 95.3). It snapped a 4-game skid by beating BKN 115-106 and is 8-8 on the road. UTA NetRtg −5.5 and is 3-13 at home, but it won 127-114 at MSG on 12/23 and beat SAC last time out.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "NYK",
+      "final_text": "NYK 115, UTA 111",
+      "scores": {
+       "NYK": 115,
+       "UTA": 111
+      },
+      "hit": true,
+      "reason": "*5. Knicks 115, Jazz 111 (ESPN, box, AP recap). Close NYK −5.5 / 224.5 (−234/+194; de-vig NYK 67.3%). Quarters NYK 44-23-17-31, UTA 29-28-32-22.",
+      "grades": [
+       "*5. Knicks 115, Jazz 111 (ESPN, box, AP recap). Close NYK −5.5 / 224.5 (−234/+194; de-vig NYK 67.3%). Quarters NYK 44-23-17-31, UTA 29-28-32-22. NYK led by 20 in Q2, UTA erased it after halftime (14-2 run to lead 72-71 in Q3), and Mike Brown was ejected in the third. Knicks rallied in Q4 (31-22). Anunoby 25, Brunson 23 (8-24), Towns 20p/13r/8a (6-8). UTA: Markkanen 24, Mykhailiuk 23 (7-10), K. George 19p/11a (3-12). Call NYK 67% ✅ — right side, but the 20-pt collapse shows this NYK team doesn't close out. NYK −5.5 failed (won by 4). Over 224.5 (226, by 1.5)."
+      ],
+      "how": null,
+      "notes": null
+     }
     },
     {
      "id": "2026-12-31-HOU-GSW",
@@ -40754,7 +40824,21 @@
      "form": "HOU NetRtg +7.7 (ORtg 121.1, #1) but is 1-3 in its last 4 and lost 131-113 at LAL last night. GSW NetRtg −0.8 and is 11-4 at home, but it has lost 4 of 5 and now loses three rotation players with no replacement active. HOU won the first meeting 115-108.",
      "sentiment": null,
      "avoid": [],
-     "result": null
+     "result": {
+      "winner": "GSW",
+      "final_text": "GSW 106, HOU 105",
+      "scores": {
+       "GSW": 106,
+       "HOU": 105
+      },
+      "hit": false,
+      "reason": "*6. Warriors 106, Rockets 105 (ESPN, box, AP recap). Close HOU −5.5 / 222.5 (−222/+184; de-vig HOU 66.2%). Quarters HOU 30-24-30-21, GSW 30-27-26-23. Kevin Durant sat out to rest on the B2B (not in the box score); Tari Eason also out.",
+      "grades": [
+       "*6. Warriors 106, Rockets 105 (ESPN, box, AP recap). Close HOU −5.5 / 222.5 (−222/+184; de-vig HOU 66.2%). Quarters HOU 30-24-30-21, GSW 30-27-26-23. Kevin Durant sat out to rest on the B2B (not in the box score); Tari Eason also out. Neither team led by double digits; HOU led 84-83 after three. Brandon Williams' and-one at 5:57 put GSW ahead and he added a layup and a 13-footer at 1:36 (18p); Podziemski 26 with six threes before leaving with a hip issue (MRI). Sengun's layup at 32 s made it one; HOU won two late jump balls but Jabari Smith Jr.'s buzzer shot fell short (he had 28 on 11-17). GSW without Curry, Butler, Melton and the three traded players; Davis watched from a suite. Call HOU 74% ❌. What I missed: the preview flagged \"the risk is a late HOU rest decision\" but kept a flat 74% instead of a branch; the line moved −7.5 → −5.5 by close (the market priced the Durant rest), and my 74% ended 8 pts above the close. Also a B2B team that lost by 18 the night before. Avoid HOU −7.5 was right. Under (211)."
+      ],
+      "how": null,
+      "notes": null
+     }
     }
    ],
    "summary": {
@@ -40798,18 +40882,45 @@
     "Lesson 2 (no extra trim once the current group has played through an absence): DET without Cade."
    ],
    "pm_raw_file": "raw/d1231/pm-summary.txt",
-   "review": null
+   "review": {
+    "file": "review-2026-12-31.md",
+    "brier": {
+     "me": 0.172,
+     "dk": 0.144,
+     "pm": 0.162
+    },
+    "units": 0.0,
+    "units_text": "",
+    "day_summary": [
+     "Straight-up: 5–1 (83.3%) (season: 325–161, 66.9%, 486 games)",
+     "Spreads (staked): 0–0 (season: 11–21; closing favorites 4–2 ATS; no spread leans; avoid calls 2 of 3 right—HOU and WAS-TOR side passes fine, BOS −12.5 covered)",
+     "Totals (staked): 0–0 (season: 11–9; Unders 4–2 vs close; no total leans)",
+     "Value picks (staked): 0–0 (underdog passes on UTA and WAS right; PHI underdog conditional not triggered and PHI lost; season: Core 3–3, Small/secondary 44–50)",
+     "Units: 0.00u (0 bets staked)",
+     "Crisp real money: $0.00 (season: 20–22 + 1 early exit, ≈ −$35.01; @HamChoi cash $25.17)",
+     "45–59¢ rule: 0–0 today; Suns conditional skipped on price at 60¢, would have won (+$4.00 hold / +$1.00 TP, hypothetical) (running: 4 bets, 1–3, −$11.21, −52.8% ROI)",
+     "Take-profit vs hold: 0 bets; actual $0.00 vs hold $0.00 (running: 4 bets, 0 TP fills; actual −$11.21 vs hold −$11.21)",
+     "Brier: Me 0.172 / DK 0.144 / Polymarket 0.162 (cumulative 486 games: Me 0.212 / DK 0.206 / Polymarket 0.209)"
+    ],
+    "lessons": [
+     "Price a B2B favorite's star rest as a branch, not a footnote. HOU's report wasn't filed, Durant (38) was on the second night, and I wrote \"the risk is a late HOU rest decision\" but still gave a flat 74%. He sat, the line fell two points, and HOU lost by 1. Second straight HOU miss. When a B2B favorite's report is unfiled, give the star-out branch its own number (like PHI-PHX) and use the matching branch once the status is known.",
+     "Lineup-branch pricing worked; the band ceiling cost a winner by 1¢. The PHI-PHX branches were right (both stars out, PHX won), and the 64% branch was closer than the blend. The Suns hit 60¢ ask vs a 59¢ ceiling and were skipped, a correct application of the rule. This is a rule question, not a new strategy: see the note below.",
+     "Big-spread \"avoid\" calls need a reason beyond the opponent's ATS record. BOS −12.5 covered despite CHI's 8-2 ATS run; HOU −7.5 \"avoid\" was right for a real roster reason (B2B rest). Keep avoiding big spreads, but only label one \"avoid\" when I can name the roster/rest reason.",
+     "Question for 0xKai (not applied): should the usual +2¢ price tolerance also apply at the 59¢ band ceiling when my branch fair value is ≥4¢ above the ask (e.g., Suns 60¢ ask vs 64% fair)? Today that would have been +$4.00 hold / +$1.00 TP. Unchanged until he approves.",
+     "Not verified: exact Polymarket last pre-tip prices (preview mids used; the Suns 60¢ ask is from the pre-tip check). The take-profit hypothetical uses 1-minute Polymarket price points, not order-book fills. Durant's rest is from the AP recap; he does not appear in ESPN's box score."
+    ]
+   }
   }
  ],
  "season": {
   "record_table": [
    {
     "category": "Straight-up winners",
-    "record": "320-160",
-    "w": 320,
-    "l": 160,
+    "record": "325-161",
+    "w": 325,
+    "l": 161,
     "units": null,
-    "notes": "Sum of the daily log (66.7%, 480 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1, 12-21 7-3, 12-22 7-3, 12-23 1-2, 12-24 9-6, 12-26 4-1, 12-27 6-2, 12-28 9-3, 12-29 3-1, 12-30 8-1"
+    "notes": "Sum of the daily log (66.9%, 486 games); 248-124 through 12-16 + 12-17 8-5, 12-18 1-2, 12-19 6-6, 12-20 3-1, 12-21 7-3, 12-22 7-3, 12-23 1-2, 12-24 9-6, 12-26 4-1, 12-27 6-2, 12-28 9-3, 12-29 3-1, 12-30 8-1, 12-31 5-1"
    },
    {
     "category": "Spread picks",
@@ -40817,7 +40928,7 @@
     "w": 11,
     "l": 21,
     "units": null,
-    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..30: 0 ATS stakes)"
+    "notes": "Staked ATS picks only (45–59¢ rule from 12-18 is ML only; 12-16..31: 0 ATS stakes)"
    },
    {
     "category": "Totals",
@@ -40825,7 +40936,7 @@
     "w": 11,
     "l": 9,
     "units": null,
-    "notes": "Staked/explicit totals only (last staked 11-09; 12-30 no total leans, Overs 4-5 vs close)"
+    "notes": "Staked/explicit totals only (last staked 11-09; 12-31 no total leans, Unders 4-2 vs close)"
    },
    {
     "category": "Core value picks",
@@ -40841,7 +40952,7 @@
     "w": 44,
     "l": 50,
     "units": -2.35,
-    "notes": "≈ −2.35u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets; 12-28 Grizzlies ML 45–59 rule 0-1 −0.54u; 12-29..30 0.00u, 0 bets)"
+    "notes": "≈ −2.35u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets; 12-28 Grizzlies ML 45–59 rule 0-1 −0.54u; 12-29..31 0.00u, 0 bets)"
    },
    {
     "category": "Crisp real money",
@@ -40849,7 +40960,7 @@
     "w": 20,
     "l": 22,
     "units": null,
-    "notes": "Hold/actual basis; cash $25.17 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20..27 $0.00, 0 bets — @Jamie $0.01 login blocker; 12-28 Grizzlies ML L −$5.42, placed via Crisp Agent API; 12-29..30 $0.00, 0 bets)"
+    "notes": "Hold/actual basis; cash $25.17 on @HamChoi (12-17 $0.00; 12-18 Pacers L −$5.14; 12-19 Pistons W +$4.72, Timberwolves L −$5.38; 12-20..27 $0.00, 0 bets — @Jamie $0.01 login blocker; 12-28 Grizzlies ML L −$5.42, placed via Crisp Agent API; 12-29..31 $0.00, 0 bets)"
    },
    {
     "category": "45–59¢ rule",
@@ -40857,7 +40968,7 @@
     "w": 1,
     "l": 3,
     "units": null,
-    "notes": "−$11.21 actual P&L (−52.8% ROI on $21.22 staked across 4 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38, 12-28 MEM L −$5.42; 12-21..27: 0 bets — @Jamie login blocker + price skips; 12-28 Jazz & GSW skipped on price, DET skipped by hard pass, all 3 won; 12-29 0 bets, no qualifying games; 12-30 0 bets, qualifying CHA and DAL not placed without recorded reason, both won)"
+    "notes": "−$11.21 actual P&L (−52.8% ROI on $21.22 staked across 4 bets since 12-18: 12-18 IND L −$5.14, 12-19 DET W +$4.72, 12-19 MIN L −$5.38, 12-28 MEM L −$5.42; 12-21..27: 0 bets — @Jamie login blocker + price skips; 12-28 Jazz & GSW skipped on price, DET skipped by hard pass, all 3 won; 12-29 0 bets, no qualifying games; 12-30 0 bets, qualifying CHA and DAL not placed without recorded reason, both won; 12-31 0 bets, PHX conditional triggered but skipped on price at 60¢ vs 59¢ ceiling, PHX won — hypothetical +$4.00 hold / +$1.00 TP)"
    },
    {
     "category": "Take-profit vs hold",
@@ -40865,15 +40976,15 @@
     "w": null,
     "l": null,
     "units": null,
-    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$11.21 vs hold −$11.21 (0 of 4 TP fills confirmed; 12-28 Grizzlies 58¢ TP unfilled, verified on Crisp API; 12-29..30 0 bets)"
+    "notes": "Rule approved 2026-12-16 (+10¢ resting limit sell, no stop-loss, hold if unfilled). Running: take-profit −$11.21 vs hold −$11.21 (0 of 4 TP fills confirmed; 12-28 Grizzlies 58¢ TP unfilled, verified on Crisp API; 12-29..31 0 bets)"
    }
   ],
   "brier": {
    "me": 0.212,
-   "dk": 0.207,
-   "pm": 0.21,
-   "games": 480,
-   "notes": "Cumulative, 480 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-30: Me 0.151 / DK 0.137 / PM 0.148 across 9 games)"
+   "dk": 0.206,
+   "pm": 0.209,
+   "games": 486,
+   "notes": "Cumulative, 486 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-31: Me 0.172 / DK 0.144 / PM 0.162 across 6 games)"
   }
  },
  "lessons": [
@@ -42207,6 +42318,24 @@
    "text": "SU 8-1 (Hits: ATL 112-111 ✅, trailed by 13, Alexander-Walker 28; CHA 102-79 ✅, ORL 4-32 3P; IND 120-118 ✅ lucky, down 23, Oubre 3P at 7.7s; DAL 115-99 ✅, Flagg 39/11/10, left with biceps issue; SA 123-104 ✅, Wemby returned with 25p/7 blocks; OKC 116-104 ✅, SGA returned with 40; POR 132-118 ✅, Lillard returned with 24, Avdija 34; PHI 128-85 ✅, LeBron triple-double; Miss: HOU ❌ lost 113-131 at LAL, Doncic 40p/10a, Durant 4-13). ATS 0-0 (no spread leans). Totals 0-0 (no leans; Overs 4-5 vs close). Value 0-0, 0.00u (unstaked DAL underdog would have won; CHI value watch lost). Closing favorites 4-5 ATS; 1 dog won outright. Big disagreements 1-4 (running 49-86). Brier me 0.151 vs DK 0.137 / PM 0.148; cumulative me 0.212 / DK 0.207 / PM 0.210 (480). Crisp (Agent API, @HamChoi): 0 bets, $0.00; no TP sells. Not placed: CHA and DAL 45–59¢ bets, reason unrecorded, both won; HOU conditional (Luka active) not placed, price unverified, HOU lost; MEM and PHI conditionals not triggered. Cash $25.17. Running Crisp P&L ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 4 bets, 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: record a fill or skip reason for every planned bet before tip; use the matching lineup branch once statuses are known; don't lay big spreads on record alone. Full review: review-2026-12-30.md.",
    "su": [
     8,
+    1
+   ],
+   "ats": [
+    0,
+    0
+   ],
+   "totals": [
+    0,
+    0
+   ],
+   "core_value": null,
+   "small_value": null
+  },
+  {
+   "date": "2026-12-31",
+   "text": "SU 5-1 (Hits: DET 115-97 ✅, 34-14 Q3, Duren returned 12/11, NOP 9th straight loss; TOR 113-100 ✅, Barrett season-high 35, WAS without Davis; BOS 115-100 ✅, blew a 17-pt lead then 21-7 Q3 run, 13 straight; PHX 123-117 ✅, Embiid and LeBron sat, Gillespie and Booker threes in the last minute; NYK 115-111 ✅, blew a 20-pt lead, Mike Brown ejected. Miss: HOU ❌ lost 105-106 at GSW, Durant rested on the B2B, Smith Jr. buzzer miss). ATS 0-0 (no spread leans; closing favorites 4-2 ATS; avoid BOS −12.5 covered, avoid HOU −7.5 right). Totals 0-0 (no leans; Unders 4-2 vs close). Value 0-0, 0.00u (UTA/WAS dog passes right). Big disagreements 0-0 (running 49-86). Brier me 0.172 vs DK 0.144 / PM 0.162; cumulative me 0.212 / DK 0.206 / PM 0.209 (486). Crisp (Agent API, @HamChoi): 0 bets, $0.00; verified orderCount 0, no open orders. PHX conditional (both stars OUT) triggered, skipped on price (60¢ ask > 59¢ ceiling), PHX won: hypothetical +$4.00 hold / +$1.00 TP. Cash $25.17. Running Crisp P&L ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 4 bets, 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: price a B2B favorite's star rest as its own branch (Durant); branch pricing worked on PHI-PHX; label a big spread \"avoid\" only for a named roster/rest reason. Open question to 0xKai: allow +2¢ tolerance at the 59¢ ceiling when fair ≥ ask + 4¢. Full review: review-2026-12-31.md.",
+   "su": [
+    5,
     1
    ],
    "ats": [
@@ -44134,36 +44263,65 @@
      "core_value": null,
      "small_value": null
     }
+   },
+   {
+    "date": "2026-12-31",
+    "su_w": 5,
+    "su_l": 1,
+    "units": 0.0,
+    "brier": {
+     "me": 0.172,
+     "dk": 0.144,
+     "pm": 0.162
+    },
+    "log": {
+     "date": "2026-12-31",
+     "text": "SU 5-1 (Hits: DET 115-97 ✅, 34-14 Q3, Duren returned 12/11, NOP 9th straight loss; TOR 113-100 ✅, Barrett season-high 35, WAS without Davis; BOS 115-100 ✅, blew a 17-pt lead then 21-7 Q3 run, 13 straight; PHX 123-117 ✅, Embiid and LeBron sat, Gillespie and Booker threes in the last minute; NYK 115-111 ✅, blew a 20-pt lead, Mike Brown ejected. Miss: HOU ❌ lost 105-106 at GSW, Durant rested on the B2B, Smith Jr. buzzer miss). ATS 0-0 (no spread leans; closing favorites 4-2 ATS; avoid BOS −12.5 covered, avoid HOU −7.5 right). Totals 0-0 (no leans; Unders 4-2 vs close). Value 0-0, 0.00u (UTA/WAS dog passes right). Big disagreements 0-0 (running 49-86). Brier me 0.172 vs DK 0.144 / PM 0.162; cumulative me 0.212 / DK 0.206 / PM 0.209 (486). Crisp (Agent API, @HamChoi): 0 bets, $0.00; verified orderCount 0, no open orders. PHX conditional (both stars OUT) triggered, skipped on price (60¢ ask > 59¢ ceiling), PHX won: hypothetical +$4.00 hold / +$1.00 TP. Cash $25.17. Running Crisp P&L ≈ −$35.01 (20-22 + 1 early exit); 45–59¢ rule 4 bets, 1-3 (−$11.21, −52.8% ROI); TP −$11.21 vs hold −$11.21 (0/4). Lessons: price a B2B favorite's star rest as its own branch (Durant); branch pricing worked on PHI-PHX; label a big spread \"avoid\" only for a named roster/rest reason. Open question to 0xKai: allow +2¢ tolerance at the 59¢ ceiling when fair ≥ ask + 4¢. Full review: review-2026-12-31.md.",
+     "su": [
+      5,
+      1
+     ],
+     "ats": [
+      0,
+      0
+     ],
+     "totals": [
+      0,
+      0
+     ],
+     "core_value": null,
+     "small_value": null
+    }
    }
   ],
   "calibration": [
    {
     "bucket": "50–59%",
-    "n": 161,
-    "hits": 98,
+    "n": 162,
+    "hits": 99,
     "avg_pred": 54.7,
-    "actual": 60.9
+    "actual": 61.1
    },
    {
     "bucket": "60–69%",
-    "n": 127,
-    "hits": 74,
+    "n": 128,
+    "hits": 75,
     "avg_pred": 64.7,
-    "actual": 58.3
+    "actual": 58.6
    },
    {
     "bucket": "70–79%",
-    "n": 112,
-    "hits": 88,
-    "avg_pred": 73.9,
-    "actual": 78.6
+    "n": 115,
+    "hits": 90,
+    "avg_pred": 73.8,
+    "actual": 78.3
    },
    {
     "bucket": "80%+",
-    "n": 48,
-    "hits": 42,
+    "n": 49,
+    "hits": 43,
     "avg_pred": 84.1,
-    "actual": 87.5
+    "actual": 87.8
    }
   ],
   "splits": [
@@ -44172,8 +44330,8 @@
     "groups": [
      {
       "label": "Picked favorite",
-      "w": 288,
-      "l": 130
+      "w": 293,
+      "l": 131
      },
      {
       "label": "Picked underdog",
@@ -44187,13 +44345,13 @@
     "groups": [
      {
       "label": "Home pick",
-      "w": 176,
+      "w": 179,
       "l": 94
      },
      {
       "label": "Road pick",
-      "w": 126,
-      "l": 52
+      "w": 128,
+      "l": 53
      }
     ]
    },
@@ -44202,12 +44360,12 @@
     "groups": [
      {
       "label": "I was above market",
-      "w": 98,
-      "l": 68
+      "w": 101,
+      "l": 69
      },
      {
       "label": "At/below market",
-      "w": 204,
+      "w": 206,
       "l": 78
      }
     ]
@@ -44217,32 +44375,32 @@
     "groups": [
      {
       "label": "Conf 1-5",
-      "w": 188,
-      "l": 108
+      "w": 192,
+      "l": 109
      },
      {
       "label": "Conf 6-10",
-      "w": 114,
+      "w": 115,
       "l": 38
      }
     ]
    }
   ],
-  "graded_games": 448,
+  "graded_games": 454,
   "glance": {
    "record": {
-    "w": 302,
-    "l": 146,
-    "n": 448,
-    "pct": 67
+    "w": 307,
+    "l": 147,
+    "n": 454,
+    "pct": 68
    },
    "streak": {
     "type": "L",
     "len": 1
    },
    "units_total": -2.45,
-   "units_days_stated": 61,
-   "units_days_total": 62,
+   "units_days_stated": 62,
+   "units_days_total": 63,
    "units_series": [
     {
      "date": "2026-10-21",
@@ -44553,32 +44711,37 @@
      "date": "2026-12-30",
      "units": 0.0,
      "cum": -2.45
+    },
+    {
+     "date": "2026-12-31",
+     "units": 0.0,
+     "cum": -2.45
     }
    ],
    "last7": {
-    "w": 39,
-    "l": 14,
-    "n": 53,
-    "pct": 74,
+    "w": 35,
+    "l": 9,
+    "n": 44,
+    "pct": 80,
     "units": -0.54,
-    "start": "2026-12-24",
-    "end": "2026-12-30",
+    "start": "2026-12-25",
+    "end": "2026-12-31",
     "days": 6,
     "units_days": 6
    },
    "insights": [
     {
-     "w": 130,
-     "l": 30,
-     "n": 160,
+     "w": 133,
+     "l": 31,
+     "n": 164,
      "pct": 81,
      "key": "big_fav",
      "text": "Big favourites (my win % 70+)"
     },
     {
-     "w": 98,
+     "w": 99,
      "l": 63,
-     "n": 161,
+     "n": 162,
      "pct": 61,
      "key": "coin",
      "text": "Close calls (my win % 50–59)"
@@ -44592,10 +44755,10 @@
      "text": "When I rate the pick 3+ pts higher than Polymarket"
     },
     {
-     "w": 157,
-     "l": 76,
-     "n": 233,
-     "pct": 67,
+     "w": 162,
+     "l": 77,
+     "n": 239,
+     "pct": 68,
      "key": "agree",
      "text": "When I roughly agree with Polymarket (within 2.5 pts)"
     },
@@ -44608,9 +44771,9 @@
      "text": "When I rate the pick 3+ pts lower than Polymarket"
     },
     {
-     "w": 114,
+     "w": 115,
      "l": 38,
-     "n": 152,
+     "n": 153,
      "pct": 75,
      "key": "high_conf",
      "text": "High-confidence picks (6+/10)"
@@ -44624,9 +44787,9 @@
      "text": "Picking the underdog"
     },
     {
-     "w": 126,
-     "l": 52,
-     "n": 178,
+     "w": 128,
+     "l": 53,
+     "n": 181,
      "pct": 71,
      "key": "road",
      "text": "Picking the road team"
@@ -44647,22 +44810,22 @@
      "w": 44,
      "l": 50,
      "units": -2.35,
-     "notes": "≈ −2.35u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets; 12-28 Grizzlies ML 45–59 rule 0-1 −0.54u; 12-29..30 0.00u, 0 bets)"
+     "notes": "≈ −2.35u (12-18 0-1 −0.51u; 12-19 1-1 −0.07u; 12-20..27 0.00u, 0 bets; 12-28 Grizzlies ML 45–59 rule 0-1 −0.54u; 12-29..31 0.00u, 0 bets)"
     }
    ],
    "brier": {
     "me": 0.212,
-    "dk": 0.207,
-    "pm": 0.21,
-    "games": 480,
-    "notes": "Cumulative, 480 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-30: Me 0.151 / DK 0.137 / PM 0.148 across 9 games)"
+    "dk": 0.206,
+    "pm": 0.209,
+    "games": 486,
+    "notes": "Cumulative, 486 games (from rounded values, ±0.001); DK = de-vigged close; Polymarket = preview-time prices (12-31: Me 0.172 / DK 0.144 / PM 0.162 across 6 games)"
    }
   }
  },
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2026-12-30T23:39:40+08:00",
+  "fetched_at": "2026-12-31T14:21:18+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
