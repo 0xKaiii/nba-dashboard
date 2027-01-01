@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T14:24:44+08:00",
+ "generated_at": "2027-01-01T23:39:20+08:00",
  "timezone": "Asia/Kuala_Lumpur (MYT, UTC+8)",
- "latest_preview_date": "2027-01-01",
+ "latest_preview_date": "2027-01-02",
  "latest_review_date": "2027-01-01",
  "days": [
   {
@@ -41575,6 +41575,397 @@
      "Not verified: exact Polymarket last pre-tip and in-game prices (Polymarket returned HTTP 410; preview mids used); the ~$0.057 gap between the cash change (−$5.78) and the trade cost ($5.723198); why Sabonis played only 15 minutes; the bot's chat transcripts (no transcript tool in this run)."
     ]
    }
+  },
+  {
+   "date": "2027-01-02",
+   "file": "preview-2027-01-02.md",
+   "written": "~23:40 MYT Jan 1",
+   "games": [
+    {
+     "id": "2027-01-02-SAS-WSH",
+     "n": 1,
+     "away": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "home": {
+      "abbr": "WSH",
+      "city": "Washington",
+      "name": "Wizards"
+     },
+     "tip_myt": "06:00",
+     "tip_iso": "2027-01-02T06:00:00+08:00",
+     "status_note": "SA 30-6, WSH 12-22",
+     "pick": {
+      "abbr": "SAS",
+      "city": "San Antonio",
+      "name": "Spurs"
+     },
+     "win_pct": 84.0,
+     "confidence": 6,
+     "dk_ml": "SA -690 / WSH +498 (de-vig SA 83.9%)",
+     "dk_devig": {
+      "abbr": "SAS",
+      "pct": 83.9
+     },
+     "pm_ml": "Spurs 84.5¢ / Wizards 15.5¢ (b/a 0.84/0.85, 137k vol)",
+     "spread": {
+      "dk": "SA -12.5 (-115)",
+      "pm": "Spurs (-12.5): 49.5¢ / Wizards 50.5¢"
+     },
+     "total": {
+      "dk": "217.5",
+      "pm": "O/U 217.5: Over 49.5¢ / Under 50.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 84.5,
+     "edge": -0.5,
+     "dk_pick_pct": 83.9,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "SA official report not filed; ESPN: Fox (hamstring), Keldon Johnson (hamstring), Quaintance OUT; Maliq Brown DTD. Last starters: Wembanyama, Castle, Vassell, Harper, Julian Champagnie (Wembanyama 31, Castle 28/14 at CHA). WSH OUT: Justin Champagnie, Kyshawn George, Draymond Green, Moody, Porzingis (trade pending for the last three), Vukcevic, Anthony Gill, Watkins. Sarr Q (thumb), Will Riley Q (migraine). WSH still has Trae Young, AJ Dybantsa and Coulibaly.",
+     "injury_flags": [
+      "not filed",
+      "Sarr Q"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "SA 5-0 last five, 7 straight wins, 17-2 on the road, 9-1 last ten. WSH 2-3 last five, 3-7 last ten, lost its last two by 19 and 13. SA ORtg 118.2 / DRtg 107.0 (net +11.2), pace 97.2; WSH 110.9 / 117.3 (net −6.4), pace 97.6. H2H: first meeting this season.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2027-01-02-ORL-DET",
+     "n": 2,
+     "away": {
+      "abbr": "ORL",
+      "city": "Orlando",
+      "name": "Magic"
+     },
+     "home": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2027-01-02T08:30:00+08:00",
+     "status_note": "ORL 18-15, DET 20-13",
+     "pick": {
+      "abbr": "DET",
+      "city": "Detroit",
+      "name": "Pistons"
+     },
+     "win_pct": 69.0,
+     "confidence": 3,
+     "dk_ml": "DET -268 / ORL +220 (de-vig DET 70.0%)",
+     "dk_devig": {
+      "abbr": "DET",
+      "pct": 70.0
+     },
+     "pm_ml": "Pistons 69.5¢ / Magic 30.5¢ (Pistons implied b/a 0.69/0.70 from Magic b/a 0.30/0.31, 89k vol)",
+     "spread": {
+      "dk": "DET -7.5 (-105)",
+      "pm": "Pistons (-7.5): 49.5¢ / Magic 50.5¢"
+     },
+     "total": {
+      "dk": "211.5",
+      "pm": "O/U 211.5: Over 48.5¢ / Under 51.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 69.5,
+     "edge": -0.5,
+     "dk_pick_pct": 70.0,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DET OUT: Cade Cunningham (knee), John Collins (ankle), Prince (knee); Onyenso OUT and Harkless Q (both G League). DET started Daniss Jenkins, Duncan Robinson, Isaiah Joe, Ausar Thompson and Duren last game (Duren 16 min). ORL official report not filed; ESPN: Banchero, Franz Wagner, Isaac, Bitadze, Penda OUT. ORL's last starters without them: Bane, Suggs, da Silva, Vucevic and Wendell Carter Jr. (double-big lineup).",
+     "injury_flags": [
+      "Cade Cunningham (knee)",
+      "not filed",
+      "Banchero, Franz Wagner"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "DET 4-1 last five, 3 straight wins; 5-5 last ten. ORL 3-2 last five; lost 102-79 at CHA, then won 135-110 at IND. DET ORtg 114.9 / DRtg 111.1 (net +3.8), pace 96.3; ORL 113.8 / 112.4 (net +1.4), pace 95.5. DET is last in the NBA in rebounds (40.5 per game). H2H split 1-1: DET won 104-86 on Nov 24, ORL won 108-101 on Nov 29.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2027-01-02-LAC-TOR",
+     "n": 3,
+     "away": {
+      "abbr": "LAC",
+      "city": "LA",
+      "name": "Clippers"
+     },
+     "home": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "tip_myt": "08:30",
+     "tip_iso": "2027-01-02T08:30:00+08:00",
+     "status_note": "LAC 6-27, TOR 14-19",
+     "pick": {
+      "abbr": "TOR",
+      "city": "Toronto",
+      "name": "Raptors"
+     },
+     "win_pct": 76.0,
+     "confidence": 5,
+     "dk_ml": "TOR -379 / LAC +300 (de-vig TOR 76.0%)",
+     "dk_devig": {
+      "abbr": "TOR",
+      "pct": 76.0
+     },
+     "pm_ml": "Raptors 77.5¢ / Clippers 22.5¢ (Clippers b/a 0.22/0.23, 15k vol)",
+     "spread": {
+      "dk": "TOR -9.5 (-112)",
+      "pm": "Raptors (-9.5): 52.5¢ / Clippers 47.5¢"
+     },
+     "total": {
+      "dk": "219.5",
+      "pm": "O/U 219.5: Over 48.5¢ / Under 51.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -1.5,
+     "dk_pick_pct": 76.0,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "TOR OUT: Scottie Barnes (knee), Kawhi Leonard (knee), Jackson-Davis. Quickley Q (finger), Poeltl Q (ribs); Quickley didn't play in TOR's last game, which TOR still won behind Barrett (35), Poeltl (19), Jamal Shead (17) and Murray-Boyles (16). LAC official report not filed; ESPN: Beal, Jordan Miller OUT; Baba Miller DTD. Garland, questionable in the previous slate, started and scored 23 at CLE alongside Ingram, Aaron Gordon, Lopez and Sanders. Covers speculates Garland or Gordon could rest on the B2B (unconfirmed).",
+     "injury_flags": [
+      "Scottie Barnes (knee), Kawhi Leonard (knee)",
+      "Quickley Q (finger), Poeltl Q (ribs)",
+      "not filed"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "TOR 2-3 last five but won its last two at home; 4-6 last ten. LAC 1-4 last five, four straight losses, 1-9 last ten (120.0 points allowed per game), 1-16 on the road. TOR ORtg 114.2 / DRtg 114.8 (net −0.6), pace 96.4; LAC 110.1 / 117.9 (net −7.8), pace 98.4. H2H: TOR won 125-118 on Nov 2.",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2027-01-02-PHI-MIL",
+     "n": 4,
+     "away": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "home": {
+      "abbr": "MIL",
+      "city": "Milwaukee",
+      "name": "Bucks"
+     },
+     "tip_myt": "09:00",
+     "tip_iso": "2027-01-02T09:00:00+08:00",
+     "status_note": "PHI 22-12, MIL 5-30",
+     "pick": {
+      "abbr": "PHI",
+      "city": "Philadelphia",
+      "name": "76ers"
+     },
+     "win_pct": 83.0,
+     "confidence": 6,
+     "dk_ml": "PHI -660 / MIL +481 (de-vig PHI 83.5%)",
+     "dk_devig": {
+      "abbr": "PHI",
+      "pct": 83.5
+     },
+     "pm_ml": "76ers 84.5¢ / Bucks 15.5¢ (b/a 0.84/0.85, 24k vol)",
+     "spread": {
+      "dk": "PHI -12.5 (-113)",
+      "pm": "76ers (-12.5): 51.5¢ / Bucks 48.5¢"
+     },
+     "total": {
+      "dk": "228.5",
+      "pm": "228.5 not listed; O/U 227.5: Over 52.5¢; O/U 229.5: Over 48.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 84.5,
+     "edge": -1.5,
+     "dk_pick_pct": 83.5,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "PHI: VJ Edgecombe Q (lumbar contusion), Caldwell-Pope Q (toe); Hukporti OUT (Achilles). Last starters: Maxey (34), Jaylen Brown (36), Edgecombe, Barlow, Bona; per Covers, Embiid and LeBron James missed the second leg of PHI's previous B2B, but neither is on today's official report. MIL official report not filed; ESPN: Myles Turner, Kuzma, Jaquez OUT; Rollins DTD (AP lists Rollins out). MIL relies on Ware (29 last game), Burries (26) and Herro.",
+     "injury_flags": [
+      "VJ Edgecombe Q (lumbar contusion)",
+      "not filed"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "MIL 0-5 last five and 0-10 last ten; 4-13 at home. PHI 3-2 last five, 4-6 last ten. PHI ORtg 114.6 / DRtg 114.6 (net 0.0), pace 97.5; MIL 110.2 / 121.5 (net −11.3), pace 98.6. H2H: PHI leads 2-0 (127-116 on Oct 24, 132-129 on Nov 21).",
+     "sentiment": null,
+     "avoid": [],
+     "result": null
+    },
+    {
+     "id": "2027-01-02-DAL-HOU",
+     "n": 5,
+     "away": {
+      "abbr": "DAL",
+      "city": "Dallas",
+      "name": "Mavericks"
+     },
+     "home": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "tip_myt": "09:30",
+     "tip_iso": "2027-01-02T09:30:00+08:00",
+     "status_note": "DAL 20-11, HOU 22-11",
+     "pick": {
+      "abbr": "HOU",
+      "city": "Houston",
+      "name": "Rockets"
+     },
+     "win_pct": 84.0,
+     "confidence": 5,
+     "dk_ml": "HOU -750 / DAL +531 (de-vig HOU 84.8%)",
+     "dk_devig": {
+      "abbr": "HOU",
+      "pct": 84.8
+     },
+     "pm_ml": "Rockets 86.5¢ / Mavericks 13.5¢ (Mavericks b/a 0.13/0.14, 52k vol)",
+     "spread": {
+      "dk": "HOU -13.5 (-108)",
+      "pm": "Rockets (-13.5): 49.5¢ / Mavericks 50.5¢"
+     },
+     "total": {
+      "dk": "221.5",
+      "pm": "221.5 not listed; O/U 220.5: Over 51.5¢; O/U 222.5: Over 46.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 86.5,
+     "edge": -2.5,
+     "dk_pick_pct": 84.8,
+     "pick_is_favorite": true,
+     "pick_is_home": true,
+     "injuries": "DAL Doubtful: Cooper Flagg (arm), Daniel Gafford (knee), Caleb Martin (ankle). OUT: Kyrie Irving, P.J. Washington, Lively II, Jett Howard, Tobi Lawal. Likely replacements include Santi Aldama (24 vs MIA), Naji Marshall (15), Risacher (13) and Morez Johnson Jr. HOU: Tari Eason Q (IT band); Phillips OUT (G League). Kevin Durant and Fred VanVleet aren't on HOU's official report; neither appeared in HOU's last box score. HOU last started Sengun, Amen Thompson, Jabari Smith Jr., Smart and Sheppard.",
+     "injury_flags": [
+      "Doubtful: Cooper Flagg (arm), Daniel Gafford (knee), Caleb Martin (ankle)"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "DAL 5-0 last five, 8-2 last ten, beat MIA 115-99 in its last game with Flagg (39). HOU 1-4 last five, three straight losses (102-119 vs OKC, 113-131 at LAL, 105-106 at GS); 14-3 at home. DAL ORtg 117.5 / DRtg 114.3 (net +3.2), pace 97.4; HOU 120.8 / 113.3 (net +7.5), pace 97.0. H2H split 1-1: HOU won 128-110 on Oct 21, DAL won 116-111 on Oct 30.",
+     "sentiment": null,
+     "avoid": [
+      "DAL-HOU moneylines until Flagg's final status"
+     ],
+     "result": null
+    },
+    {
+     "id": "2027-01-02-BOS-UTA",
+     "n": 6,
+     "away": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "home": {
+      "abbr": "UTA",
+      "city": "Utah",
+      "name": "Jazz"
+     },
+     "tip_myt": "10:30",
+     "tip_iso": "2027-01-02T10:30:00+08:00",
+     "status_note": "BOS 25-8, UTA 9-25",
+     "pick": {
+      "abbr": "BOS",
+      "city": "Boston",
+      "name": "Celtics"
+     },
+     "win_pct": 75.0,
+     "confidence": 4,
+     "dk_ml": "BOS -348 / UTA +278 (de-vig BOS 74.6%)",
+     "dk_devig": {
+      "abbr": "BOS",
+      "pct": 74.6
+     },
+     "pm_ml": "Celtics 77.5¢ / Jazz 22.5¢ (b/a 0.77/0.78, 61k vol)",
+     "spread": {
+      "dk": "BOS -8.5 (-108)",
+      "pm": "Celtics (-8.5): 50.5¢ / Jazz 49.5¢"
+     },
+     "total": {
+      "dk": "225.5",
+      "pm": "O/U 225.5: Over 50.5¢ / Under 49.5¢"
+     },
+     "sb_raw": null,
+     "pm_pick_price": 77.5,
+     "edge": -2.5,
+     "dk_pick_pct": 74.6,
+     "pick_is_favorite": true,
+     "pick_is_home": false,
+     "injuries": "BOS: Jayson Tatum Q (rest), Mitchell Robinson Q (rest); Devin Carter Doubtful. Without Tatum, BOS still has Paul George (25 last game), Pritchard (27), Derrick White and Queta. UTA OUT: Ace Bailey (hip; started the last game), Josh Green, Jaxson Hayes, Nurkic, Darryn Peterson. UTA still has Keyonte George, Markkanen and Jaren Jackson Jr.",
+     "injury_flags": [
+      "Jayson Tatum Q (rest), Mitchell Robinson Q (rest)"
+     ],
+     "view": null,
+     "bet": null,
+     "bet_bold": [],
+     "form": "BOS 5-0 last five, 10-0 last ten, 11-6 on the road. UTA 2-3 last five, 3-7 last ten, 3-14 at home. BOS ORtg 118.7 / DRtg 107.8 (net +10.9), pace 96.1; UTA 111.7 / 117.2 (net −5.5), pace 99.4. H2H: BOS won 144-129 on Dec 18.",
+     "sentiment": null,
+     "avoid": [
+      "BOS-UTA until Tatum's rest decision"
+     ],
+     "result": null
+    }
+   ],
+   "summary": {
+    "top3": [
+     "1) SA at WSH (84%, conf 6) · 2) PHI at MIL (83%, conf 6) · 3) TOR vs LAC (76%, conf 5). HOU has the joint-highest win probability (84%) but is left out because money and line movement are against it."
+    ],
+    "underdogs": [
+     "ORL at DET — Magic 30.5¢ (or ORL +7.5, 50.5¢). ORL still has Bane, Suggs and its double-big frontcourt against DET without Cade and with poor rebounding. Money on ORL ML is 41% vs 16% of tickets. I'm picking DET, but this is the closest game.",
+     "UTA vs BOS — Jazz 22.5¢. My estimate is 25% (2.5 pts above PM). The price would likely rise if Tatum is ruled out.",
+     "DAL on the spread: Spread: Rockets (-13.5), Mavericks 50.5¢. Line has moved 3 pts toward DAL and most money is on DAL. DAL outright at 13.5¢ is only interesting if Flagg is upgraded."
+    ],
+    "avoid": [
+     "DAL-HOU moneylines until Flagg's final status",
+     "BOS-UTA until Tatum's rest decision",
+     "big double-digit favorite spreads in games with unfiled B2B reports (SA, ORL, LAC, MIL). None of my picked winners is priced below my estimate by more than 0.5 pts",
+     "so there is little moneyline value"
+    ],
+    "value": [],
+    "graded": [],
+    "check_before": [],
+    "unverified": [],
+    "season_record": [
+     "SU 331-164 (66.9%) · 45–59 rule 1-4 (−$16.93, −62.8% ROI on $26.94; backtest promising, not proven, and live results are negative so far) · Crisp ≈ −$40.73 (20-23 + 1 early exit).",
+     "Written ~23:40 MYT Jan 1. Facts are sourced above. Win probabilities are my estimates, not guarantees. Reddit: the direct fetch returned HTTP 403, and the r/sportsbook daily thread only exposed the opening post, so Reddit consensus is unverified. X was sampled lightly; most posts found were low-engagement pick accounts.*"
+    ]
+   },
+   "summary_raw": {
+    "top3": "1) SA at WSH (84%, conf 6) · 2) PHI at MIL (83%, conf 6) · 3) TOR vs LAC (76%, conf 5). HOU has the joint-highest win probability (84%) but is left out because money and line movement are against it.",
+    "underdogs": "- **ORL at DET — Magic 30.5¢** (or ORL +7.5, 50.5¢). ORL still has Bane, Suggs and its double-big frontcourt against DET without Cade and with poor rebounding. Money on ORL ML is 41% vs 16% of tickets. I'm picking DET, but this is the closest game.\n- **UTA vs BOS — Jazz 22.5¢.** My estimate is 25% (2.5 pts above PM). The price would likely rise if Tatum is ruled out.\n- **DAL on the spread: Spread: Rockets (-13.5), Mavericks 50.5¢.** Line has moved 3 pts toward DAL and most money is on DAL. DAL outright at 13.5¢ is only interesting if Flagg is upgraded.",
+    "avoid": "DAL-HOU moneylines until Flagg's final status; BOS-UTA until Tatum's rest decision; big double-digit favorite spreads in games with unfiled B2B reports (SA, ORL, LAC, MIL). None of my picked winners is priced below my estimate by more than 0.5 pts, so there is little moneyline value.",
+    "value": "",
+    "graded": "",
+    "check_before": "",
+    "unverified": "",
+    "season_record": "SU 331-164 (66.9%) · 45–59 rule 1-4 (−$16.93, −62.8% ROI on $26.94; backtest promising, not proven, and live results are negative so far) · Crisp ≈ −$40.73 (20-23 + 1 early exit).\n*Written ~23:40 MYT Jan 1. Facts are sourced above. Win probabilities are my estimates, not guarantees. Reddit: the direct fetch returned HTTP 403, and the [r/sportsbook daily thread](https://www.reddit.com/r/sportsbook/comments/1yymkke/nba_props_daily_1127_friday/) only exposed the opening post, so Reddit consensus is unverified. X was sampled lightly; most posts found were low-engagement pick accounts.*"
+   },
+   "buys": [],
+   "lessons_applied": [
+    "01-01 lesson 1: named the remaining scorers for ORL, DAL and BOS. This keeps DET at 69%, below the expert models (74–75%).",
+    "01-01 lesson 2 / B2B gate: four teams haven't filed. No bets are planned, so no pre-tip bet check is required.",
+    "01-01 lesson 3: one head-to-head or money split didn't flip any pick. DAL and ORL money support lowers confidence in the favorites without changing the winners.",
+    "Lesson 1 (RLM and 30+ pt money gap): HOU is excluded from the top 3.",
+    "Lesson 4: fatigue adjustments capped at about 1 pt; no stacking of soft underdog factors."
+   ],
+   "pm_raw_file": "raw/d0102/pm-summary.txt",
+   "review": null
   }
  ],
  "season": {
@@ -45548,7 +45939,7 @@
  "my_account": {
   "connected": true,
   "address_short": "0x6bfc…2d3a",
-  "fetched_at": "2027-01-01T14:24:44+08:00",
+  "fetched_at": "2027-01-01T23:39:20+08:00",
   "portfolio_value": 0.0,
   "nba": {
    "summary": {
